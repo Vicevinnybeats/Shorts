@@ -580,3 +580,24 @@ the lens). Contact sheet library/previews/whatif/wi-gta-snow-stick3d.png. Not re
 | 2026-11-27 11:55 | render-final | wi-gta-npc | render (1795-2150) | 10 | 4007 | success (run 45991415866) |
 | 2026-11-27 11:55 | render-final | wi-gta-npc | assemble | 2 | 4009 | success (run 45991415866) |
 | 2026-11-27 11:55 | render-final | wi-gta-npc | log | 1 | 4010 | success (run 45991415866) |
+
+2026-11-28 BUILD wi-eclipse-2027 (WHAT IF / IMAGINE - LIVE EVENTS #1, first non-GTA; builder in its own worktree):
+episode.json/sound.json/metadata.json/story.tsx (24 shots, cue-driven, 6 place-change shape morphs temple/grove/desert).
+Day dims through the partial phase (sky/lights/fog driven by `dark`, Sun sprite with the Moon's bite by `cov`), twilight
+in totality (black disc + corona, planets/stars, orange 360 horizon glow), diamond-ring flash + snap back to daylight.
+Shots: hook crane+land (WHAT IF #1), hookb orbit (clock 13:00:00), hookc low hero angle (Sun in frame, 0 %), glasses
+push-in (hands on glasses, tile + tick), glassesb tele push-in on the Sun (first bite, 0->12 %), glassesc tracking
+(+1:12 elapsed, 12->80 %), strange pull back (90 %, steely light), strangeb high-angle push-in (crisp shadows, 92 %),
+crescent tracking (grove, crescent light spots under the acacia), cool dolly zoom (39->36 C), coolb orbit (->34 C),
+bead tele push-in (last bead goes out, 99->100 %), total crane+land (corona, glasses still on), totalb push-in (glasses
+up EXACTLY on "glasses off.", totality timer 0:00), twilight pull back, corona tele push-in, stars tilt-up reveal, birds
+tracking (birds on a fallen column, speaker tile struck), long orbit (timer > 6:00), longb slow push-in (bars 2027 6:22 /
+2017 2:40 / 2026 2:18), year dolly zoom in the dunes (timeline 2027 -> 2114), flash pull back (diamond ring + white flash;
+Remy back to the Sun, eyes shut, hands over eyes, glasses still up), flashb push-in (glasses back on, daylight, tick),
+ask crane+land (A LUXOR TEMPLES / B SPANISH COAST / C SAUDI DESERT / D WATCH IT LIVE ONLINE).
+4 new Blender models (stone_column, temple_colonnade, acacia_tree, small_bird; README table) + additive puppet options
+(eclipse glasses, glasses up, hands in front). Stills half scale swangle, rough 2.85 w/s, 2 fix rounds (sky shots
+blocked by columns, Sun hidden behind lintel/HUD, Moon showed as a blue disc, figures under captions, birds hidden,
+top-down billboard read flat, crescents read as rings). NO DOUBLE TEXT and GLASSES SAFETY checked on every still.
+Contact sheet library/previews/whatif/wi-eclipse-2027-stick3d.png. Not rendered, no GO_FINAL: owner decides.
+Open: birds partly cover Remy's face in the birds shot; card D text is small; Sun drawn ~30 deg high (real ~75 deg) for framing.

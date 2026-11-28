@@ -236,13 +236,13 @@ const totalSecs = (f: number, A: (p: string, fb: number) => number) => {
   const xs = [t0, Math.max(t0 + 1, t1), Math.max(t0 + 2, t2), Math.max(t0 + 3, t3)];
   return interpolate(f, xs, [0, 170, 362, 382], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 };
-const TotalTimer: React.FC<{ f: number; u: number; at: number; A: (p: string, fb: number) => number; out?: number }> = ({ f, u, at, A, out }) => (
-  <Readout f={u} at={at} out={out} icon={<SunGlyph x={0} y={0} r={30} cov={1} />} value={mmss(totalSecs(f, A))} color={CREAM} />
+const TotalTimer: React.FC<{ f: number; u: number; at: number; A: (p: string, fb: number) => number; out?: number; y?: number }> = ({ f, u, at, A, out, y = 430 }) => (
+  <Readout f={u} y={y} at={at} out={out} icon={<SunGlyph x={0} y={0} r={30} cov={1} />} value={mmss(totalSecs(f, A))} color={CREAM} />
 );
 
 // ---------------------------------------------------------------- the sky: day -> strange light -> twilight + the Sun
-/** Sun position (stylised lower than the real ~75 deg so it fits in frame with Remy; 10 deg right of straight ahead) */
-const SUN: V3 = [26, 62, -138];
+/** Sun position (stylised ~30 deg high instead of the real ~75 deg so it fits in frame with Remy; ~11 deg right) */
+const SUN: V3 = [26, 78, -132];
 const skyCache: Record<string, THREE.CanvasTexture> = {};
 const skyTexE = (dark: number) => {
   const q = Math.round(clamp(dark) * 24) / 24, key = String(q);
@@ -280,18 +280,27 @@ const SunDisc: React.FC<{ cov: number; cor?: number; ring?: number; bead?: numbe
       g.fillStyle = "#04050b"; g.beginPath(); g.arc(M, M, R * 1.02, 0, 7); g.fill();
       if (ring > 0.01) { // DIAMOND RING: the first bead of sunlight on the limb + a big flash
         const bx = M - dx * R, by = M - dy * R;
-        const rg = g.createRadialGradient(bx, by, 0, bx, by, R * 2.6 * (0.5 + ring));
-        rg.addColorStop(0, `rgba(255,255,255,${ring})`); rg.addColorStop(0.15, `rgba(255,250,225,${0.9 * ring})`); rg.addColorStop(1, "rgba(255,240,200,0)");
+        const rg = g.createRadialGradient(bx, by, 0, bx, by, R * 3.2 * (0.5 + ring));
+        rg.addColorStop(0, `rgba(255,255,255,${ring})`); rg.addColorStop(0.22, `rgba(255,252,235,${0.95 * ring})`); rg.addColorStop(0.5, `rgba(255,245,215,${0.45 * ring})`); rg.addColorStop(1, "rgba(255,240,200,0)");
         g.fillStyle = rg; g.fillRect(0, 0, 512, 512);
-        g.strokeStyle = `rgba(255,255,255,${0.8 * ring})`; g.lineWidth = 4; for (const a of [0, Math.PI / 2]) { g.beginPath(); g.moveTo(bx + Math.cos(a) * R * 1.6, by + Math.sin(a) * R * 1.6); g.lineTo(bx - Math.cos(a) * R * 1.6, by - Math.sin(a) * R * 1.6); g.stroke(); }
+        g.fillStyle = `rgba(255,255,255,${ring})`; g.beginPath(); g.arc(bx, by, R * 0.32, 0, 7); g.fill();
+        g.strokeStyle = `rgba(255,255,255,${0.9 * ring})`; g.lineWidth = 6; for (const a of [0, Math.PI / 2, Math.PI / 4, -Math.PI / 4]) { const L = a % (Math.PI / 2) ? 1.3 : 2.6; g.beginPath(); g.moveTo(bx + Math.cos(a) * R * L, by + Math.sin(a) * R * L); g.lineTo(bx - Math.cos(a) * R * L, by - Math.sin(a) * R * L); g.stroke(); }
+        g.strokeStyle = `rgba(255,250,230,${0.85 * ring})`; g.lineWidth = 5; g.beginPath(); g.arc(M, M, R * 1.04, 0, 7); g.stroke();
       }
     } else {
       const vis = Math.pow(1 - clamp(cov), 0.6);
       const gg = g.createRadialGradient(M, M, R * 0.9, M, M, R * (2.2 + 2.6 * vis));
-      gg.addColorStop(0, `rgba(255,252,235,${0.55 + 0.4 * vis})`); gg.addColorStop(0.35, `rgba(255,240,205,${0.35 * vis + 0.08})`); gg.addColorStop(1, "rgba(255,235,200,0)");
+      gg.addColorStop(0, `rgba(255,252,235,${0.3 + 0.3 * vis})`); gg.addColorStop(0.35, `rgba(255,240,205,${0.28 * vis + 0.06})`); gg.addColorStop(1, "rgba(255,235,200,0)");
       g.fillStyle = gg; g.fillRect(0, 0, 512, 512);
-      g.fillStyle = "#fffbea"; g.beginPath(); g.arc(M, M, R, 0, 7); g.fill();
-      if (cov > 0.001) { g.globalCompositeOperation = "destination-out"; g.fillStyle = "#000"; g.beginPath(); g.arc(M + dx * off, M + dy * off, R * 1.03, 0, 7); g.fill(); g.globalCompositeOperation = "source-over"; }
+      if (cov > 0.001) { // the Moon's dark limb only shows where it covers the disc (+ a thin rim of glow), never as a disc in the sky
+        g.save(); g.beginPath(); g.arc(M, M, R * 1.22, 0, 7); g.clip();
+        g.globalCompositeOperation = "destination-out"; g.fillStyle = `rgba(0,0,0,${(0.9 * Math.pow(clamp(cov), 6)).toFixed(3)})`; g.beginPath(); g.arc(M + dx * off, M + dy * off, R * 1.03, 0, 7); g.fill();
+        g.restore(); g.globalCompositeOperation = "source-over";
+      }
+      g.save(); g.beginPath(); g.arc(M, M, R, 0, 7); g.clip();
+      g.fillStyle = "#fffbea"; g.fillRect(M - R, M - R, R * 2, R * 2);
+      if (cov > 0.001) { g.globalCompositeOperation = "destination-out"; g.fillStyle = "#000"; g.beginPath(); g.arc(M + dx * off, M + dy * off, R * 1.03, 0, 7); g.fill(); }
+      g.restore(); g.globalCompositeOperation = "source-over";
       if (bead > 0.01) { // the last BEAD of sunlight on the limb
         const bx = M - dx * R * 0.99, by = M - dy * R * 0.99;
         const bg = g.createRadialGradient(bx, by, 0, bx, by, R * 0.9);
@@ -318,7 +327,7 @@ const SKY_PTS: [number, number, number, number][] = [
 ];
 const Stars: React.FC<{ o: number }> = ({ o }) => o <= 0.01 ? null : <>{SKY_PTS.map(([x, y, s, b], i) => {
   const p: V3 = [SUN[0] + x, SUN[1] + y, SUN[2] + (i % 2 ? 6 : -4)];
-  return <sprite key={i} position={p} scale={[s * 2.4, s * 2.4, 1]} renderOrder={-6}><spriteMaterial map={starTex()} color={i < 2 ? "#fff4d8" : "#e8efff"} transparent opacity={o * b * 1.4} fog={false} depthWrite={false} toneMapped={false} blending={THREE.AdditiveBlending} /></sprite>;
+  return <sprite key={i} position={p} scale={[s * 4, s * 4, 1]} renderOrder={-6}><spriteMaterial map={starTex()} color={i < 2 ? "#fff4d8" : "#e8efff"} transparent opacity={Math.min(1, o * b * 1.6)} fog={false} depthWrite={false} toneMapped={false} blending={THREE.AdditiveBlending} /></sprite>;
 })}</>;
 type Ecl = { dark: number; cov: number; cor?: number; ring?: number; bead?: number };
 /** sky dome + Sun + stars + fog + lights for the eclipse state. ONE main light (the sun) that fades out, soft fill;
@@ -339,8 +348,8 @@ const EclipseSky: React.FC<Ecl & { target?: V3; fogNear?: number; fogFar?: numbe
       shadow-camera-left={-10} shadow-camera-right={10} shadow-camera-top={10} shadow-camera-bottom={-10} shadow-camera-near={0.5} shadow-camera-far={45}>
       <object3D attach="target" position={target} />
     </directionalLight>
-    {d > 0.3 && <directionalLight position={[target[0] - 8, target[1] + 3, target[2] + 9]} intensity={0.9 * clamp((d - 0.3) / 0.7)} color="#ffb47a" />}
-    {d > 0.3 && <directionalLight position={[target[0] + 7, target[1] + 6, target[2] + 6]} intensity={0.55 * clamp((d - 0.3) / 0.7)} color="#9fb0ff" />}
+    {d > 0.3 && <directionalLight position={[target[0] - 8, target[1] + 3, target[2] + 9]} intensity={1.3 * clamp((d - 0.3) / 0.7)} color="#ffb47a" />}
+    {d > 0.3 && <directionalLight position={[target[0] + 7, target[1] + 6, target[2] + 6]} intensity={0.85 * clamp((d - 0.3) / 0.7)} color="#9fb0ff" />}
   </>;
 };
 
@@ -394,7 +403,7 @@ const TempleWorld: React.FC<WorldP> = ({ t, hero = [0, 0, 0.6], sunS, ...e }) =>
   <EclipseSky {...e} target={hero} sunS={sunS} />
   <DayGround base={DAY.sand} speck="#c99a62" y={-0.05} z={-40} />
   <mesh position={[0, 0.0, -1]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[24, 12]} /><meshLambertMaterial color={disp("#e3c08c")} /></mesh>
-  <Glb name="temple_colonnade" p={[0, 0, -8]} line={2} />
+  <Glb name="temple_colonnade" p={[0, 0, -10]} line={2} />
   <Glb name="temple_colonnade" p={[-13, 0, -4]} rot={[0, Math.PI / 2, 0]} s={0.9} line={2} />
   <Glb name="temple_colonnade" p={[2, 0, -26]} s={1.15} line={2} />
   <Glb name="stone_column" p={[11.5, 0, -1.5]} line={2} blob={1.0} />
@@ -418,7 +427,7 @@ const CrescentShade: React.FC<{ p: V3; r: number; cov: number; o?: number }> = (
         const a = rnd(i * 3 + 1) * Math.PI * 2, d = Math.sqrt(rnd(i * 3 + 2)) * W * 0.4, x = W / 2 + Math.cos(a) * d, y = H / 2 + Math.sin(a) * d * 0.95;
         const R = 9 + rnd(i * 3 + 3) * 7, off = 2 * R * (1 - q) * 1.02;
         const sc = document.createElement("canvas"); sc.width = sc.height = 64; const s = sc.getContext("2d")!;
-        s.fillStyle = "rgba(255,236,170,0.95)"; s.beginPath(); s.arc(32, 32, R, 0, 7); s.fill();
+        s.fillStyle = "rgba(255,246,200,1)"; s.beginPath(); s.arc(32, 32, R, 0, 7); s.fill();
         s.globalCompositeOperation = "destination-out"; s.beginPath(); s.arc(32 - 0.94 * off * -1, 32 - 0.33 * off * -1, R * 1.03, 0, 7); s.fill();
         c.drawImage(sc, x - 32, y - 32);
       }
@@ -437,16 +446,16 @@ const GroveWorld: React.FC<WorldP & { spots?: number }> = ({ t, hero = [0, 0, 0.
   <Glb name="acacia_tree" p={[9, 0, -9]} s={0.95} rot={[0, 2.3, 0]} line={2} />
   {[[-13, 0, -2], [14, 0, -3], [-4, 0, -16], [6, 0, -18]].map((p, i) => <Glb key={i} name="palm_tree_day" p={p as V3} rot={[0, i * 1.1, 0]} s={1.25} line={2} />)}
   <Glb name="temple_colonnade" p={[-2, 0, -30]} s={1.1} line={2} />
-  {spots > 0 && <CrescentShade p={[TREE_SH[0] + 1.2, 0, TREE_SH[2] + 2.2]} r={3.4} cov={e.cov} o={spots} />}
+  {spots > 0 && <CrescentShade p={[TREE_SH[0] + 1.2, 0, TREE_SH[2] + 2.2]} r={3.6} cov={0.72} o={spots} />}
 </>);
 /** open DESERT dunes in twilight with one fallen column (the 2114 beat) */
-const DUNES: [number, number, number, number, number][] = [[-14, -30, 22, 5, 14], [12, -40, 26, 6.5, 16], [-30, -60, 30, 8, 18], [26, -70, 30, 7, 20], [0, -90, 40, 9, 22], [-6, -18, 14, 2.4, 9]];
+const DUNES: [number, number, number, number, number][] = [[-14, -30, 22, 5, 14], [12, -40, 26, 6.5, 16], [-30, -60, 30, 8, 18], [26, -70, 30, 7, 20], [0, -90, 40, 9, 22]];
 const DesertWorld: React.FC<WorldP> = ({ t, hero = [0, 0, 0.6], sunS, ...e }) => (<>
   <EclipseSky {...e} target={hero} sunS={sunS} fogNear={50} fogFar={190} />
   <DayGround base="#e7c08a" speck="#c99a62" y={-0.05} z={-40} />
-  {DUNES.map(([x, z, w, h, d], i) => <mesh key={i} position={[x, -0.2, z]} scale={[w, h, d]} receiveShadow><sphereGeometry args={[1, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshLambertMaterial color={disp(i % 2 ? "#e2b67c" : "#d9a96e")} /></mesh>)}
+  {DUNES.map(([x, z, w, h, d], i) => <mesh key={i} position={[x, -0.2, z]} scale={[w, h, d]} receiveShadow><sphereGeometry args={[1, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshLambertMaterial color={disp(i % 2 ? "#d6a670" : "#cc9a62")} /></mesh>)}
   <Glb name="stone_column" p={[-3.4, 0, -3]} line={2} blob={1.0} />
-  <group position={[3.2, 0.62, -1.6]} rotation={[0, 0.5, Math.PI / 2]}><Glb name="stone_column" s={0.85} line={2} /></group>
+  <group position={[9.5, 0.55, -7.5]} rotation={[0, 0.5, Math.PI / 2]}><Glb name="stone_column" s={0.85} line={2} /></group>
   <Glb name="desert_mesa" p={[-40, -0.5, -130]} s={[2.4, 0.9, 1.4]} line={0} />
 </>);
 
@@ -468,7 +477,7 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
       const world = <>
         <TempleWorld t={t} {...e} hero={R} />
         <Hero p={R} look={look} pose={pose} f={f} />
-        {sub === 2 ? <Move us={us} ls={ls} at={line({ pos: [0.2, 0.45, 8.6], look: [0.6, 2.6, 0.6], fov: 58 }, { pos: [0.1, 0.4, 7.4], look: [0.6, 2.75, 0.6], fov: 58 })} />
+        {sub === 2 ? <Move us={us} ls={ls} at={line({ pos: [0.2, 0.45, 9.2], look: [0.6, 2.0, 0.6], fov: 58 }, { pos: [0.1, 0.4, 8.2], look: [0.6, 2.05, 0.6], fov: 58 })} />
           : sub ? <Move us={us} ls={ls} at={orbit([0, 1.35, 0.6], 9.2, 1.4, -0.45, 0.2, 46)} />
             : <Move us={us} ls={ls} at={line({ pos: [0.5, 13.5, 17.5], look: [0, 1.2, 0.6], fov: 48 }, { pos: [0.4, 2.8, 10.4], look: [0, 1.5, 0.6], fov: 46 })} />}
       </>;
@@ -480,7 +489,7 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
         {sub === 1 && <>
           <Readout f={u} at={ONE} icon={<ClockIcon secs={secs} />} value={hms(secs)} />
         </>}
-        {sub === 2 && <SunBar f={u} at={SUNC + 8} cov={0} />}
+        {sub === 2 && <SunBar f={u} y={640} at={SUNC + 8} cov={0} />}
       </>;
       return { world, hud, dark: 0 };
     }
@@ -492,7 +501,7 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
       if (sub === 0) {
         const world = <>
           <TempleWorld t={t} dark={0} cov={0} hero={R} />
-          <Hero p={R} look={REMY_G} pose={{ mood: "grin", armR: [0.17, 0.66], armL: [-0.17, 0.66], armRK: 1, armLK: 1 }} f={f} />
+          <Hero p={R} look={REMY_G} pose={{ mood: "grin", armR: [0.15, 0.6], armL: [-0.15, 0.6], armRK: 1, armLK: 1, front: true }} f={f} />
           <Move us={us} ls={ls} at={line({ pos: [0.2, 2.2, 6.2], look: [0, 1.75, 0.6], fov: 44 }, { pos: [0.1, 2.15, 4.6], look: [0, 1.8, 0.6], fov: 44 })} />
         </>;
         return { world, hud: <IconTile f={u} x={540} y={470} at={6} kind="glasses" check={20} />, dark: 0 };
@@ -501,7 +510,7 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
         const cov = k(us, 6, Math.max(12, ls - 4), 0, 0.12, Easing.inOut(Easing.quad));
         const world = <>
           <TempleWorld t={t} dark={0} cov={cov} hero={R} />
-          <Move us={us} ls={ls} at={line({ pos: [0, 1.6, 4], look: [SUN[0], SUN[1] - 3.2, SUN[2]], fov: 17 }, { pos: [0, 1.6, 4], look: [SUN[0], SUN[1] - 2.8, SUN[2]], fov: 13 })} />
+          <Move us={us} ls={ls} at={line({ pos: [-2, 12, 6], look: [SUN[0], SUN[1] - 3.2, SUN[2]], fov: 17 }, { pos: [-2, 12, 6], look: [SUN[0], SUN[1] - 2.8, SUN[2]], fov: 13 })} />
         </>;
         return { world, hud: <SunBar f={u} at={-99} cov={cov} />, dark: 0 };
       }
@@ -522,7 +531,7 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
     }
     case "strange": {
       // sub 0 = PULL BACK (reveal): from Remy out to the whole courtyard in the strange, steely 90 % light
-      // sub 1 = TOP-DOWN (lowering): straight down on Remy and a column - their shadows now crisp and dark
+      // sub 1 = HIGH-ANGLE PUSH-IN: from high above, pushing down onto Remy - his shadow and the columns' now crisp and dark
       const cov = sub ? 0.92 : 0.9, dark = sub ? 0.4 : 0.36;
       if (!sub) {
         const world = <>
@@ -535,7 +544,7 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
       const world = <>
         <TempleWorld t={t} dark={dark} cov={cov} hero={R} />
         <Hero p={R} look={REMY_G} pose={{ mood: "shock", arms: "point", armK: 0.7, lookX: -0.6 }} f={f} dark={0.2} shO={0.85} />
-        <Move us={us} ls={ls} at={line({ pos: [0.3, 15, 4.2], look: [-0.6, 0, 0.0], fov: 46 }, { pos: [0.25, 11, 3.3], look: [-0.6, 0, 0.1], fov: 46 })} />
+        <Move us={us} ls={ls} at={line({ pos: [1.2, 9.5, 11.5], look: [-0.4, 0.6, -0.2], fov: 46 }, { pos: [0.9, 7.0, 8.6], look: [-0.4, 0.7, -0.2], fov: 46 })} />
       </>;
       return { world, hud: <SunBar f={u} at={-99} cov={cov} />, dark };
     }
@@ -543,12 +552,11 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
       // TRACKING (low, along the ground) under the acacia: the dappled shade is full of little crescent suns; Remy
       // (glasses on) crouches and points down at them; a crescent tile is the key for the morph out
       const cov = 0.93, dark = 0.42;
-      const e = shotE(us, ls);
-      const P: V3 = [TREE_SH[0] + 2.6, 0, TREE_SH[2] + 3.9];
+      const P: V3 = [-0.3, 0, -0.2];
       const world = <>
         <GroveWorld t={t} dark={dark} cov={cov} hero={P} spots={drawOn(u, 4, 16)} />
-        <Hero p={P} look={REMY_G} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: -0.6, hunch: 0.6 }} f={f} dark={0.2} />
-        <Move us={us} ls={ls} at={line({ pos: [P[0] - 3.6, 1.3, P[2] + 5.2], look: [P[0] - 1.6, 0.6, P[2] - 1.2], fov: 48 }, { pos: [P[0] - 1.6, 1.4, P[2] + 5.0], look: [P[0] - 1.0, 0.7, P[2] - 1.2], fov: 48 })} />
+        <Hero p={P} look={REMY_G} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.6 }} f={f} dark={0.3} />
+        <Move us={us} ls={ls} at={line({ pos: [-2.4, 3.7, 7.4], look: [-0.9, 0.7, -1.0], fov: 48 }, { pos: [0.2, 3.6, 7.0], look: [-0.3, 0.7, -1.0], fov: 48 })} />
       </>;
       return { world, hud: <IconTile f={u} x={540} y={620} at={C("little crescents.", 40) + 2} kind="crescent" color={AMBER} />, dark };
     }
@@ -560,8 +568,8 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
       const world = <>
         <TempleWorld t={t} dark={dark} cov={cov} hero={R} />
         <Hero p={R} look={REMY_G} pose={{ mood: "worry", arms: "chest", nerv: 0.6 }} f={f} dark={dark} />
-        {sub ? <Move us={us} ls={ls} at={orbit([0, 1.4, 0.6], 8.6, 1.3, 0.35, -0.3, 46)} />
-          : <Move us={us} ls={ls} at={dollyZoom([0, 1.5, 0.6], [0.05, 0.08, 1], 6.5, 15, 50)} />}
+        {sub ? <Move us={us} ls={ls} at={orbit([0, 1.25, 0.6], 9.6, 1.3, 0.35, -0.3, 46)} />
+          : <Move us={us} ls={ls} at={dollyZoom([0, 1.25, 0.6], [0.05, 0.08, 1], 7.5, 16, 50)} />}
       </>;
       const hud = <Readout f={u} at={sub ? -99 : 6} icon={<IconPath kind="thermo" color={temp < 36 ? CYAN : GOLD} />} value={`${temp.toFixed(1)} °C`} color={mixHex("#bfeeff", GOLD, clamp((temp - 33) / 6))} />;
       return { world, hud, dark };
@@ -575,7 +583,7 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
       const dark = k(u, 0, DIS + 8, 0.6, 0.82);
       const world = <>
         <TempleWorld t={t} dark={dark} cov={cov >= 0.999 ? 1 : cov} cor={cov >= 0.999 ? Math.max(0.02, cor) : 0} bead={bead} hero={R} />
-        <Move us={us} ls={ls} at={line({ pos: [0, 1.6, 4], look: [SUN[0], SUN[1] - 3, SUN[2]], fov: 15 }, { pos: [0, 1.6, 4], look: [SUN[0], SUN[1] - 2.6, SUN[2]], fov: 11 })} />
+        <Move us={us} ls={ls} at={line({ pos: [-2, 12, 6], look: [SUN[0], SUN[1] - 3, SUN[2]], fov: 15 }, { pos: [-2, 12, 6], look: [SUN[0], SUN[1] - 2.6, SUN[2]], fov: 11 })} />
       </>;
       return { world, hud: <SunBar f={u} at={-99} cov={Math.min(cov, u > DIS + 4 ? 1 : 0.99)} />, dark };
     }
@@ -589,14 +597,14 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
         const world = <>
           <TempleWorld t={t} {...e} hero={R} />
           <Hero p={R} look={REMY_G} pose={{ mood: "shock", arms: "down", lookX: 0.3 }} f={f} dark={1} />
-          <Move us={us} ls={ls} at={line({ pos: [0.6, 6.5, 12.5], look: [8, 22, -50], fov: 50 }, { pos: [0.4, 2.6, 10.2], look: [1.2, 3.4, -4], fov: 50 })} />
+          <Move us={us} ls={ls} at={line({ pos: [0.6, 7.5, 15.5], look: [8, 26, -50], fov: 60 }, { pos: [0.0, 1.0, 11.0], look: [0.6, 3.1, 0], fov: 62 })} />
         </>;
         return { world, dark: 1 };
       }
       const off = u >= OFF;
       const world = <>
         <TempleWorld t={t} {...e} hero={R} />
-        <Hero p={R} look={off ? REMY_UP : REMY_G} pose={off ? { mood: "grin", arms: "up", armK: 0.7, lookX: 0.3 } : { mood: "smile", armR: [0.17, 0.66], armL: [-0.17, 0.66] }} f={f} dark={1} />
+        <Hero p={R} look={off ? REMY_UP : REMY_G} pose={off ? { mood: "grin", arms: "up", armK: 0.7, lookX: 0.3 } : { mood: "smile", armR: [0.15, 0.6], armL: [-0.15, 0.6], front: true }} f={f} dark={1} />
         <Move us={us} ls={ls} at={line({ pos: [0.3, 2.3, 6.8], look: [0.2, 1.85, 0.6], fov: 46 }, { pos: [0.2, 2.2, 5.2], look: [0.15, 1.9, 0.6], fov: 46 })} />
       </>;
       return { world, hud: <TotalTimer f={f} u={u} at={OFF} A={A} />, dark: 1 };
@@ -604,20 +612,20 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
     case "twilight": {
       // sub 0 = PULL BACK (reveal): from Remy out to the courtyard in twilight - an orange glow all round the horizon
       // sub 1 = PUSH-IN (tele, sky): on the black disc and the glowing corona
-      // sub 2 = CRANE UP (rise): from Remy (glasses up, looking up) rising to the sky with bright planets and stars
+      // sub 2 = TILT-UP REVEAL (dolly out + tilt): from Remy (glasses up) up to the sky with bright planets and stars
       const e: Ecl = { dark: 1, cov: 1, cor: 1 };
-      const timer = <TotalTimer f={f} u={u} at={-99} A={A} />;
+      const timer = <TotalTimer f={f} u={u} at={-99} A={A} y={sub === 2 ? 640 : 430} />;
       if (sub === 1) {
         const world = <>
           <TempleWorld t={t} {...e} hero={R} />
-          <Move us={us} ls={ls} at={line({ pos: [0, 1.6, 4], look: [SUN[0], SUN[1] - 2.0, SUN[2]], fov: 28 }, { pos: [0, 1.6, 4], look: [SUN[0], SUN[1] - 1.4, SUN[2]], fov: 19 })} />
+          <Move us={us} ls={ls} at={line({ pos: [-2, 12, 6], look: [SUN[0], SUN[1] - 2.0, SUN[2]], fov: 28 }, { pos: [-2, 12, 6], look: [SUN[0], SUN[1] - 1.4, SUN[2]], fov: 19 })} />
         </>;
         return { world, hud: timer, dark: 1 };
       }
       const world = <>
         <TempleWorld t={t} {...e} hero={R} />
         <Hero p={R} look={REMY_UP} pose={sub ? { mood: "shock", arms: "point", armK: 0.9, lookX: 0.5 } : { mood: "grin", arms: "up", armK: 0.9 }} f={f} dark={1} />
-        {sub ? <Move us={us} ls={ls} at={line({ pos: [-0.8, 1.6, 8.4], look: [0.6, 2.4, 0], fov: 56 }, { pos: [-1.4, 3.2, 9.6], look: [4, 12, -30], fov: 60 })} />
+        {sub ? <Move us={us} ls={ls} at={line({ pos: [-0.4, 1.2, 8.4], look: [0.2, 1.5, 0.6], fov: 50 }, { pos: [-1.0, 1.0, 11.5], look: [0.8, 3.2, 0], fov: 62 })} />
           : <Move us={us} ls={ls} at={line({ pos: [0.4, 2.3, 7.2], look: [0, 1.6, 0.6], fov: 46 }, { pos: [1.4, 5.0, 19.5], look: [0, 3.4, -2.5], fov: 52 })} />}
       </>;
       return { world, hud: timer, dark: 1 };
@@ -628,14 +636,16 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
       const e: Ecl = { dark: 1, cov: 1, cor: 1 };
       const Q = C("go quiet,", 18);
       const ee = shotE(us, ls);
-      const P: V3 = [-1.4, 0, 1.6];
+      const P: V3 = [0.2, 0, -2.4];
       const hop = 1 - clamp((u - Q) / 12);
-      const bx: V3[] = [[-1.6, 3.9, 1.3], [-0.4, 4.0, 1.9], [1.1, 3.95, 1.6], [2.4, 3.85, 0.7], [-2.6, 3.8, 0.2]];
+      // birds perch along a fallen stone column under the acacia (shaft top ~1.15)
+      const bx = [-1.5, -0.6, 0.4, 1.3, 2.2];
       const world = <>
         <GroveWorld t={t} {...e} hero={P} />
-        {bx.map((b, i) => <Bird key={i} p={[TREE[0] + b[0], b[1], TREE[2] + b[2]]} rot={i % 2 ? 0.4 : Math.PI - 0.4} f={f} hop={hop} i={i} />)}
-        <Hero p={P} look={REMY_UP} pose={{ mood: "smile", arms: "point", armK: 0.6, lookX: 0.5 }} f={f} dark={1} />
-        <Move us={us} ls={ls} at={() => ({ pos: [-2.6 + 2.6 * ee, 3.0, 9.4], look: [-0.8 + 1.4 * ee, 2.9, 0.4], fov: 46 })} />
+        <group position={[3.4, 0.645, 0.3]} rotation={[0, 0, Math.PI / 2]}><Glb name="stone_column" s={0.8} line={2} /></group>
+        {bx.map((x, i) => <Bird key={i} p={[x, 1.13, 0.3 + (i % 2) * 0.12]} rot={i % 2 ? -0.5 : Math.PI + 0.5} f={f} hop={hop} i={i} s={1.9} />)}
+        <Hero p={P} look={REMY_UP} pose={{ mood: "smile", arms: "point", armK: 0.7, lookX: 0.6 }} f={f} dark={1} />
+        <Move us={us} ls={ls} at={() => ({ pos: [-0.9 + 1.1 * ee, 2.4, 7.6], look: [0.0 + 0.3 * ee, 1.5, -0.6], fov: 46 })} />
       </>;
       const hud = <>
         <TotalTimer f={f} u={u} at={-99} A={A} />
@@ -651,8 +661,8 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
       const world = <>
         <TempleWorld t={t} {...e} hero={R} />
         <Hero p={R} look={REMY_UP} pose={sub ? { mood: "laugh", arms: "up", armK: 0.8 } : { mood: "grin", arms: "point", armK: 0.8, lookX: 0.5 }} f={f} dark={1} />
-        {sub ? <Move us={us} ls={ls} at={line({ pos: [0.3, 2.2, 17.5], look: [0, 3.4, -1], fov: 46 }, { pos: [0.3, 2.0, 15.6], look: [0, 3.3, -1], fov: 46 })} />
-          : <Move us={us} ls={ls} at={orbit([0, 1.45, 0.6], 9.0, 1.2, -0.4, 0.35, 46)} />}
+        {sub ? <Move us={us} ls={ls} at={line({ pos: [0.3, 1.25, 17.5], look: [0, 3.0, -1], fov: 46 }, { pos: [0.3, 1.2, 15.8], look: [0, 3.0, -1], fov: 46 })} />
+          : <Move us={us} ls={ls} at={orbit([0, 1.25, 0.6], 10, 1.2, -0.4, 0.35, 46)} />}
       </>;
       const rows = [
         { label: "2027", fill: 1, value: "6:22", color: GOLD, at: 4 },
@@ -681,7 +691,7 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
       const world = <>
         <DesertWorld t={t} {...e} hero={R} />
         <Hero p={R} look={REMY_UP} pose={{ mood: "deadpan", arms: "shrug", lookX: 0.3 }} f={f} dark={1} />
-        <Move us={us} ls={ls} at={dollyZoom([0, 1.5, 0.6], [0.06, 0.1, 1], 6.5, 14.5, 50)} />
+        <Move us={us} ls={ls} at={dollyZoom([0, 1.25, 0.6], [0.06, 0.1, 1], 7.5, 16, 50)} />
       </>;
       const tl = drawOn(u, 4, 18), q = clamp((u - 8) / Math.max(10, Y - 4));
       const hud = <>
@@ -706,15 +716,16 @@ const build = (id: string, f: number, u: number, len: number, C: Cue, sub: numbe
         const dark = 1 - 0.3 * ring;
         const world = <>
           <TempleWorld t={t} dark={dark} cov={1} cor={1 - 0.5 * ring} ring={ring} hero={R} />
-          <Hero p={R} look={REMY_UP} pose={{ mood: "sleep", armR: [0.075, 0.68], armL: [-0.075, 0.68], armRK: 1, armLK: 1 }} f={f} dark={dark} />
-          <Move us={us} ls={ls} at={line({ pos: [-0.6, 1.3, 7.0], look: [0.6, 2.4, 0], fov: 56 }, { pos: [-0.9, 1.4, 8.6], look: [0.9, 2.7, 0], fov: 58 })} />
+          <Hero p={R} look={REMY_UP} pose={{ mood: "sleep", armR: [0.075, 0.6], armL: [-0.075, 0.6], armRK: 1, armLK: 1, front: true }} f={f} dark={dark} />
+          <Move us={us} ls={ls} at={line({ pos: [-0.5, 0.6, 8.4], look: [0.5, 2.0, 0.6], fov: 58 }, { pos: [-0.7, 0.6, 9.8], look: [0.6, 2.2, 0.6], fov: 60 })} />
         </>;
-        return { world, dark };
+        const fl = clamp((us - 2) / 3) * (1 - clamp((us - 5) / 16));
+        return { world, hud: fl > 0.01 ? <rect x={0} y={0} width={1080} height={1920} fill="#fffbea" opacity={0.55 * fl} /> : undefined, dark };
       }
       const e = shotE(us, ls), dark = 0.55 - 0.4 * e, cov = 0.985 - 0.04 * e;
       const world = <>
         <TempleWorld t={t} dark={dark} cov={cov} hero={R} />
-        <Hero p={R} look={REMY_G} pose={{ mood: "grin", armR: [0.17, 0.66], armL: [-0.17, 0.66], armRK: 1 - clamp((us - 14) / 10), armLK: 1 - clamp((us - 14) / 10) }} f={f} dark={dark} />
+        <Hero p={R} look={REMY_G} pose={{ mood: "grin", armR: [0.15, 0.6], armL: [-0.15, 0.6], armRK: 1 - clamp((us - 14) / 10), armLK: 1 - clamp((us - 14) / 10), front: us < 20 }} f={f} dark={dark} />
         <Move us={us} ls={ls} at={line({ pos: [0.3, 2.3, 6.9], look: [0.1, 1.8, 0.6], fov: 46 }, { pos: [0.2, 2.2, 5.3], look: [0.1, 1.85, 0.6], fov: 46 })} />
       </>;
       return { world, hud: <IconTile f={u} x={540} y={470} at={2} kind="glasses" check={10} />, dark };

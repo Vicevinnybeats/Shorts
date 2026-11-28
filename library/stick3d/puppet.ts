@@ -16,6 +16,8 @@ export type Pose = {
   /** eyelid droop 0 (open) .. 1 (closed); eye bags 0..1; head nod 0..1 (head drops toward the chest, microsleep) */
   lids?: number; bags?: number; nod?: number;
   arms?: Arms; armK?: number; armR?: [number, number]; armL?: [number, number]; armRK?: number; armLK?: number; /* IK hand targets in puppet-height units: x from body centre (screen right +), y from feet up */ nerv?: number; sweat?: number; squash?: number; tilt?: number; lookX?: number; flip?: boolean; hunch?: number; air?: number;
+  /** draw the arms again IN FRONT of the face (hands over the eyes / on the glasses) - additive, wi-eclipse-2027 */
+  front?: boolean;
 };
 export const INK = "#0b0d1a";
 const sh = (c: CanvasRenderingContext2D, color: string, f: () => void) => { c.save(); f(); c.restore(); };
@@ -46,6 +48,7 @@ export function drawPuppet(c: CanvasRenderingContext2D, W: number, H: number, lo
   const mode = p.arms ?? "down", ak = p.armK ?? 1;
   const hr = W * 0.275;
   const hyBase = bodyTop - hr * 0.5, hxBase = cx + hunch * 14 * S;
+  const armsFront: [number, number, number, number, number, number][] = [];
   for (const s of [-1, 1]) {
     const swing = moving ? Math.sin(w! + (s > 0 ? 0 : Math.PI)) * 30 * S * amp : 0;
     const sx = cx + s * bodyW * 0.46, sy = bodyTop + bodyH * 0.22;
@@ -64,6 +67,7 @@ export function drawPuppet(c: CanvasRenderingContext2D, W: number, H: number, lo
     ex += tremble; ey += tremble * 0.6;
     c.lineWidth = 9 * S; c.beginPath(); c.moveTo(sx, sy); c.quadraticCurveTo((sx + ex) / 2 + s * bend, (sy + ey) / 2 + 12 * S, ex, ey); c.stroke();
     c.fillStyle = INK; c.beginPath(); c.arc(ex, ey, 13 * S, 0, 7); c.fill();
+    armsFront.push([sx, sy, ex, ey, s, bend]);
   }
   // torso
   const torso = () => { c.beginPath(); c.moveTo(cx - bodyW / 2, bodyTop + 26 * S); c.quadraticCurveTo(cx - bodyW / 2 - 10 * S, bodyTop + bodyH * 0.9, cx, bodyTop + bodyH); c.quadraticCurveTo(cx + bodyW / 2 + 10 * S, bodyTop + bodyH * 0.9, cx + bodyW / 2, bodyTop + 26 * S); c.quadraticCurveTo(cx, bodyTop - 16 * S, cx - bodyW / 2, bodyTop + 26 * S); };
@@ -186,6 +190,11 @@ export function drawPuppet(c: CanvasRenderingContext2D, W: number, H: number, lo
       c.strokeStyle = "rgba(220,230,255,.55)"; c.lineWidth = 3 * S; c.beginPath(); c.moveTo(ex - lw / 2 + 2 * S, gy - lh / 2 + 8 * S); c.lineTo(ex - 4 * S, gy - lh / 2 + 4 * S); c.stroke();
       c.strokeStyle = INK; c.lineWidth = 6 * S;
     }
+  }
+  if (p.front) for (const [sx, sy, ex, ey, s, bend] of armsFront) { // forearms + hands in front of the face
+    const mx = (sx + ex) / 2 + s * bend, my = (sy + ey) / 2 + 12 * S;
+    c.strokeStyle = INK; c.lineWidth = 9 * S; c.beginPath(); c.moveTo(mx * 0.5 + ex * 0.5, my * 0.5 + ey * 0.5); c.quadraticCurveTo((mx + ex) / 2, (my + ey) / 2, ex, ey); c.stroke();
+    c.fillStyle = look.skin; c.lineWidth = 5 * S; c.beginPath(); c.arc(ex, ey, 16 * S, 0, 7); c.fill(); c.stroke();
   }
   if (look.hat) { c.fillStyle = look.hat; c.lineWidth = 8 * S; c.beginPath(); c.ellipse(hx, hy - hr * 0.8, hr * 0.95, hr * 0.28, 0, Math.PI, 0); c.fill(); c.stroke(); }
   c.restore();
