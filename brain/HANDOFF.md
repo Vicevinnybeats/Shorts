@@ -3,8 +3,8 @@ Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on thi
 
 ## NOW (open items, in order)
 >>> START HERE (2026-11-28, later): Live Events #1 = ECLIPSE (episodes/wi-eclipse-2027). Script approved, built
->>> (5a1c626, 24 shots, stills checked: no double text, glasses safe). GO_FINAL pushed -> render-final RUNNING.
->>> Next: check final frame sheet (double text + cue timing with real Algieba voice) -> send preview -> Drive only after OK.
+>>> (5a1c626). RENDERED (run 46177343002, 78 s) + final frame sheet checked (cues in sync, no double text, glasses safe)
+>>> + PREVIEW SENT 2026-11-28 19:20. WAITING for owner verdict -> Drive (brain/drive.md) only after approval.
 >>> Known small issues: bird covers Remy's face (birds shot), card D text small, Sun drawn ~30 deg high (real ~75).
 >>> Earlier START HERE (2026-11-28): What If 1-9 (all GTA 6) are DONE and in Drive "What if" folder (mp4 + txt each).
 >>> NEXT: owner picks from the non-GTA LIVE-EVENT "what if / imagine" ideas in brain/topics.md (eclipse 2027, moon

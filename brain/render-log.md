@@ -611,3 +611,4 @@ Open: birds partly cover Remy's face in the birds shot; card D text is small; Su
 | 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (0-388) | 20 | 4105 | success (run 46177343002) |
 | 2026-11-28 19:07 | render-final | wi-eclipse-2027 | assemble | 2 | 4107 | success (run 46177343002) |
 | 2026-11-28 19:07 | render-final | wi-eclipse-2027 | log | 1 | 4108 | success (run 46177343002) |
+2026-11-28 19:20 wi-eclipse-2027 final (run 46177343002, 77.8 s) checked on a 30-frame sheet from preview.mp4: cues in sync with Algieba, glasses off only on 'off' / back on at sunlight, no double text. Preview sent to owner; waiting.
