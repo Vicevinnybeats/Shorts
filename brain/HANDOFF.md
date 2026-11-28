@@ -2,6 +2,11 @@
 Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on this branch). Repo is PUBLIC.
 
 ## NOW (open items, in order)
+>>> START HERE (2026-11-28): What If 1-9 (all GTA 6) are DONE and in Drive "What if" folder (mp4 + txt each).
+>>> NEXT: owner picks from the non-GTA LIVE-EVENT "what if / imagine" ideas in brain/topics.md (eclipse 2027, moon
+>>> landing 1969, rocket launch, World Cup final, Woodstock). Then: fact-check -> script.txt + RESEARCH.md -> one builder
+>>> per video using brain/BUILDER-BRIEF.md (worktree, max 2 renders queued) -> check frame sheet for double text ->
+>>> GO_FINAL -> send preview -> Drive after approval (brain/drive.md flow). Older items below are history.
 0. (2026-11-27) Owner approved GTA 6 #7-#9 (What if / Imagine, not game-vs-real): wi-gta-snow, wi-gta-npc,
    wi-gta-respawn - built (#7 c018803, #8 d9fe365, #9 a3722fd); all three GO_FINAL renders queued -> check, send
    previews. ALL THREE RENDERED + SENT: #9 respawn (run 45982716765, 78 s, clean colours), #7 snow (run
