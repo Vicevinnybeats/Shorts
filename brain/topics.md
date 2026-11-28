@@ -168,3 +168,18 @@ Rules: every number sourced before scripting; no leaks/rumours; "GTA 6" only as 
      trees below ~10 C; palms, crops, people unprepared - sourced)
   9. What If You Respawned at a Random Spot on Earth? (~71% water, deserts, Antarctica, chance of landing in a city -
      sourced probabilities, Remy respawns again and again)
+
+## NON-GTA LIVE-EVENT "What if / Imagine" - PROPOSED 2026-11-27, written down 2026-11-28, WAITING for owner pick
+(Facts below are from memory = TO VERIFY in RESEARCH.md before any script.)
+A. Imagine You Stood Under the Longest Eclipse of Your Life (2 Aug 2027, totality up to ~6 min 20 s near Luxor, Egypt).
+   Spine: countdown to totality, light % bar dropping, temperature falls, birds go quiet, stars at noon. Safety line on eyes.
+B. Imagine You Were in Mission Control, 20 July 1969 (Apollo 11 landing). Spine: FUEL SECONDS LEFT counter (~25-60 s,
+   verify), 1202 alarms, "The Eagle has landed". Hundreds of millions watched live (verify estimate).
+C. What If You Stood Next to a Rocket at Launch? Spine: DISTANCE meter + loudness dB bar (why crowds stand miles away),
+   ground shake, sound arriving late (speed of sound ~343 m/s). Generic rocket, no brand logos.
+D. Imagine You Were in the Stadium for a World Cup Final. Spine: CROWD NOISE dB, heart-rate bar through extra time +
+   penalties; billion-plus TV audience (verify); why crowds feel like one (collective effervescence / synchrony studies).
+   Our own fictional teams + stadium, no real club/FIFA branding.
+E. Imagine You Were at Woodstock, Aug 1969. Spine: CROWD counter (~400,000, planned for far fewer - verify), rain,
+   traffic jams, food running out, DAY 1-3 chapters. No real performer likenesses or songs.
+Status: idea - owner picks; then fact-check -> script.txt + RESEARCH.md -> one builder (brain/BUILDER-BRIEF.md).
