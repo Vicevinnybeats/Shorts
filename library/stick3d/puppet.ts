@@ -6,6 +6,9 @@ export type Look = {
   beanie?: string; beanieBand?: string; pom?: string;
   /** shirt collar points under the chin (colour) - Randy 1964 */
   collar?: string;
+  /** solar-eclipse viewing glasses (frame colour): black filter lenses over the eyes; eclipseUp = pushed up on the
+   *  forehead/beanie (OFF the eyes, only for totality) - additive, wi-eclipse-2027 */
+  eclipse?: string; eclipseUp?: boolean;
 };
 export type Arms = "down" | "up" | "hold" | "point" | "head" | "chest" | "box" | "shrug";
 export type Pose = {
@@ -172,6 +175,17 @@ export function drawPuppet(c: CanvasRenderingContext2D, W: number, H: number, lo
     c.strokeStyle = "rgba(0,0,0,.25)"; c.lineWidth = 3 * S; for (let k = -3; k <= 3; k++) { c.beginPath(); c.moveTo(hx + k * hr * 0.26, by - 4 * S); c.quadraticCurveTo(hx + k * hr * 0.2, hy - hr * 0.9, hx + k * hr * 0.12, hy - hr * 1.02); c.stroke(); }
     c.strokeStyle = INK; c.fillStyle = look.beanieBand ?? look.beanie; c.lineWidth = 7 * S; c.beginPath(); c.roundRect(hx - hr * 1.06, by - hr * 0.08, hr * 2.12, hr * 0.32, 8 * S); c.fill(); c.stroke();
     c.fillStyle = look.pom ?? look.beanieBand ?? "#fff"; c.lineWidth = 6 * S; c.beginPath(); c.arc(hx + pb, hy - hr * 1.12, hr * 0.17, 0, 7); c.fill(); c.stroke();
+  }
+  if (look.eclipse) { // eclipse glasses: card frame + two black filter lenses (silver glint), side arms to the ears
+    const gy = look.eclipseUp ? hy - hr * 0.5 : eyeY, lw = 38 * S, lh = 30 * S;
+    c.strokeStyle = INK; c.fillStyle = look.eclipse; c.lineWidth = 6 * S;
+    c.beginPath(); c.roundRect(ex0 - lw - 4 * S, gy - lh / 2 - 7 * S, ex1 - ex0 + lw * 2 + 8 * S, lh + 14 * S, 12 * S); c.fill(); c.stroke();
+    for (const s of [-1, 1]) { c.beginPath(); c.moveTo(hx + s * (ex1 - ex0 + lw * 2) / 2, gy - 4 * S); c.lineTo(hx + s * hr * 0.98, gy - 10 * S); c.stroke(); }
+    for (const ex of [ex0, ex1]) {
+      c.fillStyle = "#07080e"; c.beginPath(); c.roundRect(ex - lw / 2 - 4 * S, gy - lh / 2, lw + 8 * S, lh, 10 * S); c.fill(); c.stroke();
+      c.strokeStyle = "rgba(220,230,255,.55)"; c.lineWidth = 3 * S; c.beginPath(); c.moveTo(ex - lw / 2 + 2 * S, gy - lh / 2 + 8 * S); c.lineTo(ex - 4 * S, gy - lh / 2 + 4 * S); c.stroke();
+      c.strokeStyle = INK; c.lineWidth = 6 * S;
+    }
   }
   if (look.hat) { c.fillStyle = look.hat; c.lineWidth = 8 * S; c.beginPath(); c.ellipse(hx, hy - hr * 0.8, hr * 0.95, hr * 0.28, 0, Math.PI, 0); c.fill(); c.stroke(); }
   c.restore();
