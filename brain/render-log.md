@@ -601,3 +601,4 @@ blocked by columns, Sun hidden behind lintel/HUD, Moon showed as a blue disc, fi
 top-down billboard read flat, crescents read as rings). NO DOUBLE TEXT and GLASSES SAFETY checked on every still.
 Contact sheet library/previews/whatif/wi-eclipse-2027-stick3d.png. Not rendered, no GO_FINAL: owner decides.
 Open: birds partly cover Remy's face in the birds shot; card D text is small; Sun drawn ~30 deg high (real ~75 deg) for framing.
+| 2026-11-28 18:43 | render-stills | wi-eclipse-2027  | stills | 2 | 4012 | running (run 46177261909) |
