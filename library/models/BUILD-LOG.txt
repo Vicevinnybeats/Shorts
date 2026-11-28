@@ -1,7 +1,11 @@
-build 2026-11-27T10:31:46Z commit 9d1eaf5 blender Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
-alligator: ok glb=245168B preview=yes
+build 2026-11-28T18:19:28Z commit 732be47 blender Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-14 23:31:34)
+acacia_tree: ok glb=61292B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/alligator.glb 245168 bytes
+    MODEL OK library/models/acacia_tree.glb 61292 bytes
+    PREVIEW OK library/models/previews/acacia_tree.png
+alligator: ok glb=246648B preview=yes
+    EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+    MODEL OK library/models/alligator.glb 246648 bytes
     PREVIEW OK library/models/previews/alligator.png
 arm_cast: ok glb=100216B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
@@ -23,9 +27,9 @@ bed_modern: ok glb=96096B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/bed_modern.glb 96096 bytes
     PREVIEW OK library/models/previews/bed_modern.png
-blood_bag_stand: ok glb=155496B preview=yes
+blood_bag_stand: ok glb=154764B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/blood_bag_stand.glb 155496 bytes
+    MODEL OK library/models/blood_bag_stand.glb 154764 bytes
     PREVIEW OK library/models/previews/blood_bag_stand.png
 broom: ok glb=91280B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
@@ -35,9 +39,9 @@ buoy: ok glb=58288B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/buoy.glb 58288 bytes
     PREVIEW OK library/models/previews/buoy.png
-burger: ok glb=104384B preview=yes
+burger: ok glb=104996B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/burger.glb 104384 bytes
+    MODEL OK library/models/burger.glb 104996 bytes
     PREVIEW OK library/models/previews/burger.png
 bus_stop: ok glb=132764B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
@@ -79,9 +83,9 @@ couch: ok glb=85428B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/couch.glb 85428 bytes
     PREVIEW OK library/models/previews/couch.png
-crash_dummy: ok glb=169268B preview=yes
+crash_dummy: ok glb=172228B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/crash_dummy.glb 169268 bytes
+    MODEL OK library/models/crash_dummy.glb 172228 bytes
     PREVIEW OK library/models/previews/crash_dummy.png
 cyan_coupe: ok glb=91252B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
@@ -123,17 +127,17 @@ golf_flag: ok glb=71228B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/golf_flag.glb 71228 bytes
     PREVIEW OK library/models/previews/golf_flag.png
-hospital_bed: ok glb=113900B preview=yes
+hospital_bed: ok glb=114632B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/hospital_bed.glb 113900 bytes
+    MODEL OK library/models/hospital_bed.glb 114632 bytes
     PREVIEW OK library/models/previews/hospital_bed.png
 ice_floe: ok glb=53504B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/ice_floe.glb 53504 bytes
     PREVIEW OK library/models/previews/ice_floe.png
-iguana: ok glb=243948B preview=yes
+iguana: ok glb=245424B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/iguana.glb 243948 bytes
+    MODEL OK library/models/iguana.glb 245424 bytes
     PREVIEW OK library/models/previews/iguana.png
 kitchen_counter: ok glb=131912B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
@@ -155,9 +159,9 @@ lifeguard_chair: ok glb=198420B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/lifeguard_chair.glb 198420 bytes
     PREVIEW OK library/models/previews/lifeguard_chair.png
-manatee: ok glb=145876B preview=yes
+manatee: ok glb=151784B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/manatee.glb 145876 bytes
+    MODEL OK library/models/manatee.glb 151784 bytes
     PREVIEW OK library/models/previews/manatee.png
 map_pin: ok glb=67832B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
@@ -167,9 +171,9 @@ mic_stand: ok glb=61680B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/mic_stand.glb 61680 bytes
     PREVIEW OK library/models/previews/mic_stand.png
-office_desk: ok glb=146700B preview=yes
+office_desk: ok glb=148168B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/office_desk.glb 146700 bytes
+    MODEL OK library/models/office_desk.glb 148168 bytes
     PREVIEW OK library/models/previews/office_desk.png
 palm_tree: ok glb=242904B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
@@ -195,17 +199,17 @@ pizza_box: ok glb=12364B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/pizza_box.glb 12364 bytes
     PREVIEW OK library/models/previews/pizza_box.png
-plaster: ok glb=158236B preview=yes
+plaster: ok glb=157624B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/plaster.glb 158236 bytes
+    MODEL OK library/models/plaster.glb 157624 bytes
     PREVIEW OK library/models/previews/plaster.png
 pool_ladder: ok glb=76832B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/pool_ladder.glb 76832 bytes
     PREVIEW OK library/models/previews/pool_ladder.png
-potato_sack: ok glb=129316B preview=yes
+potato_sack: ok glb=128464B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/potato_sack.glb 129316 bytes
+    MODEL OK library/models/potato_sack.glb 128464 bytes
     PREVIEW OK library/models/previews/potato_sack.png
 power_plant: ok glb=272724B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
@@ -227,6 +231,10 @@ skyscraper_roof: ok glb=231020B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/skyscraper_roof.glb 231020 bytes
     PREVIEW OK library/models/previews/skyscraper_roof.png
+small_bird: ok glb=81432B preview=yes
+    EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+    MODEL OK library/models/small_bird.glb 81432 bytes
+    PREVIEW OK library/models/previews/small_bird.png
 smartphone: ok glb=18528B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/smartphone.glb 18528 bytes
@@ -251,13 +259,17 @@ stairwell: ok glb=153628B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/stairwell.glb 153628 bytes
     PREVIEW OK library/models/previews/stairwell.png
+stone_column: ok glb=106844B preview=yes
+    EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+    MODEL OK library/models/stone_column.glb 106844 bytes
+    PREVIEW OK library/models/previews/stone_column.png
 stopwatch: ok glb=113848B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/stopwatch.glb 113848 bytes
     PREVIEW OK library/models/previews/stopwatch.png
-store_shelf: ok glb=345392B preview=yes
+store_shelf: ok glb=344540B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
-    MODEL OK library/models/store_shelf.glb 345392 bytes
+    MODEL OK library/models/store_shelf.glb 344540 bytes
     PREVIEW OK library/models/previews/store_shelf.png
 suitcase: ok glb=83068B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
@@ -267,6 +279,10 @@ swim_ring: ok glb=105596B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/swim_ring.glb 105596 bytes
     PREVIEW OK library/models/previews/swim_ring.png
+temple_colonnade: ok glb=532720B preview=yes
+    EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+    MODEL OK library/models/temple_colonnade.glb 532720 bytes
+    PREVIEW OK library/models/previews/temple_colonnade.png
 toy_car: ok glb=55252B preview=yes
     EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
     MODEL OK library/models/toy_car.glb 55252 bytes
