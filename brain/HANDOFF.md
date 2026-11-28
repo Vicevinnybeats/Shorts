@@ -2,9 +2,10 @@
 Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on this branch). Repo is PUBLIC.
 
 ## NOW (open items, in order)
->>> START HERE (2026-11-28, later): owner picked live-event A = ECLIPSE. episodes/wi-eclipse-2027/script.txt (177 words)
->>> + RESEARCH.md written + fact-checked. Owner OK on script (2026-11-28). ONE builder RUNNING (worktree wt-wi-eclipse-2027);
->>> next: check its stills for double text + glasses safety -> GO_FINAL -> preview to owner.
+>>> START HERE (2026-11-28, later): Live Events #1 = ECLIPSE (episodes/wi-eclipse-2027). Script approved, built
+>>> (5a1c626, 24 shots, stills checked: no double text, glasses safe). GO_FINAL pushed -> render-final RUNNING.
+>>> Next: check final frame sheet (double text + cue timing with real Algieba voice) -> send preview -> Drive only after OK.
+>>> Known small issues: bird covers Remy's face (birds shot), card D text small, Sun drawn ~30 deg high (real ~75).
 >>> Earlier START HERE (2026-11-28): What If 1-9 (all GTA 6) are DONE and in Drive "What if" folder (mp4 + txt each).
 >>> NEXT: owner picks from the non-GTA LIVE-EVENT "what if / imagine" ideas in brain/topics.md (eclipse 2027, moon
 >>> landing 1969, rocket launch, World Cup final, Woodstock). Then: fact-check -> script.txt + RESEARCH.md -> one builder
