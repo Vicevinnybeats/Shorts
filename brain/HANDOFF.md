@@ -2,7 +2,9 @@
 Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on this branch). Repo is PUBLIC.
 
 ## NOW (open items, in order)
->>> START HERE (2026-11-28): What If 1-9 (all GTA 6) are DONE and in Drive "What if" folder (mp4 + txt each).
+>>> START HERE (2026-11-28, later): owner picked live-event A = ECLIPSE. episodes/wi-eclipse-2027/script.txt (177 words)
+>>> + RESEARCH.md written + fact-checked. WAITING for owner OK on the script -> then ONE builder (brain/BUILDER-BRIEF.md).
+>>> Earlier START HERE (2026-11-28): What If 1-9 (all GTA 6) are DONE and in Drive "What if" folder (mp4 + txt each).
 >>> NEXT: owner picks from the non-GTA LIVE-EVENT "what if / imagine" ideas in brain/topics.md (eclipse 2027, moon
 >>> landing 1969, rocket launch, World Cup final, Woodstock). Then: fact-check -> script.txt + RESEARCH.md -> one builder
 >>> per video using brain/BUILDER-BRIEF.md (worktree, max 2 renders queued) -> check frame sheet for double text ->

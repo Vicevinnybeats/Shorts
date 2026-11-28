@@ -182,4 +182,4 @@ D. Imagine You Were in the Stadium for a World Cup Final. Spine: CROWD NOISE dB,
    Our own fictional teams + stadium, no real club/FIFA branding.
 E. Imagine You Were at Woodstock, Aug 1969. Spine: CROWD counter (~400,000, planned for far fewer - verify), rain,
    traffic jams, food running out, DAY 1-3 chapters. No real performer likenesses or songs.
-Status: idea - owner picks; then fact-check -> script.txt + RESEARCH.md -> one builder (brain/BUILDER-BRIEF.md).
+Status: 2026-11-28 owner PICKED A -> episodes/wi-eclipse-2027 script.txt + RESEARCH.md written (fact-checked), WAITING for script OK. Others (B-E) stay ideas. Was: owner picks; then fact-check -> script.txt + RESEARCH.md -> one builder (brain/BUILDER-BRIEF.md).
