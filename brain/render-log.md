@@ -602,13 +602,14 @@ top-down billboard read flat, crescents read as rings). NO DOUBLE TEXT and GLASS
 Contact sheet library/previews/whatif/wi-eclipse-2027-stick3d.png. Not rendered, no GO_FINAL: owner decides.
 Open: birds partly cover Remy's face in the birds shot; card D text is small; Sun drawn ~30 deg high (real ~75 deg) for framing.
 | 2026-11-28 18:43 | render-stills | wi-eclipse-2027  | stills | 2 | 4012 | running (run 46177261909) |
-| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | voice-and-mix | 3 | 4013 | success (run 46177343002) |
-| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (1945-2331) | 13 | 4026 | success (run 46177343002) |
-| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (778-1166) | 18 | 4044 | success (run 46177343002) |
-| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (1167-1555) | 9 | 4053 | success (run 46177343002) |
-| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (389-777) | 17 | 4070 | success (run 46177343002) |
-| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (1556-1944) | 15 | 4085 | success (run 46177343002) |
-| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (0-388) | 20 | 4105 | success (run 46177343002) |
-| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | assemble | 2 | 4107 | success (run 46177343002) |
-| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | log | 1 | 4108 | success (run 46177343002) |
+| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | voice-and-mix | 3 | 4015 | success (run 46177343002) |
+| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (1945-2331) | 13 | 4028 | success (run 46177343002) |
+| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (778-1166) | 18 | 4046 | success (run 46177343002) |
+| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (1167-1555) | 9 | 4055 | success (run 46177343002) |
+| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (389-777) | 17 | 4072 | success (run 46177343002) |
+| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (1556-1944) | 15 | 4087 | success (run 46177343002) |
+| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | render (0-388) | 20 | 4107 | success (run 46177343002) |
+| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | assemble | 2 | 4109 | success (run 46177343002) |
+| 2026-11-28 19:07 | render-final | wi-eclipse-2027 | log | 1 | 4110 | success (run 46177343002) |
 2026-11-28 19:20 wi-eclipse-2027 final (run 46177343002, 77.8 s) checked on a 30-frame sheet from preview.mp4: cues in sync with Algieba, glasses off only on 'off' / back on at sunlight, no double text. Preview sent to owner; waiting.
+| 2026-11-30 12:19 | render-stills | _pipeline-test ant-kitchen coin-flip first-offer goalkeeper-still gta-army gta-radio gta-redlight gta-ufo lift-button pizza pole silent slow-queue tickle toast wi-eclipse-2027 wi-gta-breath wi-gta-healing wi-gta-leonida wi-gta-money wi-gta-nosleep wi-gta-npc wi-gta-physics wi-gta-respawn wi-gta-snow winner  | stills | 1 | 4111 | running (run 46417385287) |
