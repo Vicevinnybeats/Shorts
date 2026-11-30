@@ -1,0 +1,33 @@
+name: voice-take
+# Full-script Gemini TTS takes in several stock voices so the owner can pick one (Ronald Wayne episode, 2026-11-30).
+# Stock voices only -> mp3s committed to health/voice/takes/<episode>/. Needs secret GEMINI_API_KEY.
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/voice-take.yml"]
+permissions: { contents: write }
+jobs:
+  takes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GITHUB_TOKEN: "${{ github.token }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", EP: le-ronald-wayne }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Takes
+        run: |
+          [ -n "$GEMINI_API_KEY" ] || { echo "::error::GEMINI_API_KEY secret missing"; exit 1; }
+          sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q numpy soundfile
+          mkdir -p health/voice/takes/$EP
+          STYLE="Read this as a warm, gripping storyteller narrating a true story for a YouTube Short. Clear, natural pace with a hint of intrigue. Brief natural breath between sentences, a slightly longer beat before a twist. Do not add any words."
+          for v in Rasalgethi Schedar Sulafat; do
+            python pipeline/voice/gemini_tts.py episodes/$EP/script.txt t/$v --voice $v --style "$STYLE" || { echo "::warning::$v failed"; continue; }
+            ffmpeg -loglevel error -y -i t/$v/voice.wav -af "loudnorm=I=-14:TP=-1:LRA=7" -ac 1 -b:a 128k health/voice/takes/$EP/$v.mp3
+            cat t/$v/voice_info.json
+            sleep 15
+          done
+          ls -la health/voice/takes/$EP
+      - name: Commit
+        if: always()
+        run: bash scripts/commit-push.sh "voice takes $EP (run ${{ github.run_id }})" health/voice/takes
