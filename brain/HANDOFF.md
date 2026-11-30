@@ -2,6 +2,11 @@
 Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on this branch). Repo is PUBLIC.
 
 ## NOW (open items, in order)
+>>> NEW (2026-11-30, branch claude/dazzling-bohr-1cenfq): owner wants a new FORMAT: Zelva-style true-story shorts
+>>> about famous people (style breakdown: Vicevinnybeats/LittleEpicShorts docs/zelva-style-breakdown.md). Episode 1 =
+>>> episodes/le-ronald-wayne ("He Sold 10% of Apple for $800"): script + RESEARCH (fact-checked) + STORYBOARD written.
+>>> Owner asked for a NEW voice (not Algieba): full-script takes Rasalgethi/Schedar/Sulafat in health/voice/takes/le-ronald-wayne
+>>> (workflow voice-take.yml). WAITING: owner picks voice + approves script + decides visuals (Higgsfield has 0 credits).
 >>> START HERE (2026-11-28, later): Live Events #1 = ECLIPSE (episodes/wi-eclipse-2027). Script approved, built
 >>> (5a1c626). RENDERED (run 46177343002, 78 s) + final frame sheet checked (cues in sync, no double text, glasses safe)
 >>> + PREVIEW SENT 2026-11-28 19:20. WAITING for owner verdict -> Drive (brain/drive.md) only after approval.
