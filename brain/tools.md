@@ -31,3 +31,11 @@ render-final `_pipeline-test`: voice 74 s, mix 16 s, 4 parallel chunks 20-28 min
 Lessons: R3F clamps dpr >= 1 (set ThreeCanvas dpr explicitly); the lens blur needs a depth texture (MSAA 4 or the ink pass depth);
 memoise EffectComposer children (it rebuilds passes when they change); keep camera near/far fixed (effects read them once);
 Remotion serialises composition props to JSON (episode stories are wrapped in a component, not passed as props).
+
+## 2026-12-03 checked (owner asked)
+- coldframe (github Razee4315/coldframe, MIT): renders Remotion in parallel chunks on free GitHub Actions + swangle.
+  That is what render-final.yml ALREADY does (chunks 6, gl swangle) -> NOT installed (would add a 2nd workflow + skills,
+  unpinned npx). Its own benchmark: not faster for short videos (~40 s machine startup each). Real speed lever for us:
+  more chunks in episode.json (repo is public = unlimited free minutes).
+- Twitter "three.js + Claude + ElevenLabs + Meshy" workflow = our pipeline already (Remotion + three.js + Claude),
+  with free swaps: Gemini Algieba instead of ElevenLabs (owner: no ElevenLabs), headless Blender models instead of Meshy.
