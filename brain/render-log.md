@@ -613,3 +613,10 @@ Open: birds partly cover Remy's face in the birds shot; card D text is small; Su
 | 2026-11-28 19:07 | render-final | wi-eclipse-2027 | log | 1 | 4110 | success (run 46177343002) |
 2026-11-28 19:20 wi-eclipse-2027 final (run 46177343002, 77.8 s) checked on a 30-frame sheet from preview.mp4: cues in sync with Algieba, glasses off only on 'off' / back on at sunlight, no double text. Preview sent to owner; waiting.
 | 2026-11-30 12:19 | render-stills | _pipeline-test ant-kitchen coin-flip first-offer goalkeeper-still gta-army gta-radio gta-redlight gta-ufo lift-button pizza pole silent slow-queue tickle toast wi-eclipse-2027 wi-gta-breath wi-gta-healing wi-gta-leonida wi-gta-money wi-gta-nosleep wi-gta-npc wi-gta-physics wi-gta-respawn wi-gta-snow winner  | stills | 1 | 4111 | running (run 46417385287) |
+
+## 2026-12-04 - episode 03-lighthouse, 45 s look test (run 47320870105, release episode-03-lighthouse-2)
+- New recipe worked end to end: Qwen-Edit-2511 Q3 + 4-step LoRA + character sheets as references; Wan 2.2 I2V-A14B Q4 + Lightning 4-step; ESRGAN av3 upscale.
+- Times: sheets ~3.1 min each, stills ~3.0 min (4.0 for 2-character shots), clips 15.6 min each (49 frames), loads 3.8 + 4.7 min. GPU total 157 min, whole run 2 h 40 min.
+- Faces/outfits now stay consistent across shots (big fix vs episode 1).
+- Faults seen: s08/s13 put Tomas's face onto the lighthouse tower; s06 grey-haired face off-model; s12 Leo profile off-model (short hair); s01 odd water stream on the stairs.
+- Waiting for owner verdict before the 90 s version.
