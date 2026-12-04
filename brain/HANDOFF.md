@@ -131,3 +131,9 @@ Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on thi
   video, max 1-2 fix rounds, stop after each video. Agent World paused.
 - Commits with [skip ci] skip ALL push workflows; pushing episodes/** (without it) triggers render-stills (-> Drive stills).
   GO_FINAL commit must NOT have [skip ci]. Bot commits (stills/health/log) land on the branch: git pull before push.
+
+>>> 2026-12-04: Episode 03 "He Kept The Light On For 20 Years" (lighthouse, ORIGINAL story, owner picked pitch #2).
+>>> LittleEpicShorts episodes/03-lighthouse: script.txt = 45 s TEST (owner asked half length first), script-90.txt = full.
+>>> New pipeline: character sheets -> every shot drawn from them (Qwen-Image-Edit multi-image, 4 steps, 640x1136),
+>>> Wan 2.2 I2V-A14B Q4 GGUF + Lightning for 5 hero clips, Real-ESRGAN animevideov3 upscale. make-episode run 47320870105.
+>>> After the test: owner reviews, then the 90 s version.
