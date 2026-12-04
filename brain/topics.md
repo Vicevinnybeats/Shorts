@@ -183,3 +183,13 @@ D. Imagine You Were in the Stadium for a World Cup Final. Spine: CROWD NOISE dB,
 E. Imagine You Were at Woodstock, Aug 1969. Spine: CROWD counter (~400,000, planned for far fewer - verify), rain,
    traffic jams, food running out, DAY 1-3 chapters. No real performer likenesses or songs.
 Status: 2026-11-28 owner PICKED A -> episodes/wi-eclipse-2027 script.txt + RESEARCH.md written (fact-checked), WAITING for script OK. Others (B-E) stay ideas. Was: owner picks; then fact-check -> script.txt + RESEARCH.md -> one builder (brain/BUILDER-BRIEF.md).
+
+## NEW THEME pitches (2026-12-04): original stories, NOT famous people, NOT historical (owner rule after episode 1)
+Zelva-style arc (hook mid-action -> stakes -> human stakes -> hope -> obstacle -> twist -> payoff/punchline), our own
+recurring cast, modern everyday settings. Pitched, waiting for the owner to pick ONE; the look test uses its characters.
+1. She Fed A Stray Dog Every Morning For 9 Years 🥹 - kindness repaid: one winter morning she doesn't come out; the dog won't stop barking at the neighbours until they open her door.
+2. The Lighthouse That Stayed On For 20 Years 😮 - a father never turns the light off after his son's boat is lost; one stormy night a boat follows it home.
+3. The Kid Who Sold Lemonade To Save The Whole Street 💰 - unlikely hero: 8-year-old vs. the bulldozers, the twist is who buys the last cup.
+4. He Built A Robot To Do His Job For Him 😨 - irony: it works so well the boss fires him and keeps the robot.
+5. The Mailman Who Kept Delivering To An Empty House 🤫 - mystery: letters keep going in, someone keeps answering.
+6. Grandma Out-Bid A Millionaire For A Broken Piano 🥹 - why: it is the piano she met her husband at.
