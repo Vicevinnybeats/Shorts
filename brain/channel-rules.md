@@ -218,3 +218,7 @@ STOP for stills approval -> render-final -> metadata -> Drive /Shorts/Review -> 
   account per person; risk of losing all accounts). Plan: fit each video in ~3-4 h of the ~30 h/week free Kaggle GPU:
   ~20 keyframes made faster (fewer steps, smaller then upscaled), reused sets/characters, AI motion only for ~6 key shots,
   all other camera moves as 2.5D depth moves rendered free on GitHub CPU. Speed + look must be proven in the look test first.
+- 2026-12-04 owner: do NOT use Wan 2.2 TI2V-5B for motion again (rocket clips looked bad). Images were Qwen-Image-Edit-2511
+  Q3_K_M (no SDXL used). Motion candidates for the look test, judged side by side on the same frame:
+  Wan-AI/Wan2.2-I2V-A14B (Apache-2.0; QuantStack GGUF + lightx2v/Wan2.2-Lightning 4-step) and Lightricks/LTX-2.3
+  (check licence first). Most camera moves = 2.5D depth moves on CPU anyway.
