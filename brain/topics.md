@@ -193,3 +193,9 @@ recurring cast, modern everyday settings. Pitched, waiting for the owner to pick
 4. He Built A Robot To Do His Job For Him 😨 - irony: it works so well the boss fires him and keeps the robot.
 5. The Mailman Who Kept Delivering To An Empty House 🤫 - mystery: letters keep going in, someone keeps answering.
 6. Grandma Out-Bid A Millionaire For A Broken Piano 🥹 - why: it is the piano she met her husband at.
+
+## 2026-12-04 owner: "make another story about something else" + a hook at the END so people react
+- Picked from the 12-04 pitches: #5 mailman, reworked -> episodes/04-letters (LittleEpicShorts repo): a mailman answers a
+  child's crayon letters to her dead grandpa for 6 years; twist: she knew all along. Ends with a yes/no question.
+- Rule from now on: every video ends on a short, divisive yes/no or "what would you do" question (comment bait without
+  asking for likes/subs). Status: script written, WAITING for owner OK before shots/render.
