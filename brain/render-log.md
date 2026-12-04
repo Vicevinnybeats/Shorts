@@ -620,3 +620,10 @@ Open: birds partly cover Remy's face in the birds shot; card D text is small; Su
 - Faces/outfits now stay consistent across shots (big fix vs episode 1).
 - Faults seen: s08/s13 put Tomas's face onto the lighthouse tower; s06 grey-haired face off-model; s12 Leo profile off-model (short hair); s01 odd water stream on the stairs.
 - Waiting for owner verdict before the 90 s version.
+
+## 2026-12-04 - episode 03-lighthouse v2, 17 moving shots (run 47376907487, release episode-03-lighthouse-3)
+- All 17 shots animated, 480x832 clips, 49 frames. Times: stills ~3.0 min (4.0 for 2 characters), clips 9.1-9.2 min each, GPU total 234 min, whole run ~4 h.
+- Better than v1: real camera moves (s01 pull back up the stairwell, s03/s08 beam sweep, s11 wave), new character designs stay on model, no face on the tower.
+- Faults: in 4 of the 5 shots without characters (s03, s05, s08, s17), the blank-canvas edit painted two big shirtless male faces at the bottom of the frame. s16 merged the old keeper's and the young man's faces into one stacked face. s14 stair spiral reads as a basket.
+- Fix prepared (not run yet): "empty" flag on shots without people adds a no-people sentence at the start of the prompt; s16 rewritten as a two-person medium shot; s17 figures as tiny silhouettes.
+- Video sent to owner; waiting for verdict before a re-run (~4 h of GPU).

@@ -144,3 +144,6 @@ Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on thi
 - New plan in episodes/03-lighthouse/shots.json: 17 shots, every one a Wan 2.2 I2V clip with the camera move first in the prompt, new style text, redesigned characters (no ball nose). Old plan kept as shots-v1.json.
 - Code-drawn test (pipeline/celink) shown to owner: consistent but not the Zelva look.
 - Run 47376907487 in progress.
+
+## 2026-12-04 20:40 UTC
+Lighthouse v2 done (release episode-03-lighthouse-3), sent to owner. Faults and prepared fix in render-log. Next: owner verdict, then re-run with the fix (dispatch make-episode.yml, episode 03-lighthouse).
