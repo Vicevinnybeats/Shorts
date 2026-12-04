@@ -222,3 +222,10 @@ STOP for stills approval -> render-final -> metadata -> Drive /Shorts/Review -> 
   Q3_K_M (no SDXL used). Motion candidates for the look test, judged side by side on the same frame:
   Wan-AI/Wan2.2-I2V-A14B (Apache-2.0; QuantStack GGUF + lightx2v/Wan2.2-Lightning 4-step) and Lightricks/LTX-2.3
   (check licence first). Most camera moves = 2.5D depth moves on CPU anyway.
+
+## Hook toolkit (proposed 2026-12-04, owner asked "other things to make people hooked"; waiting for his pick)
+Start: flash-forward to the most intriguing moment; title card / counter in the first second; first frame already moving.
+Middle: open loops (plant a question, pay it off later); re-hook line every ~10-15 s ("But letter 214 was different");
+visual counter (Zelva-style cards); silence/music drop right before the twist.
+End: loop ending (last line leads into the first line -> rewatches); divisive yes/no question on a text card;
+hidden detail to rewatch for; pinned comment with two sides; optional Part 2 tease.
