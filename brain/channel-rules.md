@@ -214,3 +214,7 @@ STOP for stills approval -> render-final -> metadata -> Drive /Shorts/Review -> 
   the same words -> removed. Builders still slip on NO DOUBLE TEXT: always check the final render frame sheet for it.
 - 2026-11-27 lesson: render-final has a concurrency group per branch -> GitHub keeps only ONE pending run; a third
   GO_FINAL push cancels the one that was waiting (#8 NPC got cancelled). Max 2 renders at a time: one running + one waiting.
+- 2026-12-04 owner: wants 7 videos a week in the new Zelva look. Asked about extra Kaggle accounts -> NO (Kaggle rules allow one
+  account per person; risk of losing all accounts). Plan: fit each video in ~3-4 h of the ~30 h/week free Kaggle GPU:
+  ~20 keyframes made faster (fewer steps, smaller then upscaled), reused sets/characters, AI motion only for ~6 key shots,
+  all other camera moves as 2.5D depth moves rendered free on GitHub CPU. Speed + look must be proven in the look test first.
