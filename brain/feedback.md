@@ -37,3 +37,13 @@ Problems found in wi-gta-nosleep (never repeat them):
 7. End text repeating the narration word for word -> on-screen text 2-4 words.
 Voice: pipeline/voice/kokoro_tts.py now reads lines as flowing paragraphs, trims chunk silences, 0.16 s breath gap.
 Kit fixes + rules live in library/whatif and brain/style-whatif.md ("Motion fixes 2026-11-21").
+
+## 2026-12-04 owner rejected "He Had Money For One Last Rocket" (first full Kaggle episode, REMEMBER)
+"Images not even close to Zelva Studio, no Zelva camera movements, not smooth, faces different on every shot, doesn't look like Elon."
+Causes found:
+1. Style anchor was the "1930s ink cel" prompt, not the measured Zelva look (golden-hour painterly depth, muted retro palette, blush caricatures). Use a Zelva-look style reference IMAGE, not words only.
+2. Every keyframe was made from a blank canvas: no character reference -> new face each shot. Every shot must take the approved character sheet as an input image (Qwen-Image-Edit is multi-image).
+3. Only 8 images + 5 clips for 43 s; Zelva uses a new view every ~2 s, 20-30 moving shots. Parallax on 3 stills is not Zelva motion.
+4. Wan 5B clips at 480x864 upscaled look soft/blurry; faces warp.
+5. Free T4 cost: 13.7 min/image + 15.5 min/clip -> 25+ moving shots do not fit one video per day. Speed or cadence must change.
+Rule: no more full episodes until a look test (character sheet + 3 shots + one camera move) is approved.
