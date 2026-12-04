@@ -137,3 +137,10 @@ Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on thi
 >>> New pipeline: character sheets -> every shot drawn from them (Qwen-Image-Edit multi-image, 4 steps, 640x1136),
 >>> Wan 2.2 I2V-A14B Q4 GGUF + Lightning for 5 hero clips, Real-ESRGAN animevideov3 upscale. make-episode run 47320870105.
 >>> After the test: owner reviews, then the 90 s version.
+
+## 2026-12-04 16:31 UTC - lighthouse v2 full video started
+- Owner asked: re-analyse the 3 Zelva videos (tools + web), then make a complete video.
+- Measured: 25-31 shots per 90 s, ~3 s each, nearly all with in-frame motion, big 2-12x camera moves (details in LittleEpicShorts docs/zelva-style-breakdown.md section 10).
+- New plan in episodes/03-lighthouse/shots.json: 17 shots, every one a Wan 2.2 I2V clip with the camera move first in the prompt, new style text, redesigned characters (no ball nose). Old plan kept as shots-v1.json.
+- Code-drawn test (pipeline/celink) shown to owner: consistent but not the Zelva look.
+- Run 47376907487 in progress.
