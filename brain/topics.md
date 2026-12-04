@@ -185,7 +185,7 @@ E. Imagine You Were at Woodstock, Aug 1969. Spine: CROWD counter (~400,000, plan
 Status: 2026-11-28 owner PICKED A -> episodes/wi-eclipse-2027 script.txt + RESEARCH.md written (fact-checked), WAITING for script OK. Others (B-E) stay ideas. Was: owner picks; then fact-check -> script.txt + RESEARCH.md -> one builder (brain/BUILDER-BRIEF.md).
 
 ## NEW THEME pitches (2026-12-04): original stories, NOT famous people, NOT historical (owner rule after episode 1)
-Zelva-style arc (hook mid-action -> stakes -> human stakes -> hope -> obstacle -> twist -> payoff/punchline), our own
+OWNER PICKED #2 (lighthouse) 2026-12-04. Zelva-style arc (hook mid-action -> stakes -> human stakes -> hope -> obstacle -> twist -> payoff/punchline), our own
 recurring cast, modern everyday settings. Pitched, waiting for the owner to pick ONE; the look test uses its characters.
 1. She Fed A Stray Dog Every Morning For 9 Years 🥹 - kindness repaid: one winter morning she doesn't come out; the dog won't stop barking at the neighbours until they open her door.
 2. The Lighthouse That Stayed On For 20 Years 😮 - a father never turns the light off after his son's boat is lost; one stormy night a boat follows it home.
