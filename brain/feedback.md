@@ -47,3 +47,16 @@ Causes found:
 4. Wan 5B clips at 480x864 upscaled look soft/blurry; faces warp.
 5. Free T4 cost: 13.7 min/image + 15.5 min/clip -> 25+ moving shots do not fit one video per day. Speed or cadence must change.
 Rule: no more full episodes until a look test (character sheet + 3 shots + one camera move) is approved.
+
+## 2026-12-04 - owner on the lighthouse look test (episode-03-lighthouse-2)
+- Owner: "It's still not the same like zelva studio". Faces were consistent now, but the look is still off.
+- Owner will look himself at what to improve. No new run until he replies.
+- My side-by-side with the Zelva study sheets found these gaps:
+  1. Lighting: Zelva uses one strong light per scene (low golden sun, lanterns), with rim light, soft gradients, glow and real shadows. Ours is flat, even and shadowless.
+  2. Lines and texture: Zelva has thin, slightly uneven ink lines with hatching strokes on skin and cloth, plus grain. Ours has thick uniform sticker outlines and clean fills.
+  3. Palette: Zelva keeps a narrow palette per scene (peach/pink against navy). Ours uses saturated primary colours (yellow coat, red, orange).
+  4. Characters: Zelva has whole-body salmon skin, small dot eyes and no ball nose. Ours has an orange ball nose and round blush, which reads as generic kids' cartoon.
+  5. Camera: Zelva uses extreme close-ups (a hand, a needle, a bottle), over-the-shoulder shots, tiny figures in big worlds, and a blurred background. Ours are mostly centred medium shots.
+  6. Pace: Zelva shows a new image every ~1.5 s. Ours was ~2.9 s (18 shots in 52 s).
+  7. Zelva adds small title cards ("22 ORPHAN BOYS / 70-DAY TRIP").
+- Cheap fixes: rewrite the style and lighting text in every prompt; redesign the characters (no ball nose); write a shot list with more close-ups and depth; add ~30 images per 45 s; add a render-side grade (warm gradient light, grain, vignette, background blur) and title cards.
