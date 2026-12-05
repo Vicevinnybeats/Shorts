@@ -245,3 +245,5 @@ disk (2005, church metadata). Others still to verify before use: Golden State Ki
   Victor Lustig "sold" the Eiffel Tower 1925), 3 Lost & Found (Saroo Brierley found home via Google Earth, 25 yrs),
   4 Unbelievable Luck (Tsutomu Yamaguchi survived Hiroshima + Nagasaki), 5 Animals Who Waited (Hachiko 1925-35).
   WAITING for owner pick.
+- 2026-12-05 OWNER PICKED theme 4 "Unbelievable Luck" for 31 videos, same style -> brain/series-unbelievable-luck.md.
+  Owner will paste Zelva-look improvements first; no script/render until then.

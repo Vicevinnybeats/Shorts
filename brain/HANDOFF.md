@@ -155,3 +155,5 @@ Includes the v2 fixes (empty-scene prompt, named characters, four-legged cat she
 
 ## 2026-12-05 04:35 UTC
 Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man -> sheet fixed, not re-run. 05-baker script written, waiting for OK.
+
+## 2026-12-05 owner picked "Unbelievable Luck" (31 videos, brain/series-unbelievable-luck.md). Waiting for his Zelva-look improvement list before episode 1 (Yamaguchi). Cat re-render + 05-baker parked.
