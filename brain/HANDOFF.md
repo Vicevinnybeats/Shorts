@@ -152,3 +152,6 @@ Lighthouse v2 done (release episode-03-lighthouse-3), sent to owner. Faults and 
 Owner: "Make the cat that rode bus 42, script and video at once". Episode 04-cat-bus-42 (LittleEpicShorts) written: 13-line
 script with a guess-in-the-comments ending, 17 moving shots, sheets cat/nadia/henri/henri2. Run 47454931560 started (~4 h).
 Includes the v2 fixes (empty-scene prompt, named characters, four-legged cat sheet). Next: download release, check, send.
+
+## 2026-12-05 04:35 UTC
+Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man -> sheet fixed, not re-run. 05-baker script written, waiting for OK.

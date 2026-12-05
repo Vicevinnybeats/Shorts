@@ -627,3 +627,12 @@ Open: birds partly cover Remy's face in the birds shot; card D text is small; Su
 - Faults: in 4 of the 5 shots without characters (s03, s05, s08, s17), the blank-canvas edit painted two big shirtless male faces at the bottom of the frame. s16 merged the old keeper's and the young man's faces into one stacked face. s14 stair spiral reads as a basket.
 - Fix prepared (not run yet): "empty" flag on shots without people adds a no-people sentence at the start of the prompt; s16 rewritten as a two-person medium shot; s17 figures as tiny silhouettes.
 - Video sent to owner; waiting for verdict before a re-run (~4 h of GPU).
+
+## 2026-12-05 episode-04-cat-bus-42-5 (run 47455624600) - DONE, 52.9 s, 1080x1920, 17 moving shots
+GPU 225 min (stills 2.8 min, 3.8 min with 2 chars; clips 8.8 min each). Whole run ~4 h.
+Good: cat (Pepper) four-legged and on model in all 13 cat shots; no stray faces in empty shots (empty-prefix fix works);
+every shot moves; captions OK; hand + paw on glass (s11) and Henri with cat on lap (s15) read well.
+Faults: (1) Nadia came out as a MAN with goatee/moustache in every shot - her desc never said "woman", the name alone
+is not enough. Fixed in shots.json (explicit "WOMAN ... clean-shaven"). Rule: always state gender + "no beard" in sheet desc.
+(2) s04 mirror shows a second, different face. (3) s10 Henri sits inside with the cat on the inner sill (glass unclear).
+Not re-run yet: waiting for owner verdict (re-run = ~4 h GPU).
