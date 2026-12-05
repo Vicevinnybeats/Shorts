@@ -147,3 +147,8 @@ Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on thi
 
 ## 2026-12-04 20:40 UTC
 Lighthouse v2 done (release episode-03-lighthouse-3), sent to owner. Faults and prepared fix in render-log. Next: owner verdict, then re-run with the fix (dispatch make-episode.yml, episode 03-lighthouse).
+
+## 2026-12-05 00:31 UTC
+Owner: "Make the cat that rode bus 42, script and video at once". Episode 04-cat-bus-42 (LittleEpicShorts) written: 13-line
+script with a guess-in-the-comments ending, 17 moving shots, sheets cat/nadia/henri/henri2. Run 47454931560 started (~4 h).
+Includes the v2 fixes (empty-scene prompt, named characters, four-legged cat sheet). Next: download release, check, send.
