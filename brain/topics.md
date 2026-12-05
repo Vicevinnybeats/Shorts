@@ -211,3 +211,12 @@ All original fiction, animated Zelva-style, each ends on a built-in comment ques
 7. Would You Rather (story) - one character, two doors, we show both lives. Ends "which one would you pick?"
 8. Two Strangers - two lives cross, twist connection at the end. Eps: strangers who sat next to each other on every flight.
 Recommended start: 1 + 2 (rotate), since they fit the stories already written.
+
+## 2026-12-05 owner: "something in the style of Zelva but different" - waiting for owner pick
+Same look/pace as Zelva (painted ink style, big camera moves, number title cards), different angle; original fiction.
+A. Told By The Object - an object narrates its owners. "This Coat Had 4 Owners. The Last One Saved The First."; "I Was A Park Bench For 60 Years".
+B. The Night Shift - people working while the city sleeps. "The Bus Driver Who Waited For One Passenger Every Night"; "The Baker Who Left Bread On One Doorstep".
+C. Tiny Heroes - animal leads. "The Pigeon That Carried 1 Message Across The City"; "The Cat That Rode Bus 42 Every Day".
+D. By The Numbers - number-driven titles. "1 Grandma, 1,000 Paper Cranes, 1 Promise"; "7 Kids, 1 Bike, 30 km To School".
+E. Message From The Future - small sci-fi twist. "He Got A Voicemail From Himself At 40"; "The Letter Arrived 50 Years Late".
+F. One Day Swap - two people trade lives for a day. "The CEO And The Cleaner Swapped Shoes"; "Grandpa And Grandson Swap Ages".
