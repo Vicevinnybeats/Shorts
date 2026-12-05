@@ -224,5 +224,5 @@ F. One Day Swap - two people trade lives for a day. "The CEO And The Cleaner Swa
 ## 2026-12-05 next script written while the cat renders: episodes/05-baker (series B "The Night Shift")
 A baker leaves bread on a poor boy's doorstep at 4 a.m. for 11 years; one winter it stops; the grown boy finds the
 sick old baker (red scarf = the clue) and takes over the night shift. Loop ending (a NEW doorstep). Ends "Should Marco
-have told him sooner? Yes or no?". 13 lines / 122 words (~45 s), 3 sheets (marco, sami, sami2 from sami).
+have told him sooner? Yes or no?". 13 lines / 140 words (~48 s), 3 sheets (marco, sami, sami2 from sami).
 Status: script + titles written, WAITING for owner OK before shots.json / render (Kaggle is busy with the cat run).
