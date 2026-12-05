@@ -238,3 +238,10 @@ Our safety rules for this format:
 - Don't redo Zelva's own cases; stylised caricature, not a realistic likeness.
 Candidates (verified 2026-12-05): Lisa McVey escapes Bobby Joe Long (1984, fingerprints + memory); BTK caught by a floppy
 disk (2005, church metadata). Others still to verify before use: Golden State Killer via genealogy DNA (2018).
+- Owner correction (same day): "not true crime in general but themes like this to hook someone" -> keep the DESCRIPTION
+  FORMULA (hook + place/year + fast facts + twist + outcome), drop crime. Proposed true-story themes (facts to re-verify):
+  1 Impossible Survival (Harrison Okene 2013 air pocket ~60 h; Juliane Koepcke 1971 fell from plane, 11 days in jungle;
+  Alvarenga 438 days adrift 2012-14), 2 The One Mistake (non-violent heists/cons: Mona Lisa theft 1911, caught 1913;
+  Victor Lustig "sold" the Eiffel Tower 1925), 3 Lost & Found (Saroo Brierley found home via Google Earth, 25 yrs),
+  4 Unbelievable Luck (Tsutomu Yamaguchi survived Hiroshima + Nagasaki), 5 Animals Who Waited (Hachiko 1925-35).
+  WAITING for owner pick.
