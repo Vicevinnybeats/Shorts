@@ -220,3 +220,9 @@ C. Tiny Heroes - animal leads. "The Pigeon That Carried 1 Message Across The Cit
 D. By The Numbers - number-driven titles. "1 Grandma, 1,000 Paper Cranes, 1 Promise"; "7 Kids, 1 Bike, 30 km To School".
 E. Message From The Future - small sci-fi twist. "He Got A Voicemail From Himself At 40"; "The Letter Arrived 50 Years Late".
 F. One Day Swap - two people trade lives for a day. "The CEO And The Cleaner Swapped Shoes"; "Grandpa And Grandson Swap Ages".
+
+## 2026-12-05 next script written while the cat renders: episodes/05-baker (series B "The Night Shift")
+A baker leaves bread on a poor boy's doorstep at 4 a.m. for 11 years; one winter it stops; the grown boy finds the
+sick old baker (red scarf = the clue) and takes over the night shift. Loop ending (a NEW doorstep). Ends "Should Marco
+have told him sooner? Yes or no?". 13 lines / 122 words (~45 s), 3 sheets (marco, sami, sami2 from sami).
+Status: script + titles written, WAITING for owner OK before shots.json / render (Kaggle is busy with the cat run).
