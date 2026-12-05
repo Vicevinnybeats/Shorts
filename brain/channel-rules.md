@@ -229,3 +229,9 @@ Middle: open loops (plant a question, pay it off later); re-hook line every ~10-
 visual counter (Zelva-style cards); silence/music drop right before the twist.
 End: loop ending (last line leads into the first line -> rewatches); divisive yes/no question on a text card;
 hidden detail to rewatch for; pinned comment with two sides; optional Part 2 tease.
+
+## Video structure rule (owner, 2026-12-05) - every video from now on
+- Longer than 1 minute (~70-80 s, ~200 words, ~22 shots; must stay under ~300 GPU min).
+- Start with a hook line (the whole story in one shocking sentence) + the most striking image.
+- Loop ending: the last line runs straight into the first line, and the last shot repeats the first shot's framing.
+- Question at the end for comments, also shown as a big card (shots.json "cards").

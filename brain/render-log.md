@@ -640,3 +640,6 @@ Not re-run yet: waiting for owner verdict (re-run = ~4 h GPU).
 ## 2026-12-05 19:18 UTC Unbelievable Luck #01 (luck-01-two-bombs) dispatched, run 47558761556
 18 shots, 4 sheets (tsutomu, tsutomu_b, boss, tsutomu_old), all genders stated + "no beard" where needed (Nadia lesson).
 5 empty scenery shots (clouds, flash, harbour). Expect ~4 h. Owner said "Make 1 already" before sending his Zelva list.
+19:23 UTC: cancelled 47558761556 after 6 min (owner asked for >1 min + hook + loop + question). New run 47559330788:
+75 s script (19 lines, 202 words), 22 shots, loop ending (last line runs into line 1, s22 = s01 framing), new render.py
+"cards" feature: big question card "LUCKIEST / or UNLUCKIEST?" during the question line. GPU estimate ~285 of 335 min.
