@@ -226,3 +226,15 @@ A baker leaves bread on a poor boy's doorstep at 4 a.m. for 11 years; one winter
 sick old baker (red scarf = the clue) and takes over the night shift. Loop ending (a NEW doorstep). Ends "Should Marco
 have told him sooner? Yes or no?". 13 lines / 140 words (~48 s), 3 sheets (marco, sami, sami2 from sami).
 Status: script + titles written, WAITING for owner OK before shots.json / render (Kaggle is busy with the cat run).
+
+## 2026-12-05 owner: "I want to make stories like this description" (screenshot of a Zelva TRUE-CRIME post: real Dexter-copycat case)
+CHANGES the 12-04 rule "original stories, NOT real people": owner now wants real true-crime cases. Proposed, WAITING for pick.
+Zelva description formula: hook line + emoji -> "Place, Year." -> 4-7 short factual sentences in time order -> the clue/twist
+that caught him -> the outcome with year ("Life in prison, 2011.") -> 4 hashtags (#truecrime #truestory #<name> #crimestory).
+Our safety rules for this format:
+- Only closed cases with a conviction or guilty plea; every fact checked in 2+ reliable sources before writing.
+- Hero = survivor / investigator / the clue; never glorify the killer, no gore, no violence on screen (cut away).
+- Never show or voice dead victims describing their death (YouTube harassment policy, Jan 2024); avoid minors as victims.
+- Don't redo Zelva's own cases; stylised caricature, not a realistic likeness.
+Candidates (verified 2026-12-05): Lisa McVey escapes Bobby Joe Long (1984, fingerprints + memory); BTK caught by a floppy
+disk (2005, church metadata). Others still to verify before use: Golden State Killer via genealogy DNA (2018).
