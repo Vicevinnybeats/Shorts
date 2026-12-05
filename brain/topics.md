@@ -199,3 +199,15 @@ recurring cast, modern everyday settings. Pitched, waiting for the owner to pick
   child's crayon letters to her dead grandpa for 6 years; twist: she knew all along. Ends with a yes/no question.
 - Rule from now on: every video ends on a short, divisive yes/no or "what would you do" question (comment bait without
   asking for likes/subs). Status: script written, WAITING for owner OK before shots/render.
+
+## 2026-12-05 owner: "provide other themes like what if?" - SERIES IDEAS, waiting for owner pick
+All original fiction, animated Zelva-style, each ends on a built-in comment question.
+1. What Would You Do? - moral dilemma, ends "yes or no?" (04-letters fits here). Eps: finds a wallet with $5,000 and a hospital bill; nurse swaps two babies' name tags by mistake and finds out years later.
+2. Kindness Comes Back - a small good deed returns years later (lighthouse fits). Eps: boy shares lunch with a homeless man every day; waitress pays a stranger's bill.
+3. The Town With One Rule - strange law, what happens. Eps: nobody may lie for a day; phones banned after 6 pm. Ends "would you live there?"
+4. Day 1 vs Day 1000 - one person repeats one thing every day. Eps: old man plants one tree a day on a bare hill; girl practises piano at the station. Ends "would you last a week?"
+5. Guess Before The End - small mystery, clues in the frames, viewers comment a guess. Eps: who leaves flowers on the bench every Tuesday; why the dog waits at the bus stop.
+6. The Last One - the last of something. Eps: last shop on the street; last letter a postman delivers before retiring.
+7. Would You Rather (story) - one character, two doors, we show both lives. Ends "which one would you pick?"
+8. Two Strangers - two lives cross, twist connection at the end. Eps: strangers who sat next to each other on every flight.
+Recommended start: 1 + 2 (rotate), since they fit the stories already written.
