@@ -636,3 +636,7 @@ Faults: (1) Nadia came out as a MAN with goatee/moustache in every shot - her de
 is not enough. Fixed in shots.json (explicit "WOMAN ... clean-shaven"). Rule: always state gender + "no beard" in sheet desc.
 (2) s04 mirror shows a second, different face. (3) s10 Henri sits inside with the cat on the inner sill (glass unclear).
 Not re-run yet: waiting for owner verdict (re-run = ~4 h GPU).
+
+## 2026-12-05 19:18 UTC Unbelievable Luck #01 (luck-01-two-bombs) dispatched, run 47558761556
+18 shots, 4 sheets (tsutomu, tsutomu_b, boss, tsutomu_old), all genders stated + "no beard" where needed (Nadia lesson).
+5 empty scenery shots (clouds, flash, harbour). Expect ~4 h. Owner said "Make 1 already" before sending his Zelva list.
