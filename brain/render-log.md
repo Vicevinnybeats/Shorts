@@ -657,3 +657,13 @@ Root fix still TODO: never use the blank canvas for empty shots (give a scenery 
 Minor: s01/s22 face has stubble; s17 a small girl at the left edge.
 12:43 UTC: release episode-luck-01-two-bombs-9 (run 47650103420, collect_only + crops) = 96.5 s, no stray faces left.
 Sent to owner as build/share/luck-01-two-bombs-v1.mp4. Waiting for verdict; nothing uploaded.
+
+## 2026-12-06 owner: "use the whole skill + video references + master prompt, make video 1 again better"
+=> Warden AI credit "Skill provided by Warden AI" now burned in (render.py ep "credit") + in description (licence).
+New episodes/luck-01-v2: 235-word script on the skill beat sheet (open loop = he only went back for his
+forgotten name stamp/hanko; facts: Wikipedia + NPR 2010), Zelva style lock + character locks (salmon skin, big
+noses, ink + grain), 35 generated shots, NO empty shots (blank-canvas faces) - every landscape has the hero small
+from behind, render "punch" splits shots > 2.6 s into wide + closer cut (~55 cuts, ~1.8 s avg), voice_style
+override (brisker ~2.7 w/s). Zelva reference frames NOT used as image input (their art) - text style only.
+GPU estimate ~7 h on Kaggle (12 h limit OK); GitHub job will time out at 335 min -> collect_only after.
+First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills), run 47672916425.
