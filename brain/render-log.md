@@ -655,3 +655,5 @@ prompt prefix does NOT stop it (cat ep had luck). Quick fix without GPU: new ren
 "crop": {"h": 0.46-0.6, "x": ...} keeps the top of the frame. Re-rendered with crops (collect_only).
 Root fix still TODO: never use the blank canvas for empty shots (give a scenery reference instead).
 Minor: s01/s22 face has stubble; s17 a small girl at the left edge.
+12:43 UTC: release episode-luck-01-two-bombs-9 (run 47650103420, collect_only + crops) = 96.5 s, no stray faces left.
+Sent to owner as build/share/luck-01-two-bombs-v1.mp4. Waiting for verdict; nothing uploaded.
