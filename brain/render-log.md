@@ -643,3 +643,15 @@ Not re-run yet: waiting for owner verdict (re-run = ~4 h GPU).
 19:23 UTC: cancelled 47558761556 after 6 min (owner asked for >1 min + hook + loop + question). New run 47559330788:
 75 s script (19 lines, 202 words), 22 shots, loop ending (last line runs into line 1, s22 = s01 framing), new render.py
 "cards" feature: big question card "LUCKIEST / or UNLUCKIEST?" during the question line. GPU estimate ~285 of 335 min.
+
+## 2026-12-06 luck-01 result (Kaggle run of 47559330788, collected by 47649154283 -> release episode-luck-01-two-bombs-8)
+Kaggle took 272 min (sheets 11, stills 61, clips 196) + startup: the GitHub gpu job (wait-min 335, near the 360 min
+job cap) gave up at 00:59 while Kaggle was still running. collect_only next morning worked. RULE: 22 moving shots is
+the hard ceiling for one run; plan <=20 shots, or expect a collect_only pass.
+Video 116.9 s (voice is slower than my 75 s estimate: ~104 wpm for 202 words). Card + loop (s22 = s01 face) work.
+Characters good: Tsutomu same face young/bandaged, boss round glasses, old man with white hair, all male.
+FAULT: all 5 empty shots (s02, s09, s10, s14, s18) got stray big faces/creatures at the bottom - the "no people"
+prompt prefix does NOT stop it (cat ep had luck). Quick fix without GPU: new render.py shot field
+"crop": {"h": 0.46-0.6, "x": ...} keeps the top of the frame. Re-rendered with crops (collect_only).
+Root fix still TODO: never use the blank canvas for empty shots (give a scenery reference instead).
+Minor: s01/s22 face has stubble; s17 a small girl at the left edge.
