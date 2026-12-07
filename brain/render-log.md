@@ -667,3 +667,10 @@ from behind, render "punch" splits shots > 2.6 s into wide + closer cut (~55 cut
 override (brisker ~2.7 w/s). Zelva reference frames NOT used as image input (their art) - text style only.
 GPU estimate ~7 h on Kaggle (12 h limit OK); GitHub job will time out at 335 min -> collect_only after.
 First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills), run 47672916425.
+
+## luck-01-v2 (Zelva skill remake), 2026-12-07
+- Run 47676634713 timed out on GitHub (22:37Z) as planned; collect_only run 47758915104 -> release episode-luck-01-v2-12.
+- Kaggle total 453 min (keyframes 124, clips 329; 35 clips at ~9.2 min each). Too long for one GitHub wait; Kaggle finished only around 06:50Z.
+- Result: 97 s, credit visible, card on line 19 fine, punch cuts work, style much closer to Zelva.
+- Faults: faces painted into BOTH mushroom clouds (s17 Hiroshima, s29 Nagasaki) — prompts for cloud shots must say "cloud with no face, no eyes"; light stubble still on close-ups; small beard/moustache in s15-ish and s24-ish wide shots; noses still very red in close-ups; s35 close to s01 but not identical (loop is near, not exact; could reuse s01 frames in render).
+- Next: owner verdict; if wanted, re-render only the faulty shots (~1-1.5 h Kaggle).
