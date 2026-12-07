@@ -674,3 +674,10 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Result: 97 s, credit visible, card on line 19 fine, punch cuts work, style much closer to Zelva.
 - Faults: faces painted into BOTH mushroom clouds (s17 Hiroshima, s29 Nagasaki) — prompts for cloud shots must say "cloud with no face, no eyes"; light stubble still on close-ups; small beard/moustache in s15-ish and s24-ish wide shots; noses still very red in close-ups; s35 close to s01 but not identical (loop is near, not exact; could reuse s01 frames in render).
 - Next: owner verdict; if wanted, re-render only the faulty shots (~1-1.5 h Kaggle).
+
+## Owner verdict on luck-01-v2, 2026-12-07
+- Owner does NOT like v2 (Zelva / Warden AI skill style). Rejected.
+- Owner: remove "Skill provided by Warden AI" from all next videos. The Warden AI skill is no longer used,
+  so next episodes get no "credit" field in shots.json and no Warden line in the description.
+  (If the Warden skill is ever used again, its licence requires the credit again.)
+- Next: owner will paste a new prompt for a new video style. Wait for it before planning.

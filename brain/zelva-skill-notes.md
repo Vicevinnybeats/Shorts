@@ -1,4 +1,5 @@
 # Notes from the owner's "zelva-story-video" skill zip (Warden AI), read 2026-12-06
+> 2026-12-07: owner rejected this style and stopped using the skill. Not used for new videos; no Warden credit on them.
 
 Source: Google Doc "How to make Videos like Zelva Studio" -> Drive zip "zelva-story-video New Skill.zip" (56 MB).
 Kept ONLY in the session scratchpad. Do NOT commit the zip, its texts, frames or the 3 Zelva videos (Zelva's work,
