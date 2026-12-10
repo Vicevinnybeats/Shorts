@@ -681,3 +681,11 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   so next episodes get no "credit" field in shots.json and no Warden line in the description.
   (If the Warden skill is ever used again, its licence requires the credit again.)
 - Next: owner will paste a new prompt for a new video style. Wait for it before planning.
+
+## New style, prompts coming in (2026-12-10)
+- Owner is pasting a new prompt in parts; do NOT build anything until the owner says go.
+- Part 1 (prompt words, "FL04"): "Lens about 32 mm, shallow depth of field like f/2.8, focus on his hands,
+  then on his eyes, then on the pilothouse window."
+- Part 2 (camera in Blender, held on every frame): focal length 32 mm, aperture f/2.8, focus hands > eyes > window.
+- Owner asked whether Blender can make 2.5D videos from this: yes (planes / depth-displaced stills,
+  real camera with lens, DOF and keyframed focus pull), free and headless.
