@@ -60,3 +60,7 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   6. Pace: Zelva shows a new image every ~1.5 s. Ours was ~2.9 s (18 shots in 52 s).
   7. Zelva adds small title cards ("22 ORPHAN BOYS / 70-DAY TRIP").
 - Cheap fixes: rewrite the style and lighting text in every prompt; redesign the characters (no ball nose); write a shot list with more close-ups and depth; add ~30 images per 45 s; add a render-side grade (warm gradient light, grain, vignette, background blur) and title cards.
+
+## 2026-12-11 Blender 2.5D test (Day 1, Plum & Apricot look)
+- Owner: "it's not what I like to see". Asked for other themes/styles, e.g. like Zack D. Films or other famous
+  channels. Do NOT build more in the Plum & Apricot 2.5D look until the owner picks a new direction.
