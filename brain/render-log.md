@@ -696,3 +696,10 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   Depth Anything V2 Small (CPU) -> displaced card -> Blender 4.2 Cycles CPU camera, 32 mm, f/2.8, focus object
   animated (hands > eyes > sky). Card is 0.9 m wide so f/2.8 gives real shallow DOF. Grain + vignette in ffmpeg.
 - Blender/HF downloads are blocked in the Claude container: Blender only runs on GitHub (fine, saves tokens).
+- Blender test run 1 (48800018359, release blender-luck-01-bltest-2): rendered OK, ~17 s/frame on GitHub CPU (Cycles,
+  32 samples, 720p) = 21 min per 3 s shot -> far too slow for daily videos (90 s ~ 10 h). Bugs: Track-To camera rolled
+  randomly (shot 2 upside down); camera far too close (dist 0.48, depth 0.35 -> only shirt buttons).
+- Fix: aim with to_track_quat("-Z","Y"); depth 0.12; dist 0.55-0.85; 16 samples. RULE: at 32 mm a 9:16 still fills
+  the frame at dist 0.89 card widths; a 2.5D move can only travel inside the picture (+-0.5*(1-dist/0.89)).
+  Big Zelva-style travels (hands -> eyes -> sky) need taller/wider stills (e.g. 1:2) or one still per beat.
+- Rerun 48809170371. Next: speed (Eevee or lower res), then first full shot list.
