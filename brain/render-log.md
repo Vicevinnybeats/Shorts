@@ -703,3 +703,5 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   the frame at dist 0.89 card widths; a 2.5D move can only travel inside the picture (+-0.5*(1-dist/0.89)).
   Big Zelva-style travels (hands -> eyes -> sky) need taller/wider stills (e.g. 1:2) or one still per beat.
 - Rerun 48809170371. Next: speed (Eevee or lower res), then first full shot list.
+- Blender run 4 (48819245557, release blender-luck-01-bltest-4): camera correct (no spin, no edges), smooth push-ins,
+  focus pulls work. Sent to owner as build/share/blender-test-day1.mp4. Render step 50 min for 3 x 3 s shots.
