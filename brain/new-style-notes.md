@@ -51,3 +51,7 @@ Then first give the owner a "what's best to use" overview, and stop.
 10. Expressions: "copy Zelva" in the prompt gives much stronger faces (huge open mouths, teeth,
     tears, side-eye, wide white eyes, freckles/blush) than without. (Text style only; never feed
     Zelva frames to the models.)
+
+## Checked 2026-12-11: Nano Banana 3 (released ~2026-12-08)
+- Gemini API: NO free tier (paid only, ~$0.034/1K image, $0.05/2K). Needs billing = card -> not usable.
+- Free only by hand in the Gemini app (no API, no automation, unknown daily limit). Blog sources, not Google's page.
