@@ -710,3 +710,9 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Test episode luck-01-3dtest (run 48829920071): matte soft-vinyl designer-toy 3D characters, palette deep indigo /
   midnight blue + amber key light + magenta rim + mint highlights; 3 Wan 2.2 clips with continuous camera moves
   (low glide + orbit, rise along eyeline into sky, push into the eye). Voice + captions from the normal render.
+
+## 2026-12-11 luck-01-3dtest (run 48829920071, release episode-luck-01-3dtest-14)
+- 3 Wan clips, vinyl-toy 3D style, indigo/amber/magenta. 15 s. Sent as build/share/3d-test-day1.mp4.
+- Good: camera moves all the time, lighting/colours look like a 3D film, flash on the eye works.
+- Bad: beard/stubble again on s01 and s03 (prompt said clean-shaven) -> face differs per shot; s02 sky turned into a big glowing disc with a flipping plane; s03 flash comes from the left as asked.
+- Waiting for owner verdict.
