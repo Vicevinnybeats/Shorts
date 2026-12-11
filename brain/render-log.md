@@ -689,3 +689,10 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Part 2 (camera in Blender, held on every frame): focal length 32 mm, aperture f/2.8, focus hands > eyes > window.
 - Owner asked whether Blender can make 2.5D videos from this: yes (planes / depth-displaced stills,
   real camera with lens, DOF and keyframed focus pull), free and headless.
+
+## 2026-12-11 owner OK on 31-day plan, Plum & Apricot colours, free tools -> Blender 2.5D test for Day 1
+- Stills: episode luck-01-bltest (3 stills, 1 sheet, new palette), make-episode run 48790538987 (stills only).
+- Blender: new workflow .github/workflows/blender-test.yml + pipeline/blender/cam25d.py (LittleEpicShorts).
+  Depth Anything V2 Small (CPU) -> displaced card -> Blender 4.2 Cycles CPU camera, 32 mm, f/2.8, focus object
+  animated (hands > eyes > sky). Card is 0.9 m wide so f/2.8 gives real shallow DOF. Grain + vignette in ffmpeg.
+- Blender/HF downloads are blocked in the Claude container: Blender only runs on GitHub (fine, saves tokens).
