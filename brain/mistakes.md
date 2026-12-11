@@ -1,0 +1,41 @@
+# Mistakes made and how to never repeat them (owner asked 2026-12-11: "save mistakes so you don't make them again")
+
+READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
+
+## Blender 2.5D camera (pipeline/blender/cam25d.py, .github/workflows/blender-test.yml)
+1. ffmpeg is NOT on the GitHub runner by default -> install it with apt in the same step as the Blender libs.
+   (Run 1 rendered for 21 min, then failed on the last step.)
+2. Never aim the camera with a Track-To constraint when it looks straight down at the card: the roll flips at random
+   (shot upside down). Never keyframe `to_track_quat().to_euler()` either: Euler angles jump and the camera spins
+   between keys. USE plain tilt angles: rx = atan2(dy, -dz), ry = -atan2(dx, -dz), rz = roll.
+3. Camera too close = only shirt buttons. At 32 mm a 9:16 still fills the frame at dist 0.89 card widths.
+   Use dist 0.55-0.85 and depth 0.10-0.15 (0.35 was far too strong).
+4. A 2.5D move can only travel INSIDE the picture: keep cam u, v within 0.5 +- 0.5*(1 - dist/0.89), or black edges
+   show. Big travels (hands -> eyes -> sky) need a taller/wider still (e.g. 1:2) or one still per beat.
+5. Check the frames (contact sheet at 2 fps) BEFORE sending a clip to the owner. Never send a broken render.
+6. Cycles CPU on GitHub is slow: ~17 min per 3 s shot at 720p (16-32 samples). Plan parallel jobs (matrix, one
+   shot per job) or a faster renderer before a full 90 s video.
+7. The Claude container cannot download Blender or Hugging Face models (proxy 403). Render on GitHub, not here.
+
+## Pictures (Qwen-Image-Edit / Z-Image on Kaggle)
+8. Faces appear inside mushroom clouds / skies -> every cloud, sky or explosion prompt must say
+   "the cloud has no face, no eyes, no people in the sky".
+9. Stubble and beards on a clean-shaven man keep coming back -> "completely clean-shaven, smooth chin, no stubble"
+   in the sheet AND in every still prompt with his face.
+10. Clown-red noses on real people -> "nose the same colour as the face".
+11. A flash prompt made light come OUT of his mouth/chest -> say where the light comes FROM ("white light from the
+    left behind the camera lights his face").
+12. Shots with no character reference (blank canvas) paint stray big faces -> never make empty shots; put the hero
+    small in landscapes.
+13. Never use the Zelva frames as model input; text style only. Never upload/commit them.
+
+## Runs and waiting
+14. A 35-clip Kaggle run (7.5 h) is longer than the GitHub job wait (5.5 h) -> plan ~22 moving shots per run or a
+    collect_only pass afterwards. Kaggle can also queue before starting, so finish times slip.
+15. Background waiters stop at 2 h: start them with the longest timeout and check manually after; do not restart
+    one that hit its limit.
+16. Before telling the owner a time, base it on measured numbers in render-log.md, and say when it is an estimate.
+
+## Owner wishes that were missed before
+17. Warden AI skill and its credit are dropped (2026-12-07): never add "Skill provided by Warden AI" again.
+18. Free only: no paid APIs (Nano Banana 3 and Seedance 2.5 have no real free API).

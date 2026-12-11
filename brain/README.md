@@ -13,6 +13,7 @@ Read every file here before planning a new video. Update the relevant file after
 | `feedback.md` | The owner's feedback on every reviewed video, and what changed because of it |
 | `render-log.md` | Every Actions run: workflow, minutes, month total (written by the workflows) |
 | `tools.md` | Tool choices, versions and health-check results |
+| `mistakes.md` | Every mistake made so far and the rule that prevents it. READ BEFORE EVERY RENDER. |
 
 Code map: the owner's own MyBrain (github.com/Vicevinnybeats/MyBrain, free, no AI) maps this repo into
 `mybrain-out/graph.json`; the `mybrain` MCP server in `.mcp.json` lets sessions query it, and the `mybrain-map`
