@@ -705,3 +705,8 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Rerun 48809170371. Next: speed (Eevee or lower res), then first full shot list.
 - Blender run 4 (48819245557, release blender-luck-01-bltest-4): camera correct (no spin, no edges), smooth push-ins,
   focus pulls work. Sent to owner as build/share/blender-test-day1.mp4. Render step 50 min for 3 x 3 s shots.
+
+## 2026-12-11 owner picked a "Zack D. Films-like" format but OUR OWN look, camera always moving in a 3D world
+- Test episode luck-01-3dtest (run 48829920071): matte soft-vinyl designer-toy 3D characters, palette deep indigo /
+  midnight blue + amber key light + magenta rim + mint highlights; 3 Wan 2.2 clips with continuous camera moves
+  (low glide + orbit, rise along eyeline into sky, push into the eye). Voice + captions from the normal render.
