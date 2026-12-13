@@ -64,3 +64,10 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 ## 2026-12-11 Blender 2.5D test (Day 1, Plum & Apricot look)
 - Owner: "it's not what I like to see". Asked for other themes/styles, e.g. like Zack D. Films or other famous
   channels. Do NOT build more in the Plum & Apricot 2.5D look until the owner picks a new direction.
+
+## 2026-12-13 owner on the three.js 2.5D look test (three-test-day1.mp4)
+- Liked the direction enough to ask for the full video. Changes wanted:
+  1. Characters must be 3D (real 3D toon models, not flat cut-out layers).
+  2. Small details were wrong, e.g. the clouds in the sky (flat cut-out clouds with a straight band underneath).
+  3. Sound effects too loud: voice must clearly lead, effects well below it.
+- Then remake the whole video (full Day 1 script, ~85 s).

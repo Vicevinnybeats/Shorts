@@ -49,3 +49,7 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     on it or it reads as a striped hat.
 22. Keep the flash readable: burn the lit side white, keep the face visible on the other side, white-out only
     after the line lands.
+23. Flat cut-out characters were not wanted: build characters as real 3D toon models (shaded, outlined).
+24. Clouds: never flat cut-out planes with a straight band; build them from 3D puff spheres, toon-shaded.
+25. SFX must sit well under the voice: effects bus about -12 dB under the voice, ducked further on words; check the
+    loudness of effects alone vs voice alone (effects at least 10 LU quieter) before sending.
