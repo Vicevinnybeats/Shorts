@@ -60,3 +60,9 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 28. Huge scaled 3D clouds carry huge inverted-hull outlines; a camera inside one renders black. Keep sky cameras
     well outside cloud hulls (deck far below, wisps at radius 110+).
 29. Person rig lying face-up: rx = -PI/2 with ry = 0 (head toward -z). Check head-on-pillow in a still before render.
+30. Two flat things in the same plane flicker (z-fighting): Day 2 roster board sat exactly on its frame box, and a
+    ground box ran under the office floor. Keep 3+ cm between parallel surfaces; lower outside ground below floors.
+31. Camera offsets written as world vectors (face + V(x,y,z)) end up behind the character when she is turned.
+    Use a front(person, dist, side, up) helper that follows root rotation for every face shot.
+32. Extras in a boat sit on seats 1-3; put the hero on another seat (stern) or she sits inside an extra.
+33. Ship propellers must be below the hull bottom (y -12.6 for a hull to -11) or the hull hides them.

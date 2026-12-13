@@ -1,5 +1,21 @@
 # Google Drive (via Zapier)
 
+## UNBELIEVABLE LUCK folder (owner, 2026-12-13): "Unbelievable Luck - Shorts" id 1YEB0M-8xNapliuDjuRkxJrXCiY1bOWiw
+(thelittleepic Drive root, created new + empty on the owner's request). Owner: upload EVERY finished video of this series
+here, each with "<n> - <title> - title, description, hashtags, script.txt" (YouTube title + description, IG/TikTok caption,
+hashtags, full voice-over script) so it is ready to post on YouTube, Instagram and TikTok. Never publish anything.
+How (videos are > 7 MB, so the Claude Drive connector cannot upload them directly):
+1. Zapier google_drive_make_api_mutating_request POST upload/drive/v3/files?uploadType=resumable (headers
+   X-Upload-Content-Type video/mp4 + X-Upload-Content-Length) body {name, parents:[Review 1Jt8dk9P8FMI9Q_R5WIdbOYrrOvdQKl_X]}
+   -> location = session URL; 2. curl -X PUT --data-binary @file.mp4 "<location>" from the session (googleapis allowed);
+3. Google_Drive copy_file (fileId, parentId = the folder above); 4. post txt: Google_Drive create_file with a
+   sha256:<hash>:<abs path> file reference to episodes/<ep>/post.txt (text/plain, no conversion).
+
+| Date | File |
+|---|---|
+| 2026-12-13 | 1 - He Survived BOTH Atomic Bombs.mp4 (72.9 MB) + txt |
+| 2026-12-13 | 2 - She Fell 10 km Without a Parachute.mp4 (80.0 MB, flicker fixed) + txt |
+
 ## MAIN folder (owner, 2026-11-15): TheLittleEpic Drive, folder "Shorts" id 1-uCqfGVyoJBbyNCT8zVw0PvM1xXqFMlh
 (owned by thelittleepic@gmail.com). Every approved video + its metadata txt goes HERE, named "<n> - <title>.mp4".
 How: (1) Zapier resumable session + drive-put -> staging folder Review on vicevinnybeats Drive (shared read-only with

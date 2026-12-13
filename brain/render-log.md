@@ -756,3 +756,12 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Rendered 3072 frames in 26 min, no page errors. Mix: voice -14.9, fx -27.0 LUFS (12.1 LU under), mix -14.6 LUFS.
   Sent build/share/luck-02-day2-3d.mp4 (102.4 s, 80 MB). Weak spots: one hospital shot frames the empty bed,
   apron wide crops the plane, flowers are blobs. Waiting for owner verdict.
+
+## 2026-12-13 luck-03-full: Day 3 Violet Jessop
+- Facts: ep03-violet-facts.md. Script 217 words, voice Rasalgethi, release voice-luck-03-full-5 (84.2 s).
+- Code: ep3.js (43 shots, 20 cards, 1 lower third) + sets_ep3.js (8 dressed sets) + new person presets (violet,
+  violetCoat, violetNurse, violetWet, officer, mother). Texture library textures.js made for reuse.
+- Stills: 4 review rounds; fixed faces filmed from behind (front() helper), Violet inside an extra in the lifeboat,
+  tray over her face, gangway clipping (replaced with quay walk), propellers hidden in the hull, keel hit framing.
+- Sound: sfx_ep3.py (sea swell, gulls, creaks, horns, Hawke crunch, iceberg scrape, mine boom, propeller churn,
+  under water bubbles, keel knock).

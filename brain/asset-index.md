@@ -41,3 +41,13 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
 - Stage: `Stage({ cam, hud })`, `Plane({ p })`, `Bake({ id, done })`, `Spotlight`, `Particles`, `FloorGlow`, `RoomLines`, `Skyline`.
 - Props: `Controller`, `TV`, `Couch(part)`, `SnackPile(n, at)`, `Bed` + `Blanket`, `Clock(hours)`, `CarBack`, `Road(bend)`,
   `MissionMarker(broken)`, `Bubble`, `Calendar30(lit, cross)`, `Zzz`, `RepeatIcon`, `MoonIcon`.
+
+## Texture library (2026-12-13) - reuse for every new set
+- Code: LittleEpicShorts `pipeline/three/src/textures.js`: `TEX.<painter>(ctx, x0,y0,x1,y1, opts)` in metres, and
+  `texPart(name, x0,y0,x1,y1, ppm, opts, partOpts)` returns a ready mesh. `PRESETS` = 33 named looks.
+- Painters: woodFloor (oak/walnut/teak/pine/grey), checkerTiles, wall (dado, rail, panels, stripes), wallpaper
+  (flower/dots/diamond), brick, cobbles, roofTiles, hullPlates, oceanTop (day/night), starSky, snowGround, grass,
+  paper (grid/ruled), rug, curtain, bookSpines, windowPanes, sign(text), metal.
+- PNG copies (1024 px, 4 m wide): `assets/textures/*.png`, re-export with `node pipeline/three/export_textures.mjs`.
+- Day 3 sets also reusable: sea set (ocean shader, liners, warship, iceberg, lifeboats, gulls), boat deck, ship
+  corridor, dock/quay, hospital ward, pampas ranch, map desk, under water (pipeline/three/src/sets_ep3.js).
