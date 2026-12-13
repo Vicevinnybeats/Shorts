@@ -740,3 +740,5 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Fixed from test stills: camera inside a house on the blast shot, clock hidden by its rim, camera leaving the
   clock too early, lying-down shots unreadable (restaged him sitting up in the dust), briefcase in office shots,
   macro shots too soft (per-shot f-stop).
+- Rendered all 2796 frames in 26 min (3 parallel). Encode with -tune grain + crf 24 = 485 MB (grain kills compression);
+  use crf 23 + maxrate 6M instead -> 73 MB. Sent build/share/luck-01-day1-3d.mp4 (93.2 s). Waiting for owner verdict.
