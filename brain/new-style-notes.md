@@ -55,3 +55,11 @@ Then first give the owner a "what's best to use" overview, and stop.
 ## Checked 2026-12-11: Nano Banana 3 (released ~2026-12-08)
 - Gemini API: NO free tier (paid only, ~$0.034/1K image, $0.05/2K). Needs billing = card -> not usable.
 - Free only by hand in the Gemini app (no API, no automation, unknown daily limit). Blog sources, not Google's page.
+
+## 2026-12-13 owner: back to Zelva-type videos, three.js only, no server render
+- Wants 2.5D characters, blurry camera on zooms (DOF + zoom blur), camera ALWAYS moving, using the moves list above.
+- Build: pipeline/three (cut-out layered characters drawn in code, toon 3D sets, own DOF/zoom-blur post),
+  frames recorded locally in headless Chromium, voice = Gemini via .github/workflows/voice.yml (draft release).
+- Script skills installed from skills.sh (vercel-labs/skills CLI): short-form-video, youtube-scriptwriting,
+  storytelling-hooks (in LittleEpicShorts/.claude/skills). Use them for every script: 3 hook layers, open-loop
+  table, rehook ~40 s, bookend + sentence loop. Day 1 draft: episodes/luck-01-three/full-script.md (needs OK).
