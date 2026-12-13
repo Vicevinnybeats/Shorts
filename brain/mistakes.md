@@ -70,3 +70,10 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     Fixed in person.js (two-part skirt, hide legs under it when seated). Run `--mod rigtest` stills before every video.
 35. Open lifeboat hull on the ocean plane = water inside the boat, reads as sinking. Use floatBoat() + oceanHoles().
 36. Our camera moved far too little on screen vs Zelva (2 % vs 8-20 % push). Use zcam.js zelvaMove on every shot.
+37. record.mjs --words is a URL relative to the repo root (/build/three/ep4/words.json), not a filesystem path;
+    a filesystem path hangs the page until the 120 s timeout.
+38. Coarse terrain grids at a shoreline put the shore (and the hero) under the water plane. Use 200+ segments
+    near water and check feet vs water level in a still.
+39. Lightning flashes: cap post flash at 0.6 and scene uFlash at 0.55, or the frame turns pure white.
+40. Bolt cylinders + halos near the camera read as fat pipes. Keep halo widths small and bolts 30+ m from the lens.
+41. A hat brim hides the face in close-ups. Plan a hatOff state or a low camera when the face is the beat.

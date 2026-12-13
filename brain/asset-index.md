@@ -51,3 +51,9 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
 - PNG copies (1024 px, 4 m wide): `assets/textures/*.png`, re-export with `node pipeline/three/export_textures.mjs`.
 - Day 3 sets also reusable: sea set (ocean shader, liners, warship, iceberg, lifeboats, gulls), boat deck, ship
   corridor, dock/quay, hospital ward, pampas ranch, map desk, under water (pipeline/three/src/sets_ep3.js).
+
+## sets_ep4.js (2026-12-13) - mountain / storm kit
+- forest(): instanced pines (toon tinst), thousands of trees cheaply. makeRidges(): 4 layered mountain rings.
+- makeBolt(): lightning (cylinder pool + halos), makeRain(): LineSegments rain, makeStormClouds/makeChaseCloud.
+- makeFlames/makeSmoke (burns shown as smoke), makeTruck (cab with seat + steering wheel), burnedHat.
+- Sets: summit lookout tower, mountain road + cabin, yard, ranger station, camp trail, lake with shore, museum hall.

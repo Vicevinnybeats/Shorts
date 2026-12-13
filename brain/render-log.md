@@ -765,3 +765,14 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   tray over her face, gangway clipping (replaced with quay walk), propellers hidden in the hull, keel hit framing.
 - Sound: sfx_ep3.py (sea swell, gulls, creaks, horns, Hawke crunch, iceberg scrape, mine boom, propeller churn,
   under water bubbles, keel knock).
+
+## 2026-12-13 luck-04-full: Day 4 Roy Sullivan
+- Facts: ep04-roy-facts.md. Voice release voice-luck-04-full-6 (85.0 s of words, video 85.7 s).
+- Code: ep4.js (48 shots, 21 cards, lower third, big 1-7 strike counter + bolt tally) + sets_ep4.js (summit lookout,
+  mountain road, yard, ranger station, camp trail, lake, museum) + roy/royOld/royFish presets (ranger hat, noBrows,
+  hatOff), toon.js instancing (tinst) for the forest. zcam.js Zelva moves on every shot.
+- Stills: 3 review rounds; fixed walls sunk in the ground (part() centring), camera inside the trail sign, trees
+  blocking truck aerials, counter over faces, whiteout flashes, brim hiding the no-eyebrows face, floating shoe hole,
+  flooded lake shore, fat bolts near camera.
+- Sound: sfx_ep4.py (rain/wind/forest beds, near crack+thunder, far rumble, counter dings, fire crackle, radio, lake).
+- Render: 2571 frames, 3 parallel processes, ~1.75 s/frame each.
