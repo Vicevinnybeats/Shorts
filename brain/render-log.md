@@ -716,3 +716,13 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Good: camera moves all the time, lighting/colours look like a 3D film, flash on the eye works.
 - Bad: beard/stubble again on s01 and s03 (prompt said clean-shaven) -> face differs per shot; s02 sky turned into a big glowing disc with a flipping plane; s03 flash comes from the left as asked.
 - Waiting for owner verdict.
+
+## 2026-12-13 luck-01-three: three.js 2.5D look test (no server, no Kaggle)
+- pipeline/three: cut-out layered character drawn in code, toon 1945 street, own thin-lens DOF (32 mm, f/2.8) +
+  zoom/whip blur, grain, captions; frames recorded in the local headless Chromium (SwiftShader).
+- 13 s, 390 frames at 1080x1920 in ~26 min (~4 s/frame full scene; a shot re-render took 82 s for 53 frames).
+  Sound made in code (pipeline/three/sfx.py) + Gemini voice (voice.yml -> draft release voice-luck-01-three-2).
+- 7 shots, camera always moving: clock macro rack focus, pull back walking, circle back->face, ground look-up +
+  rise, sky push with plane + 2 parachutes, crash zoom into eye, flash dolly zoom + white-out.
+- Fixed before sending: parachutes too small, flash washed the face out, hair-back stripes, clock bracket bar.
+- Sent build/share/three-test-day1.mp4. Waiting for owner verdict.
