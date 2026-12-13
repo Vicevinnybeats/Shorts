@@ -753,3 +753,6 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   snow mounds blocking the camera.
 - Render: 3072 frames, 3 parallel processes, ~1.6 s/frame each. Sound: sfx_ep2.py (beds per set, boom, alarm,
   falling wind, snow impact, soft siren, page flips) -> mix.sh.
+- Rendered 3072 frames in 26 min, no page errors. Mix: voice -14.9, fx -27.0 LUFS (12.1 LU under), mix -14.6 LUFS.
+  Sent build/share/luck-02-day2-3d.mp4 (102.4 s, 80 MB). Weak spots: one hospital shot frames the empty bed,
+  apron wide crops the plane, flowers are blobs. Waiting for owner verdict.
