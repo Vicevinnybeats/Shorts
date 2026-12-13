@@ -71,3 +71,9 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   2. Small details were wrong, e.g. the clouds in the sky (flat cut-out clouds with a straight band underneath).
   3. Sound effects too loud: voice must clearly lead, effects well below it.
 - Then remake the whole video (full Day 1 script, ~85 s).
+
+## 2026-12-13 owner after the full Day-1 3D remake (luck-01-day1-3d.mp4)
+- "for the next videos add more environment in the background to fill out empty spaces make video 2 now"
+- Rule from now on: no empty backgrounds. Every shot needs set dressing behind the subject (props, furniture,
+  buildings, trees, people far away, mountains, weather particles). Check each test still for blank walls/sky/floor.
+- Next: Day 2 (Vesna Vulovic, 1972) in the same three.js 3D toon pipeline.

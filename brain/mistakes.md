@@ -53,3 +53,5 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 24. Clouds: never flat cut-out planes with a straight band; build them from 3D puff spheres, toon-shaded.
 25. SFX must sit well under the voice: effects bus about -12 dB under the voice, ducked further on words; check the
     loudness of effects alone vs voice alone (effects at least 10 LU quieter) before sending.
+26. Empty backgrounds (plain walls, bare floor, empty sky behind a face) read as unfinished -> dress every set in
+    depth: foreground props, mid-ground furniture/people, background buildings/trees/mountains, particles.
