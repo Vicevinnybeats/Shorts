@@ -39,3 +39,13 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 ## Owner wishes that were missed before
 17. Warden AI skill and its credit are dropped (2026-12-07): never add "Skill provided by Warden AI" again.
 18. Free only: no paid APIs (Nano Banana 3 and Seedance 2.5 have no real free API).
+
+## three.js route (2026-12-13)
+19. GitHub artifact downloads go to a blob host the Claude container cannot reach -> workflows that Claude must
+    read (voice.yml) publish to a DRAFT RELEASE instead; release assets download fine.
+20. skills.sh was blocked until the owner allowed it; `npx skills find` then printed "No skills found" silently.
+    If a search finds nothing at all, check the host first (curl the API) before concluding there are no skills.
+21. Cut-out heads seen from behind need their own back layer (hair from behind); do not draw many hair stripes
+    on it or it reads as a striped hat.
+22. Keep the flash readable: burn the lit side white, keep the face visible on the other side, white-out only
+    after the line lands.
