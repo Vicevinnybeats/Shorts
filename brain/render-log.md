@@ -726,3 +726,17 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   rise, sky push with plane + 2 parachutes, crash zoom into eye, flash dolly zoom + white-out.
 - Fixed before sending: parachutes too small, flash washed the face out, hair-back stripes, clock bracket bar.
 - Sent build/share/three-test-day1.mp4. Waiting for owner verdict.
+
+## 2026-12-13 luck-01-full: full Day-1 remake in three.js with 3D toon characters (owner asked: 3D characters,
+## correct clouds, quieter SFX, remake the whole video)
+- Code: pipeline/three/src/ep1.js (+ toon.js, person.js, sets3d.js), voice = release voice-luck-01-full-3 (92.67 s).
+- 3D toon people (Tsutomu, bandaged Tsutomu, boss, old Tsutomu): banded shading, ink outline, flat-lit eyes with
+  iris caps (round irises; the earlier squashed-sphere irises looked broken and grey under the eye).
+- Sets: 1945 street both ways, office with harbour window + 11:02 clock, paper map with pins and line, desk macro
+  (hanko + red 山口 seal, flip calendar, 2009 certificate), night shelter, train, home room. Clouds = 3D puffs.
+- ~53 shots, one every ~2 s, title cards on top, lower third for his name, last shot crash-zooms into the eye = frame 0.
+- Render: 2796 frames at 1080x1920/30 fps, 3 parallel Chromium processes at ~1.8 s/frame each (~28 min total).
+- Sound: sfx_ep1.py writes fx and voice stems; mix.sh: voice -15 LUFS, fx -28 LUFS (12.9 LU under), mix -14 LUFS.
+- Fixed from test stills: camera inside a house on the blast shot, clock hidden by its rim, camera leaving the
+  clock too early, lying-down shots unreadable (restaged him sitting up in the dust), briefcase in office shots,
+  macro shots too soft (per-shot f-stop).
