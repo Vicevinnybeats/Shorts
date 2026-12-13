@@ -66,3 +66,7 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     Use a front(person, dist, side, up) helper that follows root rotation for every face shot.
 32. Extras in a boat sit on seats 1-3; put the hero on another seat (stern) or she sits inside an extra.
 33. Ship propellers must be below the hull bottom (y -12.6 for a hull to -11) or the hull hides them.
+34. Rigid long-skirt cone: legs poke through when walking, and when seated the skirt sticks out through the shins.
+    Fixed in person.js (two-part skirt, hide legs under it when seated). Run `--mod rigtest` stills before every video.
+35. Open lifeboat hull on the ocean plane = water inside the boat, reads as sinking. Use floatBoat() + oceanHoles().
+36. Our camera moved far too little on screen vs Zelva (2 % vs 8-20 % push). Use zcam.js zelvaMove on every shot.

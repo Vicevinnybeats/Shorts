@@ -77,3 +77,13 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - Rule from now on: no empty backgrounds. Every shot needs set dressing behind the subject (props, furniture,
   buildings, trees, people far away, mountains, weather particles). Check each test still for blank walls/sky/floor.
 - Next: Day 2 (Vesna Vulovic, 1972) in the same three.js 3D toon pipeline.
+
+## 2026-12-13 owner after Day 3 (luck-03-day3-3d.mp4)
+- "take a look that the legs or hands doesn't go through the clothing and the small boat looks to be underwater also
+  fix that and save it for next videos and analyze again zelva camera movements and blur and keep doing the same
+  movements like zelva". Then: "make video 4 already". "Don't upload yet on the internet, just Drive."
+- Done: person.js (two-part long skirt, thighs/shins hidden when seated under it, shorter stride under long skirts,
+  wider shoulders, crossed hands only in front of the body) + QA scene `--mod rigtest` (all presets x walk/sit/hold/
+  stand, front + side). Boats: floatBoat()/oceanHoles() in sets_ep3.js (gunwale above water, no water inside the hull,
+  foam ring). Zelva camera: zelva-camera.md + src/zcam.js + edge blur and lighter grain in post.js.
+- Publishing: Drive folder only. Never YouTube/Instagram/TikTok until the owner says so.
