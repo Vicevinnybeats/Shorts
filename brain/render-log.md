@@ -742,3 +742,14 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   macro shots too soft (per-shot f-stop).
 - Rendered all 2796 frames in 26 min (3 parallel). Encode with -tune grain + crf 24 = 485 MB (grain kills compression);
   use crf 23 + maxrate 6M instead -> 73 MB. Sent build/share/luck-01-day1-3d.mp4 (93.2 s). Waiting for owner verdict.
+
+## 2026-12-13 luck-02-full: Day 2 Vesna Vulovic (owner: dense background environments from now on)
+- Facts: ep02-vesna-facts.md (2+ sources each). Script 233 words, voice Rasalgethi, release voice-luck-02-full-4 (101.9 s).
+- Code: pipeline/three/src/ep2.js + sets_ep2.js (DC-9, Belgrade room, crew office, Copenhagen harbour + apron, cabin,
+  hold, snowy hill with village/forest/ambulance, hospital, map desk with newspaper + record book, sky set), new
+  female/villager rigs in person.js. 45 shots, 20 cards, 2 lower thirds, final dive loops to frame 0.
+- Every set dressed in depth (rule 26): window views with towns, props, extras walking, far mountains/planes.
+- Stills reviewed in 3 rounds; fixed black sky shots (cloud hulls), wall offsets, flipped hospital pose, trees and
+  snow mounds blocking the camera.
+- Render: 3072 frames, 3 parallel processes, ~1.6 s/frame each. Sound: sfx_ep2.py (beds per set, boom, alarm,
+  falling wind, snow impact, soft siren, page flips) -> mix.sh.

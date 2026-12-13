@@ -55,3 +55,8 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     loudness of effects alone vs voice alone (effects at least 10 LU quieter) before sending.
 26. Empty backgrounds (plain walls, bare floor, empty sky behind a face) read as unfinished -> dress every set in
     depth: foreground props, mid-ground furniture/people, background buildings/trees/mountains, particles.
+27. layer.js part() centres the plane on its box; setting .position afterwards drops that offset. Walls drawn from
+    y 0..H need position.y = H/2; a map moved later needs its offset added back. Use clearRect for real window holes.
+28. Huge scaled 3D clouds carry huge inverted-hull outlines; a camera inside one renders black. Keep sky cameras
+    well outside cloud hulls (deck far below, wisps at radius 110+).
+29. Person rig lying face-up: rx = -PI/2 with ry = 0 (head toward -z). Check head-on-pillow in a still before render.
