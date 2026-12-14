@@ -848,3 +848,4 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - A full ep7f render of the earlier fixes exists (2328 frames, before the pull-outs). No partial re-render, mix or upload:
   the owner asked to remake every video in the ink-painted style first.
 - 2026-12-14 Day 5 camera v2: Zelva presets on all 47 shots (pushFace 11, pullReveal 12, drift 12, groundLookUp 3, whipTo 2, crashFace 2, followFall/slideFaces/craneUp 1), zoomMix 19 in / 13 out; start/mid/end stills checked (build/three/ep5cam). Frames wait for the ink re-render.
+- 2026-12-14 Day 6 camera v2: Zelva presets on all 47 shots (drift 13, pullReveal 12, pushFace 10, groundLookUp 3, crashFace/topDownSpin 2, followFall/orbitHero/whipTo 1), zoomMix 20 in / 12 out; start/mid/end stills checked (build/three/ep6cam). Frames wait for the ink re-render.
