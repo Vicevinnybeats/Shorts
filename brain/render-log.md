@@ -779,3 +779,16 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Rendered 2571 frames in 24 min, no page errors. Contact sheet caught a white bolt slab in the hook close-up:
   re-rendered 0-2.1 s with flash + hat smoke only (bolt hidden in close-ups). Mix: voice -14.7, fx -28.4 LUFS
   (13.7 LU under), mix -14.6 LUFS. build/share/luck-04-day4-3d.mp4 (85.7 s, 52 MB). Uploaded to Drive only.
+
+## 2026-12-14 luck-05-full: Day 5 Harrison Okene (made while Day 4 v2 rendered, owner asked)
+- Facts: ep05-harrison-facts.md. Script 219 words, voice Rasalgethi, release voice-luck-05-full-7 (94.97 s, video 95.7 s).
+- Whisper word times for 0-17.8 s came out evenly spread (alignment failed); rebuilt them from pause segments
+  (energy gaps) by hand, original kept as words_orig.json.
+- Code: ep5.js (47 shots, 21 cards, lower third, no counter) + sets_ep5.js (sea with tug/tanker/platforms, bathroom
+  that flips, upside-down air pocket cabin with water shader, seabed wreck, dive ship deck, chamber) + presets
+  harrison/harrisonWet/harrisonDiver/diver/crew, skin per preset, dive helmet with an open front window.
+- Stills: 4 rounds. Fixed cameras under the pocket water line, dark cabin wall, the light-in-the-water glow (moved to
+  the water surface in front of him + a front key), flooded-room diver (moved to the dark wreck with a beam),
+  60-hours two-shot (over the diver's helmet onto his face), "a diver himself" camera pulled back.
+- Sound: sfx_ep5.py (waves/wind/rain/thunder, metal groans + crash for the capsize, rushing water, under water
+  rumble, bubbles, regulator breathing, drips in the pocket, light shimmer, splash, hand-grab hit, chamber clunk).

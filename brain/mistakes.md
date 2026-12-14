@@ -79,3 +79,9 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 41. A hat brim hides the face in close-ups. Plan a hatOff state or a low camera when the face is the beat.
 42. Any bolt in a close-up (camera within ~3 m of the target) renders as a white slab, even thin. In close-ups show
     only the flash + smoke; show the bolt itself in wide shots.
+43. Whisper alignment can silently fail on the first seconds (evenly spread word times). Check the first 20 s of
+    words.json against the waveform pauses before captions; fix from pause segments if spread evenly.
+44. A camera below a single-sided water plane sees nothing (or a black wall). Keep cameras at or above face height
+    in water sets, or make the water DoubleSide.
+45. An additive glow under a water surface disappears. Put light sources at the surface and add a key light
+    from the same side so the face is not black.

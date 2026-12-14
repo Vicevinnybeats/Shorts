@@ -57,3 +57,9 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
 - makeBolt(): lightning (cylinder pool + halos), makeRain(): LineSegments rain, makeStormClouds/makeChaseCloud.
 - makeFlames/makeSmoke (burns shown as smoke), makeTruck (cab with seat + steering wheel), burnedHat.
 - Sets: summit lookout tower, mountain road + cabin, yard, ranger station, camp trail, lake with shore, museum hall.
+
+## sets_ep5.js (2026-12-14) - sea disaster / under water kit
+- makeTug, makeTanker, makePlatform (flare), makeDiveShip, makeSeaSet (ocean + boats + buoys).
+- makeBathroom (rolls upside down, water + foam), makePocket (upside-down cabin, water shader with a moving light,
+  floating debris), makeSeabed (wreck, light shafts, bubbles, guide line), makeDiveDeck (chamber + crane),
+  makeChamberIn, makeHand (glove/hand with curl). person.js: diveHelmet + tank presets, skin per preset.
