@@ -835,3 +835,15 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   - In frame: let-go shot keeps her in, the balloon is in frame from the start of "Into a hedge", farmer seen through the gate gap from the first frame, "Then he reads the card" camera no longer behind the bin lid, the twist shows his head, gentler pushes on the two-girl shots.
   - ZOOM_MIX: zoomMix ok, 30 push-ins / 20 pull-outs, longest push-in run 3; the last shot dollies back.
 - reach() warnings now print the render time (t=...), set by pipeline/three/index.html.
+
+## 2026-12-14 Day 7 shot fixes done; frames wait for the ink style
+- ep7.js rule check with stills only (start/mid/end of all 49 shots, then the changed shots again), no reach warnings left.
+- Hands touch: two-hand holds on the rock (lift, porch, hug, lap), Ann pins the clothes line (line lowered 0.2 m in ep7),
+  the airman holds the magnifier by its handle, the farmer's palm on the car roof, the doctor's palm on her arm.
+- Ann no longer stands inside the coffee table (3 shots); the meteorite lands ON the quilt (was hidden under it).
+- In frame: the hit shots keep her head and the rock, the reporters are in the frame, the museum keeps Ann, a crowd
+  extra no longer blocks the "Across town" lens.
+- ZOOM_MIX: 18 of 47 moving shots pull out (push -0.1 with the dolly reversed, or -0.14), max 3 push-ins in a row,
+  zoomMix ok. Pull-out stills checked: no empty set edges.
+- A full ep7f render of the earlier fixes exists (2328 frames, before the pull-outs). No partial re-render, mix or upload:
+  the owner asked to remake every video in the ink-painted style first.
