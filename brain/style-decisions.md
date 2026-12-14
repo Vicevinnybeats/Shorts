@@ -30,3 +30,7 @@
 - Test: pipeline/three/inktest.mjs renders the same stills in several styles; sheets in the session scratchpad
   (ink/compare_*.jpg). Known limits: dark clothes and dark skin show little hatching (dark-on-dark); box-shaped props
   can show a slightly detached lower stroke (sketchy, acceptable).
+
+## 2026-12-14 owner picked ink style B (strong)
+- "B strong is good". B is the default for every episode (record.mjs --ink B).
+- Next: hands, clothing, feet and legs in the Zelva way but with our own characters (zelva-characters.md).
