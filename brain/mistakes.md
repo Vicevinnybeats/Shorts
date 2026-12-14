@@ -85,3 +85,12 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     in water sets, or make the water DoubleSide.
 45. An additive glow under a water surface disappears. Put light sources at the surface and add a key light
     from the same side so the face is not black.
+46. txt() sizes in part() painters are in metres, not pixels: size 40 makes a giant blob. Use 0.05-0.3.
+47. Check toon G helper argument order (G.cyl(r0,r1,h,s), G.torus(r,t,arc)) before building; wrong order makes
+    discs or needles.
+48. getWorldPosition() at set-build time can be wrong (parents not yet placed/updated). Use explicit look targets,
+    or call updateMatrixWorld(true) first.
+49. Gemini voice reads slowly with long pauses (Days 10, 11, 13, 14 came out 95-116 s). Trim pauses to ~0.45 s
+    (keep voice_orig.wav + pause_cuts.json, remap words.json), keep 0.8 s before big beats.
+50. Object literal typo (`step = 0.26` instead of `step: 0.26`) kills the whole module silently in the page.
+    Run `node --check` on new set files before rendering.

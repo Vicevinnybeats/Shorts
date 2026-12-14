@@ -63,3 +63,15 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
 - makeBathroom (rolls upside down, water + foam), makePocket (upside-down cabin, water shader with a moving light,
   floating debris), makeSeabed (wreck, light shafts, bubbles, guide line), makeDiveDeck (chamber + crane),
   makeChamberIn, makeHand (glove/hand with curl). person.js: diveHelmet + tank presets, skin per preset.
+
+## sets_ep6.js (2026-12-14) - WW2 night air / snow forest kit
+- makeBomber (no insignia), makeFighter, makeNightSky (moon, stars, cloud deck), makeTurretIn (rear turret inside).
+- makeSnowForest (pines + snow mound + branches), makeLantern, makeOffice (interrogation room), makeWreck,
+  makeCertificate (made-up certificate, no real crest).
+
+## sets_ep7.js (2026-12-14) - 1950s small town / meteorite kit
+- makeRock, makeMeteor (flicker + trail), makeDust(update(kD,kC,floorY)), makeLivingRoom (couch, quilt, radio with
+  dent, clock, roof hole toggle), makeCar(body,top,{police}), makeTown (crowd, police car, truck, camera flashes).
+- makeLawOffice (cash, magnifier, papers), makeMuseum7, makeFarm (cotton, barn, silo, hay, new car),
+  makeNewspaper (made-up masthead). person.js presets: ann, annCoat, landlady, airman, cop, reporter (fedora),
+  doctor, lawyer, farmer.
