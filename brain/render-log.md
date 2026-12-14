@@ -812,3 +812,9 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Full render: 3 processes, 2631 frames, about 30 min each (~2 s/frame). Mix: voice -15.5, fx -27.9, mix -15.3 LUFS.
 - 87.7 s, 1080x1920, 30 fps, 45.4 MB. Flicker spikes: none. Contact sheet OK.
 - Uploaded to Drive only (folder "Unbelievable Luck - Shorts"). Day 7 full render started right after (ep7f, 3 processes).
+
+## 2026-12-14 Day 5 fix re-render (owner feedback: hands, bench, camera)
+- Partial re-render of 12 voice ranges (51.9 s) with rerender.py; coverage checked by frame mtimes (1566 frames rewritten).
+- Fixes: hands reach objects (person.reach), seated on the chamber bench (sitOn 0.635), pan/tilt capped, 60-hours and diver shots keep the subject in frame.
+- build/share/luck-05-day5-3d.mp4: 95.7 s, 43.1 MB, mix -15.2 LUFS (voice -15.9, fx -28.8), flicker spikes none, contact sheet OK.
+- Drive: NOT replaced yet, waiting for owner approval (old file 1qjtdTF9UpLg9FV37mjJQf_KebU8GymQ5).
