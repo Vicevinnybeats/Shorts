@@ -39,3 +39,19 @@ Remotion serialises composition props to JSON (episode stories are wrapped in a 
   from public-domain recordings; output is ours to use. `earshot describe`/`match` need the listen extra.
 - clipwing/skills real-sfx (read only, /home/user/clipwing/skills): cue list -> library pick -> frame-exact placement,
   levels and critique scripts. Needs a library: point it at our Openverse cache.
+- Real-sound toolkit in the Shorts repo (pipeline/audio):
+  - `openverse.py`: cached search (`build/sfxlib/openverse/search`), `OV_CACHE_ONLY=1` = never wait on the throttle;
+    `download()` -> 48 kHz wav + `credits.json`. `ov_batch.py` + `ov_queries.txt` fill the cache in the background
+    (one at a time; parallel searches make the throttle worse). Music: `source=freesound` (no `category=music`: 0 results).
+  - `realsfx.py`: `Mix(dur)` with layers bed / shot / hit (hit = big moments, never ducked) + a music stem;
+    `es()` earshot render (cached), `ov()/ovx()` Openverse with an earshot fallback, `shots_from()` reads the shots and
+    cards of `src/epN.js`, `cuts_and_cards()` whooshes on cuts (peak 30 ms before the cut) + paper pops on cards,
+    `music()` (loudness -30 LUFS, loop crossfades, soft fades), `music_level()` lifts, `duck()` under the voice.
+  - `music_plan.py`: PLAN per day (pieces + lifts in scene time). `mix_real.py`: voice -15, fx -26, music as written,
+    linear gain to -14 + limiter (no dynamic loudnorm: it flattens the swells), picture stream-copied, `--keep` stems.
+  - `sfx_check.py`: check sheet (voice/fx envelopes, cue marks, fx spectrogram). `music_check.py`: 3 s loudness of the
+    music stem (min / max / where the swell lands). `real_day.sh N`: the whole day in one command.
+  - Music rider: each piece is level-ridden (3 s RMS, +-12 dB) so the bed stays flat like Zelva's; equal-power
+    crossfades; mix_real re-aims -14 after the limiter (hits get shaved, the mix fell to -14.7 before).
+  - Per day: `pipeline/three/sfx_real_epN.py <voice.wav> <fx out> [music out]`. Use cumsum moving averages, never
+    np.convolve with long windows (a run went from 10+ min to 27 s).

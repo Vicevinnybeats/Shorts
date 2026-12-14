@@ -849,3 +849,23 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   the owner asked to remake every video in the ink-painted style first.
 - 2026-12-14 Day 5 camera v2: Zelva presets on all 47 shots (pushFace 11, pullReveal 12, drift 12, groundLookUp 3, whipTo 2, crashFace 2, followFall/slideFaces/craneUp 1), zoomMix 19 in / 13 out; start/mid/end stills checked (build/three/ep5cam). Frames wait for the ink re-render.
 - 2026-12-14 Day 6 camera v2: Zelva presets on all 47 shots (drift 13, pullReveal 12, pushFace 10, groundLookUp 3, crashFace/topDownSpin 2, followFall/orbitHero/whipTo 1), zoomMix 20 in / 12 out; start/mid/end stills checked (build/three/ep6cam). Frames wait for the ink re-render.
+
+## 2026-12-14 Real sound + soundtrack for Days 1-8 (Openverse CC0 + earshot, Zelva music targets)
+- Tool: `pipeline/audio/real_day.sh N` (sfx_real_epN.py -> fx_real.wav + music.wav, music_check, mix_real on the existing
+  video with the picture stream-copied). Stems per day in `build/three/epN/audio_real/` (fx_real, music, v_n, fx_n, mix)
+  for the ink-style remake (cut times stay the same, so the cues stay valid). Previews: `build/share/luck-0N-dayN-3d-snd.mp4`
+  (Days 1-6; not uploaded). Days 7-8: stems only (`build/three/ep7|8/audio/fx_real.wav`; fx.wav untouched).
+- Levels every day: voice -15.0, fx -26.0, music -33.3..-34.2 integrated (bed ~-33 in the gaps, -35 under speech, never
+  under -40 after the 2.5 s fade-in, one +6 dB swell to ~-28 at 74-92 % of the runtime), mix -14.0..-14.1.
+  Durations in = out; video packets identical (picture copied).
+- Cues: D1 194, D2 217, D3 279, D4 274, D5 301, D6 228, D7 234, D8 248 (whooshes on cuts, cards, steps, beds per set,
+  big moments on the un-ducked hit layer). Openverse recordings used: cicadas, train, prop planes, airliner cabin,
+  jet engine, seagulls, metal groans, crowd, ship creak, storm sea, underwater river, scuba divers, truck engine, radio.
+  All CC0: no CC-BY credit lines needed in the post txts.
+- Music (all CC0, freesound): tense piece -> warm piece crossfaded at the payoff. D1 Thriller Ambient -> Emotional
+  Uplifting; D2 same; D3 Tension Ambience -> Emotional Piano; D4 Thriller -> Uplifting; D5 Tension -> Piano;
+  D6 Thriller -> Uplifting; D7 Wide Cinematic Ambient -> Piano; D8 Emotional Spiritual -> Uplifting. Chosen by
+  measurement (no pulse, warm low end, start offsets that skip dropouts), not by ear: the owner should listen.
+- Checked against stills: D2 bomb flash 41.4 / snow impact 54.3, D3 Hawke 21.15 / mine 58.3 / keel 67.6, D4 bolts
+  13.85, 49.3, 61.65 + far bolts 64.45..., D5 roll 18.35 / hand 66.7, D6 tracers 17.65 / fire flash 18.55 (cue moved
+  from 18.4) / snow 47.85. Day 5 hull-settle thud moved to 23.5 (the wreck stops at 23.5, not 23.9).

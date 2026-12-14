@@ -85,3 +85,18 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
 - zcam.js PRESETS (2026-12-14, camera grammar v2 from zelva-camera-v2.md): pushFace, crashFace, pullReveal, slideFaces,
   orbitHero, craneUp, craneDown, followFall, groundLookUp, topDownSpin, whipTo, rushAtLens, drift. Use zm: { preset } and
   call zelvaMove(camera, sh, u, t, si, c.lens, c) so dolly/orbit/crane/slide pivot on c.look. Checks: zoomMix, presetRuns.
+
+## Real sound library (2026-12-14) - Shorts repo build/sfxlib (not committed: big files; rebuild from the caches/scripts)
+- `build/sfxlib/openverse/files/<id>.wav` + `credits.json` (title, creator, licence, landing URL). All picks so far CC0.
+  Beds: Japanese cicadas 635ca943, train interior 4e757493, airliner cabin 4f938c61, prop plane pass 2e81cb4f,
+  "Double Prop plane" drone 8f943436, "Plane flying overhead" eccc84ee, atlantic storm 8f5c94d4, underwater river 00f4549f,
+  scuba divers under water d06c7134, old truck engine e69af2c0, ship creaking b00500a4, crowd murmur 93fc7f6c,
+  seagulls 6d2d138c, metal creak groan b61489e9 (pick 0..2), radio static 9882c390.
+  Music (all CC0, freesound): Tension Ambience fb89c7f5 (neilraouf), Thriller Ambient ef6aadad (unfa),
+  Wide Cinematic Ambient for Tension 0f849cb9, Emotional Uplifting Soundtrack - For Her 4051c373 (from 40 s: no drums),
+  Emotional Spiritual Soundtrack e405fcf5, Free Cinematic Emotional Piano f4035f1b. Measured: no pulse, warm/low.
+- `build/sfxlib/earshot/<sound>_s<seed>_<hash>.wav`: cached earshot renders (~400). Catalogue: `earshot list`.
+- Cue kinds in `fx_real_cues.json`: bed:<set>, cut-whoosh, card, step, hit-layer moments (blast, crash, thunder, grab...),
+  loop-rise; `music` lists the pieces with start offsets.
+- Per day stems: `build/three/epN/audio_real/` (fx_real.wav, music.wav, v_n, fx_n, mix) - reuse for the ink remake
+  (cut times stay the same).
