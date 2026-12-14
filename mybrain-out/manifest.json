@@ -1,632 +1,5192 @@
 {
   "episodes/_pipeline-test/episode.json": {
-    "mtime": 1794602270.0,
-    "seen": 1794663983.5673573,
+    "mtime": 1796040913.3706822,
+    "seen": 1797269904.2902796,
     "ast_hash": "8afe13bff48fa55fc60f12099391baa0",
     "semantic_hash": ""
   },
   "episodes/_pipeline-test/metadata.json": {
-    "mtime": 1794602270.0,
-    "seen": 1794663983.5673616,
+    "mtime": 1796040913.3706822,
+    "seen": 1797269904.290283,
     "ast_hash": "1dac3ec3430aa0451e162f11b5455683",
     "semantic_hash": ""
   },
   "episodes/_pipeline-test/sound.json": {
-    "mtime": 1794602270.0,
-    "seen": 1794663983.5673645,
+    "mtime": 1796040913.3706822,
+    "seen": 1797269904.2902856,
     "ast_hash": "12b747b0f71c934b78935e1588655e66",
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1794602381.0,
-    "seen": 1794663983.5673785,
-    "ast_hash": "9b0f0054a6d093637a261adbb3476253",
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905433,
+    "ast_hash": "605015a8e37e51f65c1e6a6361bf644c",
     "semantic_hash": ""
   },
   "pipeline/audio/health_sound.json": {
-    "mtime": 1794602212.0,
-    "seen": 1794663983.5673804,
+    "mtime": 1796040913.8613791,
+    "seen": 1797269904.2905457,
     "ast_hash": "12b747b0f71c934b78935e1588655e66",
     "semantic_hash": ""
   },
   "pipeline/audio/mixdown.py": {
-    "mtime": 1794685987.407299,
-    "seen": 1794689323.2834466,
-    "ast_hash": "e9323d30f69c379e31759ba8566ce21a",
+    "mtime": 1796040913.8619306,
+    "seen": 1797269904.290548,
+    "ast_hash": "17144e861406127d345743d69dcfae15",
     "semantic_hash": ""
   },
   "pipeline/health_report.py": {
-    "mtime": 1794602229.0,
-    "seen": 1794663983.5673857,
+    "mtime": 1796040913.8619306,
+    "seen": 1797269904.2905495,
     "ast_hash": "2b13c6946ebf7687c9dbb32aabc99383",
     "semantic_hash": ""
   },
   "pipeline/log_run.py": {
-    "mtime": 1794604774.3874664,
-    "seen": 1794663983.5673876,
+    "mtime": 1796040913.8619306,
+    "seen": 1797269904.290552,
     "ast_hash": "84db3e9c117a6020cf91740aef3e4e87",
     "semantic_hash": ""
   },
   "pipeline/voice/align_words.py": {
-    "mtime": 1794604193.1285641,
-    "seen": 1794663983.5673902,
-    "ast_hash": "7c02fee4ad557dafe03db514f9b5d07c",
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905538,
+    "ast_hash": "3a1d4780057712c021f53d51f18303c3",
     "semantic_hash": ""
   },
   "pipeline/voice/kokoro_tts.py": {
-    "mtime": 1794601262.0,
-    "seen": 1794663983.5673923,
-    "ast_hash": "397dbb353a764e305230fc9988891ba5",
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905588,
+    "ast_hash": "2955b80238d2c2dd98ca7fca43806700",
     "semantic_hash": ""
   },
   "pipeline/voice/voicestudio_tts.sh": {
-    "mtime": 1794604193.1288726,
-    "seen": 1794663983.5673945,
+    "mtime": 1796040913.8636134,
+    "seen": 1797269904.2905617,
     "ast_hash": "ab0e94ba03deba2b01a3d2949d10ad35",
     "semantic_hash": ""
   },
   "pipeline/voice/wordmap.py": {
-    "mtime": 1794601262.0,
-    "seen": 1794663983.5673966,
+    "mtime": 1796040913.8636134,
+    "seen": 1797269904.2905636,
     "ast_hash": "485bc743c70db185458af66ed1ae73c4",
     "semantic_hash": ""
   },
   "remotion.config.ts": {
-    "mtime": 1794600281.0,
-    "seen": 1794663983.5673983,
+    "mtime": 1796040913.8636134,
+    "seen": 1797269904.290565,
     "ast_hash": "335414504f30e7c38cacf8ea112b0b51",
     "semantic_hash": ""
   },
   "scripts/bench-render.mjs": {
-    "mtime": 1794601783.0,
-    "seen": 1794663983.5674002,
-    "ast_hash": "ea3b492f7d44c676273f0a63d71fb16b",
+    "mtime": 1796040913.8636134,
+    "seen": 1797269904.290567,
+    "ast_hash": "57ae2dd031af29e41fb81ea2d8058e0a",
     "semantic_hash": ""
   },
   "scripts/changed-episodes.sh": {
-    "mtime": 1794602287.0,
-    "seen": 1794663983.5674021,
+    "mtime": 1796040913.8638623,
+    "seen": 1797269904.2905686,
     "ast_hash": "550c19bd786099011508bad5e220fa01",
     "semantic_hash": ""
   },
   "scripts/commit-push.sh": {
-    "mtime": 1794603549.8724372,
-    "seen": 1794663983.5674043,
+    "mtime": 1796040913.8638623,
+    "seen": 1797269904.29057,
     "ast_hash": "ee54ab8de7b73f989ebb731fd1cd6db8",
     "semantic_hash": ""
   },
   "scripts/drive.sh": {
-    "mtime": 1794602112.0,
-    "seen": 1794663983.5674062,
+    "mtime": 1796040913.8638623,
+    "seen": 1797269904.2905717,
     "ast_hash": "3a8be6501960b2fa31c5de5c287acc46",
     "semantic_hash": ""
   },
   "scripts/fetch-assets.sh": {
-    "mtime": 1794605438.325213,
-    "seen": 1794663983.567408,
+    "mtime": 1796040913.8638623,
+    "seen": 1797269904.290578,
     "ast_hash": "6c826aac58fa06520f82ddd327cef263",
     "semantic_hash": ""
   },
   "scripts/fetch-skill.sh": {
-    "mtime": 1794600318.0,
-    "seen": 1794663983.5674098,
+    "mtime": 1796040913.8638623,
+    "seen": 1797269904.2905805,
     "ast_hash": "dfc0b0a0e25512d494fd20e35c84967b",
     "semantic_hash": ""
   },
   "scripts/gen-registry.mjs": {
-    "mtime": 1794661425.2524662,
-    "seen": 1794663983.5674114,
+    "mtime": 1796040913.8638623,
+    "seen": 1797269904.290583,
     "ast_hash": "12f95dd254da2240a6eea56e705172a7",
     "semantic_hash": ""
   },
   "scripts/render-stills.mjs": {
-    "mtime": 1794603498.3159199,
-    "seen": 1794663983.5674143,
-    "ast_hash": "964a3007afe395627dfa94d886d04de6",
+    "mtime": 1796040913.8638623,
+    "seen": 1797269904.2905865,
+    "ast_hash": "1883635319c2f5728e0ab24427f06f71",
     "semantic_hash": ""
   },
   "src/Root.tsx": {
-    "mtime": 1794602270.0,
-    "seen": 1794663983.567416,
-    "ast_hash": "b2e709f8e6bc7c1c42b8c1344309184e",
+    "mtime": 1796040913.8638623,
+    "seen": 1797269904.2905884,
+    "ast_hash": "46c03678e1a7b0b6a0e83b6419dde874",
     "semantic_hash": ""
   },
   "src/assets.d.ts": {
-    "mtime": 1794682212.110183,
-    "seen": 1794682568.3570282,
+    "mtime": 1796040913.8641477,
+    "seen": 1797269904.2905905,
     "ast_hash": "040b859d5d30eda1157c22763ed4dc4a",
     "semantic_hash": ""
   },
   "src/captions/Captions.tsx": {
-    "mtime": 1794663885.3253055,
-    "seen": 1794663983.5674202,
+    "mtime": 1796040913.8641477,
+    "seen": 1797269904.2905924,
     "ast_hash": "831b5b70ff9fa2b68c974c0fa7a0680b",
     "semantic_hash": ""
   },
   "src/health/HealthCard.tsx": {
-    "mtime": 1794602270.0,
-    "seen": 1794663983.5674314,
+    "mtime": 1796040913.867474,
+    "seen": 1797269904.2906141,
     "ast_hash": "a11b8b2866d6aa130ced3700cc73bc1a",
     "semantic_hash": ""
   },
   "src/index.ts": {
-    "mtime": 1794600281.0,
-    "seen": 1794663983.5674334,
+    "mtime": 1796040913.867474,
+    "seen": 1797269904.2906158,
     "ast_hash": "43d7445a2c4b3ad60de8389366f83bc2",
     "semantic_hash": ""
   },
   "tsconfig.json": {
-    "mtime": 1794661248.731107,
-    "seen": 1794663983.5674353,
+    "mtime": 1796040913.867474,
+    "seen": 1797269904.2906218,
     "ast_hash": "393fa14bab4f647c205741343bae953a",
     "semantic_hash": ""
   },
   ".github/actions/setup/action.yml": {
-    "mtime": 1794605438.3483064,
-    "seen": 1794663983.5674374,
+    "mtime": 1796040913.3452559,
+    "seen": 1797269904.2906234,
     "ast_hash": "92c4f930769afd52fe720fd08b3401fb",
     "semantic_hash": ""
   },
   ".github/workflows/health-check.yml": {
-    "mtime": 1794603549.8719685,
-    "seen": 1794663983.5674396,
+    "mtime": 1796040913.3454092,
+    "seen": 1797269904.2906344,
     "ast_hash": "c3e9467c1b97c4e38fc299990309ff30",
     "semantic_hash": ""
   },
   ".github/workflows/render-final.yml": {
-    "mtime": 1794682563.925625,
-    "seen": 1794682568.3570647,
-    "ast_hash": "2e77da16fc4e491cb5d72d93fd67d842",
+    "mtime": 1796041115.3438287,
+    "seen": 1797269904.29064,
+    "ast_hash": "0fe278e2f3d4982ee451868688b70fd9",
     "semantic_hash": ""
   },
   ".github/workflows/render-stills.yml": {
-    "mtime": 1794602353.0,
-    "seen": 1794663983.5674455,
+    "mtime": 1796040913.3454092,
+    "seen": 1797269904.2906423,
     "ast_hash": "bc455d30def54aa32105c8be93a70157",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1794602381.0,
-    "seen": 1794663983.5674493,
+    "mtime": 1796040913.3454092,
+    "seen": 1797269904.290654,
     "ast_hash": "30e5d2d8a94bb0429d6138d1f500f32a",
     "semantic_hash": ""
   },
   "brain/README.md": {
-    "mtime": 1794659967.3662686,
-    "seen": 1794663983.5674515,
-    "ast_hash": "de169514cdb82b7f8dba4b24e28fdfce",
+    "mtime": 1797005345.47085,
+    "seen": 1797269904.2906597,
+    "ast_hash": "4ce85d8a629b8349ac1eede322b49e77",
     "semantic_hash": ""
   },
   "brain/asset-index.md": {
-    "mtime": 1794601308.0,
-    "seen": 1794663983.567453,
-    "ast_hash": "9437aec075194bcf0ae485186897f739",
+    "mtime": 1797269843.685909,
+    "seen": 1797269904.2906613,
+    "ast_hash": "b49b106d31932dc7c2c6129409f40fd3",
     "semantic_hash": ""
   },
   "brain/channel-rules.md": {
-    "mtime": 1794686066.0401897,
-    "seen": 1794689323.2834947,
-    "ast_hash": "1032b84053a197fc770e86fb87df61f5",
+    "mtime": 1796498649.2528517,
+    "seen": 1797269904.2906632,
+    "ast_hash": "d7e889651b0bf8748f86569b6ccf2983",
     "semantic_hash": ""
   },
   "brain/feedback.md": {
-    "mtime": 1794686066.0411499,
-    "seen": 1794689323.2834973,
-    "ast_hash": "fea052222fcd9a58aa03e68cf7e4d631",
+    "mtime": 1797268833.4218729,
+    "seen": 1797269904.2906857,
+    "ast_hash": "998cfb782a87dcac6192bf0616a47bc6",
     "semantic_hash": ""
   },
   "brain/performance.md": {
-    "mtime": 1794601308.0,
-    "seen": 1794663983.567459,
-    "ast_hash": "8049f1752d2e018dcb806dcd8ec58372",
+    "mtime": 1796040913.353675,
+    "seen": 1797269904.2906928,
+    "ast_hash": "f9f976169476eb2f2a8094ae1b48b44f",
     "semantic_hash": ""
   },
   "brain/render-log.md": {
-    "mtime": 1794686681.6485693,
-    "seen": 1794689323.2834992,
-    "ast_hash": "147a43380050c8a2ad6746855c4fdce0",
+    "mtime": 1797268484.5563378,
+    "seen": 1797269904.2906947,
+    "ast_hash": "e53211a307dc842d4ade322aa8037a79",
     "semantic_hash": ""
   },
   "brain/series-parts.md": {
-    "mtime": 1794601308.0,
-    "seen": 1794663983.567463,
+    "mtime": 1796040913.353675,
+    "seen": 1797269904.2906966,
     "ast_hash": "e8a05360c5c9df6299a6c4d2f6d7b014",
     "semantic_hash": ""
   },
   "brain/style-decisions.md": {
-    "mtime": 1794682563.9279876,
-    "seen": 1794682568.3570848,
-    "ast_hash": "5973afdf908d9a6415eb334d8c8daa0c",
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.2907138,
+    "ast_hash": "78af459a7a4fdbbc4682a073a984d76c",
     "semantic_hash": ""
   },
   "brain/tools.md": {
-    "mtime": 1794663947.7878737,
-    "seen": 1794663983.5674667,
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.290717,
     "ast_hash": "18c7761cec9f7deb42ba386a4c42fe58",
     "semantic_hash": ""
   },
   "brain/topics.md": {
-    "mtime": 1794688987.7223966,
-    "seen": 1794689323.2835033,
-    "ast_hash": "f757f2f96670f40b65b4166e3937958e",
+    "mtime": 1796498293.6511052,
+    "seen": 1797269904.290719,
+    "ast_hash": "6c3bccb1445fa5cdebbe62a8d0b446c4",
     "semantic_hash": ""
   },
   "docs/SETUP-ASSETS.md": {
-    "mtime": 1794605438.349213,
-    "seen": 1794663983.5674708,
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.2907288,
     "ast_hash": "cdafc83f04fbc058643cf56ee65f55d0",
     "semantic_hash": ""
   },
   "docs/SETUP-SECRETS.md": {
-    "mtime": 1794602381.0,
-    "seen": 1794663983.5675032,
+    "mtime": 1796040913.3706124,
+    "seen": 1797269904.2907312,
     "ast_hash": "33ab75c0dd405394dcf245b52cacb5a2",
     "semantic_hash": ""
   },
   "episodes/_pipeline-test/script.txt": {
-    "mtime": 1794602270.0,
-    "seen": 1794663983.567506,
+    "mtime": 1796040913.3706822,
+    "seen": 1797269904.290733,
     "ast_hash": "10b0fc97c16b064c4765f62a03d3ce7a",
     "semantic_hash": ""
   },
   "health/REPORT.md": {
-    "mtime": 1794664445.517685,
-    "seen": 1794678516.097972,
-    "ast_hash": "cf931ca2f6a8576887611e54867cea1e",
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2908227,
+    "ast_hash": "4f4fc20a5d2c1348f9fdc7f1d2da83ba",
     "semantic_hash": ""
   },
   "library/README.md": {
-    "mtime": 1794602381.0,
-    "seen": 1794663983.5675132,
+    "mtime": 1796040913.8358166,
+    "seen": 1797269904.2908247,
     "ast_hash": "a8ba1083001b34e07bf5ec73106d3a24",
     "semantic_hash": ""
   },
   "pipeline/requirements-audio.txt": {
-    "mtime": 1794602148.0,
-    "seen": 1794663983.5675156,
+    "mtime": 1796040913.8619306,
+    "seen": 1797269904.2908387,
     "ast_hash": "9805b147f42b6d30bc9db379f792d412",
     "semantic_hash": ""
   },
   "pipeline/requirements-voice.txt": {
-    "mtime": 1794604193.097997,
-    "seen": 1794663983.5675173,
+    "mtime": 1796040913.8619306,
+    "seen": 1797269904.2908409,
     "ast_hash": "a94de7e6f9a2f23d0b074eb3b600f002",
     "semantic_hash": ""
   },
   "pipeline/voice/sample.txt": {
-    "mtime": 1794602148.0,
-    "seen": 1794663983.5675194,
+    "mtime": 1796040913.8636134,
+    "seen": 1797269904.2908428,
     "ast_hash": "10b0fc97c16b064c4765f62a03d3ce7a",
     "semantic_hash": ""
   },
   "episodes/_pipeline-test/stills/f0015.jpg": {
-    "mtime": 1794602668.4733167,
-    "seen": 1794663983.5675213,
+    "mtime": 1796040913.3706822,
+    "seen": 1797269904.2908514,
     "ast_hash": "fda41454af9c57b271ae2ea4810c9012",
     "semantic_hash": ""
   },
   "health/voice/kokoro_af_heart.mp3": {
-    "mtime": 1794604754.1814408,
-    "seen": 1794663983.567523,
-    "ast_hash": "a38e3c68488e5e78f4b910a202015b00",
+    "mtime": 1796041115.9598286,
+    "seen": 1797269904.291347,
+    "ast_hash": "7c45ee218cb03dd3bccae06df5b78c4d",
     "semantic_hash": ""
   },
   "health/voice/kokoro_am_fenrir.mp3": {
-    "mtime": 1794604754.1854408,
-    "seen": 1794663983.567525,
-    "ast_hash": "32a83d97403ec379af7800e5f74bd23a",
+    "mtime": 1796041115.9678288,
+    "seen": 1797269904.2913485,
+    "ast_hash": "faa37d4b15d8cfda4202b3a2d9a13208",
     "semantic_hash": ""
   },
   "health/voice/kokoro_am_michael.mp3": {
-    "mtime": 1794604754.1894407,
-    "seen": 1794663983.5675275,
-    "ast_hash": "f79827cd72b1cdfda9e22de80b351402",
+    "mtime": 1796041115.9718287,
+    "seen": 1797269904.2913501,
+    "ast_hash": "8cf6cb255ee8fb63365929ec1fbaf8c3",
     "semantic_hash": ""
   },
   "health/voice/kokoro_bm_george.mp3": {
-    "mtime": 1794604754.1974409,
-    "seen": 1794663983.567529,
-    "ast_hash": "920e4dfe9db371b0e8f504261b799657",
+    "mtime": 1796041115.9758286,
+    "seen": 1797269904.2913518,
+    "ast_hash": "0479be434c1d1491f45e240cfcd666cb",
     "semantic_hash": ""
   },
   "health/voice/mix_sample.mp3": {
-    "mtime": 1794604754.2014408,
-    "seen": 1794663983.567531,
-    "ast_hash": "a54e53d26353f3b3765c47f166fb63fc",
+    "mtime": 1796041115.9838288,
+    "seen": 1797269904.291353,
+    "ast_hash": "68a689f0c7a8d6d37776cff0f88c385e",
     "semantic_hash": ""
   },
   ".mcp.json": {
-    "mtime": 1794659967.3458712,
-    "seen": 1794663983.5673475,
+    "mtime": 1796040913.3454092,
+    "seen": 1797269904.2900941,
     "ast_hash": "0f877b615999c410df4e8ff787632d24",
     "semantic_hash": ""
   },
   ".github/workflows/mybrain-map.yml": {
-    "mtime": 1794659967.3515923,
-    "seen": 1794663983.5674415,
+    "mtime": 1796040913.3454092,
+    "seen": 1797269904.2906365,
     "ast_hash": "dda2e0e424605676d5ca8fba0ec402a9",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/episode.json": {
-    "mtime": 1794661377.3796563,
-    "seen": 1794663983.5673666,
-    "ast_hash": "87b38c4097cda74293e5c3e5b912eba9",
+    "mtime": 1796040913.3710194,
+    "seen": 1797269904.290288,
+    "ast_hash": "58bf900be9b010ebacdd893cb6bd9d8d",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/metadata.json": {
-    "mtime": 1794663929.171259,
-    "seen": 1794663983.5673687,
+    "mtime": 1796040913.3710194,
+    "seen": 1797269904.2902896,
     "ast_hash": "02b7919f12ebc3e078a8f7e39c73cd02",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/sound.json": {
-    "mtime": 1794661377.405955,
-    "seen": 1794663983.5673702,
+    "mtime": 1796040913.3878167,
+    "seen": 1797269904.290292,
     "ast_hash": "e8597313f653a0a36fb10a695301c1fc",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/story.tsx": {
-    "mtime": 1794662279.3387306,
-    "seen": 1794663983.567372,
+    "mtime": 1796040913.3936007,
+    "seen": 1797269904.2902942,
     "ast_hash": "0a416d6cbfd703acd967de4e843f69b5",
     "semantic_hash": ""
   },
   "library/characters/ant.ts": {
-    "mtime": 1794661153.691165,
-    "seen": 1794663983.567374,
+    "mtime": 1796040913.8419394,
+    "seen": 1797269904.29049,
     "ast_hash": "b6c32403e84d3576d545b6daa21abdcf",
     "semantic_hash": ""
   },
   "library/environments/kitchen.ts": {
-    "mtime": 1794662279.3381743,
-    "seen": 1794663983.567376,
+    "mtime": 1796040913.8420427,
+    "seen": 1797269904.2904968,
     "ast_hash": "e326d39b69d60fdcacecd9fc42e66f85",
     "semantic_hash": ""
   },
   "src/engine/EpisodeShort.tsx": {
-    "mtime": 1794682231.049762,
-    "seen": 1794682568.3570325,
+    "mtime": 1796040913.8641477,
+    "seen": 1797269904.2905953,
     "ast_hash": "478ee8d113b8a6af75a4e3902e67354e",
     "semantic_hash": ""
   },
   "src/engine/Post.tsx": {
-    "mtime": 1794663419.421166,
-    "seen": 1794663983.567424,
+    "mtime": 1796040913.8642752,
+    "seen": 1797269904.290598,
     "ast_hash": "aa254a51b0dfb14f1fc3be5682e44077",
     "semantic_hash": ""
   },
   "src/engine/cam.ts": {
-    "mtime": 1794661951.863386,
-    "seen": 1794663983.5674255,
+    "mtime": 1796040913.8642752,
+    "seen": 1797269904.2905996,
     "ast_hash": "8773199a4069e1d64103fa9021c01418",
     "semantic_hash": ""
   },
   "src/engine/card.ts": {
-    "mtime": 1794661937.1961186,
-    "seen": 1794663983.567427,
+    "mtime": 1796040913.8642752,
+    "seen": 1797269904.2906015,
     "ast_hash": "c18b56c762aaf74f4d864c2bf092f5ba",
     "semantic_hash": ""
   },
   "src/engine/look.ts": {
-    "mtime": 1794662279.3377738,
-    "seen": 1794663983.567428,
+    "mtime": 1796040913.8642752,
+    "seen": 1797269904.2906036,
     "ast_hash": "8974f2e4ebafe54dfdfa8dae7cec6bb8",
     "semantic_hash": ""
   },
   "src/engine/timeline.ts": {
-    "mtime": 1794661039.1685674,
-    "seen": 1794663983.5674293,
+    "mtime": 1796040913.8642752,
+    "seen": 1797269904.290605,
     "ast_hash": "32ac9eddfaf76413c0fb24b04bdb1450",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1794660642.907788,
-    "seen": 1794663983.5674467,
+    "mtime": 1796040913.3454092,
+    "seen": 1797269904.2906518,
     "ast_hash": "12e04a55e4971081eae0015500b1aabc",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/script.txt": {
-    "mtime": 1794661028.4350066,
-    "seen": 1794663983.5675082,
+    "mtime": 1796040913.3878167,
+    "seen": 1797269904.290735,
     "ast_hash": "884a0fa712d5b5efb0b6faa85ec1cccc",
     "semantic_hash": ""
   },
   "episodes/goalkeeper-still/episode.json": {
-    "mtime": 1794682563.9263825,
-    "seen": 1794682568.356962,
-    "ast_hash": "979825f206ef179e5b96499291f9c9f1",
+    "mtime": 1796040913.448665,
+    "seen": 1797269904.2903087,
+    "ast_hash": "b92b58719e265f8f99e63a215c7d0c69",
     "semantic_hash": ""
   },
   "episodes/goalkeeper-still/metadata.json": {
-    "mtime": 1794678512.9953701,
-    "seen": 1794678516.0978777,
+    "mtime": 1796040913.448665,
+    "seen": 1797269904.290311,
     "ast_hash": "cdfec32615d79cd3b27b7f0533109527",
     "semantic_hash": ""
   },
   "episodes/goalkeeper-still/sound.json": {
-    "mtime": 1794685908.6582282,
-    "seen": 1794689323.2834275,
+    "mtime": 1796040913.4678166,
+    "seen": 1797269904.2903135,
     "ast_hash": "194c32823a88224399949afe8c3912ee",
     "semantic_hash": ""
   },
   "episodes/goalkeeper-still/story.tsx": {
-    "mtime": 1794682406.9119236,
-    "seen": 1794682568.3569694,
+    "mtime": 1796040913.4678166,
+    "seen": 1797269904.2903156,
     "ast_hash": "6b3d8a161a1b78a26c51680d00970e0f",
     "semantic_hash": ""
   },
   "library/characters25/person.tsx": {
-    "mtime": 1794682563.8954945,
-    "seen": 1794682568.3569775,
+    "mtime": 1796040913.8420427,
+    "seen": 1797269904.2904947,
     "ast_hash": "f52720aaa2e3f7489e073ae7ed1fdff2",
     "semantic_hash": ""
   },
   "library/environments25/stadium.tsx": {
-    "mtime": 1794678096.6859384,
-    "seen": 1794678516.0978894,
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905138,
     "ast_hash": "6bbf5a55c8261a3cb7eff35ece9da9ee",
     "semantic_hash": ""
   },
   "src/engine25/light.tsx": {
-    "mtime": 1794682472.5220985,
-    "seen": 1794682568.357049,
+    "mtime": 1796040913.867474,
+    "seen": 1797269904.2906086,
     "ast_hash": "9918bca477a010a9afaff7b9bf0fa5cb",
     "semantic_hash": ""
   },
   "src/engine25/stage.tsx": {
-    "mtime": 1794677968.9139307,
-    "seen": 1794678516.0979362,
+    "mtime": 1796040913.867474,
+    "seen": 1797269904.2906115,
     "ast_hash": "3fa15b69ae033431c78c86c39900be36",
     "semantic_hash": ""
   },
   "episodes/goalkeeper-still/RESEARCH.md": {
-    "mtime": 1794677572.657271,
-    "seen": 1794678516.0979698,
+    "mtime": 1796040913.448665,
+    "seen": 1797269904.2907426,
     "ast_hash": "3ba13dc1adedfc501f3fcfa4b6008259",
     "semantic_hash": ""
   },
   "episodes/goalkeeper-still/script.txt": {
-    "mtime": 1794677572.653694,
-    "seen": 1794678516.097971,
+    "mtime": 1796040913.4678166,
+    "seen": 1797269904.2907445,
     "ast_hash": "abd785060a0ea7d7fbab8f36824a9134",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/stills/f0010.jpg": {
-    "mtime": 1794664445.5101376,
-    "seen": 1794678516.09798,
+    "mtime": 1796040913.3878167,
+    "seen": 1797269904.290853,
     "ast_hash": "4a5cab852884c852316993429a225c0c",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/stills/f0200.jpg": {
-    "mtime": 1794664445.5158527,
-    "seen": 1794678516.097981,
+    "mtime": 1796040913.3936007,
+    "seen": 1797269904.290855,
     "ast_hash": "46b096752cc2957d214badb6a65b6a51",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/stills/f0420.jpg": {
-    "mtime": 1794664445.5160985,
-    "seen": 1794678516.097982,
+    "mtime": 1796040913.3936007,
+    "seen": 1797269904.2908576,
     "ast_hash": "725dc07a7c7955bee251c57fb41c766d",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/stills/f0700.jpg": {
-    "mtime": 1794664445.5160985,
-    "seen": 1794678516.097983,
+    "mtime": 1796040913.3936007,
+    "seen": 1797269904.2908592,
     "ast_hash": "57085ac5337dcca6c6c191f6dcc532dc",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/stills/f0950.jpg": {
-    "mtime": 1794664445.5167377,
-    "seen": 1794678516.0979853,
+    "mtime": 1796040913.3936007,
+    "seen": 1797269904.2908611,
     "ast_hash": "3d697e6104ec4981faa4269a71347596",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/stills/f1150.jpg": {
-    "mtime": 1794664445.5170462,
-    "seen": 1794678516.0979862,
+    "mtime": 1796040913.3936007,
+    "seen": 1797269904.290863,
     "ast_hash": "cb50df908b94001f88384288a8376bdc",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/stills/f1300.jpg": {
-    "mtime": 1794664445.5172696,
-    "seen": 1794678516.0979874,
+    "mtime": 1796040913.3936007,
+    "seen": 1797269904.2908645,
     "ast_hash": "8d6ba7b807947089b47c1b6c3bfd14c3",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/stills/f1500.jpg": {
-    "mtime": 1794664445.5174782,
-    "seen": 1794678516.0979881,
+    "mtime": 1796040913.3936007,
+    "seen": 1797269904.2908657,
     "ast_hash": "3f4d4aa2cc0d2d147d37a8fea162393c",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/stills/f1700.jpg": {
-    "mtime": 1794664445.517685,
-    "seen": 1794678516.0979888,
+    "mtime": 1796040913.3936007,
+    "seen": 1797269904.2908669,
     "ast_hash": "ed5156b1e92f1bc2febce3498c18e670",
     "semantic_hash": ""
   },
   "episodes/ant-kitchen/preview.mp4": {
-    "mtime": 1794671237.2465413,
-    "seen": 1794678516.0979896,
+    "mtime": 1796040913.3878167,
+    "seen": 1797269904.291306,
     "ast_hash": "f88f0551b1e5bc22646b074b9cd66ea8",
     "semantic_hash": ""
   },
   "library/characters25/crowdimg.tsx": {
-    "mtime": 1794682171.8861806,
-    "seen": 1794682568.3569748,
+    "mtime": 1796040913.8419394,
+    "seen": 1797269904.2904928,
     "ast_hash": "7808e6da61fd9421f366880182eaea34",
     "semantic_hash": ""
   },
   "episodes/goalkeeper-still/preview.mp4": {
-    "mtime": 1794686681.6765692,
-    "seen": 1794689323.2835298,
+    "mtime": 1796040913.4678166,
+    "seen": 1797269904.2913094,
     "ast_hash": "296b7462d3a3d4e27691fb348bf743d8",
     "semantic_hash": ""
   },
   "episodes/slow-queue/episode.json": {
-    "mtime": 1794689161.261023,
-    "seen": 1794689323.283431,
-    "ast_hash": "b3dbc8062362b571b6b4c5f0159e5808",
+    "mtime": 1796040913.6389892,
+    "seen": 1797269904.2903585,
+    "ast_hash": "8b25f8d730f55b9625e066aeec06b9f9",
     "semantic_hash": ""
   },
   "episodes/slow-queue/metadata.json": {
-    "mtime": 1794689321.9929316,
-    "seen": 1794689323.2834327,
+    "mtime": 1796040913.6389892,
+    "seen": 1797269904.290361,
     "ast_hash": "259afc16c2d1b18afc48f2ed4930c870",
     "semantic_hash": ""
   },
   "episodes/slow-queue/sound.json": {
-    "mtime": 1794689321.969667,
-    "seen": 1794689323.283434,
+    "mtime": 1796040913.6798167,
+    "seen": 1797269904.2903636,
     "ast_hash": "57395c4304bb8aacb56d85ca9d683f47",
     "semantic_hash": ""
   },
   "episodes/slow-queue/story.tsx": {
-    "mtime": 1794689318.527454,
-    "seen": 1794689323.2834349,
-    "ast_hash": "5f0a239a0d6fe420de60d12c1c7cd598",
+    "mtime": 1796040913.6798167,
+    "seen": 1797269904.2903652,
+    "ast_hash": "9819b2d6f4a8896ecb01b14cba5b3726",
     "semantic_hash": ""
   },
   "library/environments25/supermarket.tsx": {
-    "mtime": 1794689036.2036052,
-    "seen": 1794689323.2834427,
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905154,
     "ast_hash": "568e4201f51ad539928dd47cbb4be15d",
     "semantic_hash": ""
   },
   "src/engine25/cached.tsx": {
-    "mtime": 1794688997.359603,
-    "seen": 1794689323.2834766,
+    "mtime": 1796040913.8642752,
+    "seen": 1797269904.2906065,
     "ast_hash": "4e9f4b3227bd5b2b7b64c3661cb686b0",
     "semantic_hash": ""
   },
   ".github/workflows/drive-put.yml": {
-    "mtime": 1794688920.3195984,
-    "seen": 1794689323.283484,
+    "mtime": 1796040913.3452559,
+    "seen": 1797269904.2906315,
     "ast_hash": "19c0c9d62723b1aef6cf9549d3dedcb9",
     "semantic_hash": ""
   },
   ".github/workflows/remix-audio.yml": {
-    "mtime": 1794686066.0251567,
-    "seen": 1794689323.283487,
-    "ast_hash": "949f19166ed373df980c277153d5aee5",
+    "mtime": 1796041115.3438287,
+    "seen": 1797269904.290638,
+    "ast_hash": "594449f6744e589398953b78d0119d5a",
     "semantic_hash": ""
   },
   "brain/drive.md": {
-    "mtime": 1794688987.7036023,
-    "seen": 1794689323.283496,
-    "ast_hash": "a754381bae801440742fc27c750bb502",
+    "mtime": 1797268484.5563378,
+    "seen": 1797269904.2906651,
+    "ast_hash": "d2e105fe53ea646590ef5d3824401209",
     "semantic_hash": ""
   },
   "episodes/slow-queue/RESEARCH.md": {
-    "mtime": 1794688669.6566143,
-    "seen": 1794689323.2835104,
+    "mtime": 1796040913.6389892,
+    "seen": 1797269904.2907867,
     "ast_hash": "d7c3b1950efb6e3d2dc39023067f648e",
     "semantic_hash": ""
   },
   "episodes/slow-queue/script.txt": {
-    "mtime": 1794688669.6520166,
-    "seen": 1794689323.2835116,
+    "mtime": 1796040913.6798167,
+    "seen": 1797269904.2907887,
     "ast_hash": "c60108489efe734114296a1c253143ac",
+    "semantic_hash": ""
+  },
+  "blender/models/_deco.py": {
+    "mtime": 1796041115.3484871,
+    "seen": 1797269904.2901042,
+    "ast_hash": "337298eadad52a5f8f408ca0d81e4ef7",
+    "semantic_hash": ""
+  },
+  "blender/models/_lib.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901075,
+    "ast_hash": "db84b0a1609ff386237b071de645626d",
+    "semantic_hash": ""
+  },
+  "blender/models/_temple.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901096,
+    "ast_hash": "fe037974da2350230f413806f57c8ed2",
+    "semantic_hash": ""
+  },
+  "blender/models/acacia_tree.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901113,
+    "ast_hash": "5b5dea8b53b3f36a72d0cafb25a1932b",
+    "semantic_hash": ""
+  },
+  "blender/models/alligator.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901132,
+    "ast_hash": "5a43f7bbaf0ad5dc463f29df6516160b",
+    "semantic_hash": ""
+  },
+  "blender/models/arm_cast.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901154,
+    "ast_hash": "7c1d24084e104abdd75ef023e47bd0ef",
+    "semantic_hash": ""
+  },
+  "blender/models/bank_counter.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901168,
+    "ast_hash": "33bc7b63fde4fdc250d82719472c5b5e",
+    "semantic_hash": ""
+  },
+  "blender/models/beach_umbrella.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290119,
+    "ast_hash": "035fea61ddc3c2db91b9db00f6987ac4",
+    "semantic_hash": ""
+  },
+  "blender/models/bed_1964.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901206,
+    "ast_hash": "e7a92c589cf0ea3b96d402242f7b6ba0",
+    "semantic_hash": ""
+  },
+  "blender/models/bed_modern.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901223,
+    "ast_hash": "ee39ee1b07e734804066c25d28b7e8eb",
+    "semantic_hash": ""
+  },
+  "blender/models/blood_bag_stand.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290124,
+    "ast_hash": "f21aabdfe89293128b483ae50ac1e986",
+    "semantic_hash": ""
+  },
+  "blender/models/broom.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901256,
+    "ast_hash": "5927bdad5f1a4b982b41871ac515c4e9",
+    "semantic_hash": ""
+  },
+  "blender/models/buoy.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290127,
+    "ast_hash": "f2deb6011ca35c832c28021b1d1aa651",
+    "semantic_hash": ""
+  },
+  "blender/models/burger.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901287,
+    "ast_hash": "158d9c1d750c1ddbc0efaa64c7d83356",
+    "semantic_hash": ""
+  },
+  "blender/models/bus_stop.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901309,
+    "ast_hash": "4653cafe04af7af0d6bd27f471d3698f",
+    "semantic_hash": ""
+  },
+  "blender/models/cactus.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901332,
+    "ast_hash": "6aa5a05a7813d2addfd4fa74d3f7a703",
+    "semantic_hash": ""
+  },
+  "blender/models/car_seat.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290136,
+    "ast_hash": "624923a232e2b49702ab300fe157da2c",
+    "semantic_hash": ""
+  },
+  "blender/models/cash_bill.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290137,
+    "ast_hash": "b9d2868526d38cce3b798feb5e99effe",
+    "semantic_hash": ""
+  },
+  "blender/models/cash_brick.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290139,
+    "ast_hash": "b43d1ee61adb37d0aa95edb8ad44d0a4",
+    "semantic_hash": ""
+  },
+  "blender/models/chips_bag.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901404,
+    "ast_hash": "aa9cb1eb9a5de478350610f17c405947",
+    "semantic_hash": ""
+  },
+  "blender/models/city_block.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290142,
+    "ast_hash": "1d40687b0b4c508a0d7d2620aff560ed",
+    "semantic_hash": ""
+  },
+  "blender/models/city_bus.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901435,
+    "ast_hash": "d62f482372514e4797022f99ce1a8f43",
+    "semantic_hash": ""
+  },
+  "blender/models/cloud_puff.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901454,
+    "ast_hash": "ab8fdc724a08f9abd90eaaffc01f8093",
+    "semantic_hash": ""
+  },
+  "blender/models/couch.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901468,
+    "ast_hash": "a06e84363cccd6e9bdd4ecc498c883af",
+    "semantic_hash": ""
+  },
+  "blender/models/crash_dummy.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901483,
+    "ast_hash": "8de12fe7ad5d49a15ea411a721f3b61f",
+    "semantic_hash": ""
+  },
+  "blender/models/cyan_coupe.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901497,
+    "ast_hash": "578988056ac369bed89766af5b66ad28",
+    "semantic_hash": ""
+  },
+  "blender/models/deco_hotel_mint.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901511,
+    "ast_hash": "eb342d1c1946f43e5de7f9befea1ded9",
+    "semantic_hash": ""
+  },
+  "blender/models/deco_hotel_pink.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901525,
+    "ast_hash": "2c7c1dcdea12d1cddbdcd7cf5e15107b",
+    "semantic_hash": ""
+  },
+  "blender/models/desert_mesa.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290154,
+    "ast_hash": "74e8ab6dfe67dee2355797a7572aaa40",
+    "semantic_hash": ""
+  },
+  "blender/models/desk_clock.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290156,
+    "ast_hash": "461d386f750edb72bc13f138405e1826",
+    "semantic_hash": ""
+  },
+  "blender/models/donation_chair.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290157,
+    "ast_hash": "0e9077f0c845fd3b0fd04e05d9c944e9",
+    "semantic_hash": ""
+  },
+  "blender/models/duffel_bag.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901583,
+    "ast_hash": "facf89b415c2004438f554ccb2bd2290",
+    "semantic_hash": ""
+  },
+  "blender/models/flat_tv.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901602,
+    "ast_hash": "1bc8d6d1126a1d76bc94d0c6724805b3",
+    "semantic_hash": ""
+  },
+  "blender/models/game_controller.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901614,
+    "ast_hash": "c2c52cf33e7a7df3498ff7ee74a5daf5",
+    "semantic_hash": ""
+  },
+  "blender/models/golf_flag.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290163,
+    "ast_hash": "5859611c9e80c32979ad77bca43a648f",
+    "semantic_hash": ""
+  },
+  "blender/models/hospital_bed.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901645,
+    "ast_hash": "194ccabc49fc875dcb23d208ad17234f",
+    "semantic_hash": ""
+  },
+  "blender/models/ice_floe.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901669,
+    "ast_hash": "9abe0f7ff046c18ede7e08bbe0005be2",
+    "semantic_hash": ""
+  },
+  "blender/models/iguana.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901688,
+    "ast_hash": "b54b750523c28ace03531e05f30595da",
+    "semantic_hash": ""
+  },
+  "blender/models/kitchen_counter.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901704,
+    "ast_hash": "ab63d57e129f2eebf317eac454f1c0a3",
+    "semantic_hash": ""
+  },
+  "blender/models/kitchen_scale.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901716,
+    "ast_hash": "53daac791976787ee1e3204e5c0d6167",
+    "semantic_hash": ""
+  },
+  "blender/models/life_jacket.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901733,
+    "ast_hash": "b3b88e2ea234a0487a9c13b250407836",
+    "semantic_hash": ""
+  },
+  "blender/models/life_ring_post.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901783,
+    "ast_hash": "09ae3edac09821d9f2a0e3f23f9280ad",
+    "semantic_hash": ""
+  },
+  "blender/models/lifeguard_chair.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901812,
+    "ast_hash": "56382d33bb804d95af8081440798d720",
+    "semantic_hash": ""
+  },
+  "blender/models/manatee.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901824,
+    "ast_hash": "f0828e214bf22d5e64bccac9fe139d0b",
+    "semantic_hash": ""
+  },
+  "blender/models/map_pin.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901843,
+    "ast_hash": "ebecce8a493a0366cd310d403071b64b",
+    "semantic_hash": ""
+  },
+  "blender/models/mic_stand.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901857,
+    "ast_hash": "0cbfe3221ffa76de8ab555d9cb66b5d8",
+    "semantic_hash": ""
+  },
+  "blender/models/office_desk.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901871,
+    "ast_hash": "a6e4fa2502ff9fce24dac3b4c78dd784",
+    "semantic_hash": ""
+  },
+  "blender/models/palm_tree.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901886,
+    "ast_hash": "708f2fe891e6f0039291a478aa3f42e7",
+    "semantic_hash": ""
+  },
+  "blender/models/palm_tree_day.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.29019,
+    "ast_hash": "06c2ad0435a58fe3ee0f614b8b465cac",
+    "semantic_hash": ""
+  },
+  "blender/models/parachute.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901914,
+    "ast_hash": "7c55ab3c2fff85437477d4a2ec405a84",
+    "semantic_hash": ""
+  },
+  "blender/models/picnic_table.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901928,
+    "ast_hash": "1266b1dbcdf95929080adb230ad88e57",
+    "semantic_hash": ""
+  },
+  "blender/models/pier.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901945,
+    "ast_hash": "479d70263ca629795c3fec10e709ce70",
+    "semantic_hash": ""
+  },
+  "blender/models/pizza_box.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901955,
+    "ast_hash": "04255d231956bc94e08eac12ea6a8ad9",
+    "semantic_hash": ""
+  },
+  "blender/models/plaster.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290197,
+    "ast_hash": "d664280cc2ec337d39b07835bd93c0ca",
+    "semantic_hash": ""
+  },
+  "blender/models/pool_ladder.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901983,
+    "ast_hash": "5076138401fd173d3c08dfc37e3abfcd",
+    "semantic_hash": ""
+  },
+  "blender/models/potato_sack.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2901998,
+    "ast_hash": "78503ed2e00683c222bf6db8baef8bdd",
+    "semantic_hash": ""
+  },
+  "blender/models/power_plant.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902014,
+    "ast_hash": "99461305e431cde0d16db88e8aab1b2d",
+    "semantic_hash": ""
+  },
+  "blender/models/radio_1964.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902029,
+    "ast_hash": "40dc757b9d16899657be8917c9009169",
+    "semantic_hash": ""
+  },
+  "blender/models/school_building.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902038,
+    "ast_hash": "a93ad846d3d2bf2e7a8a0aa3608cd7e0",
+    "semantic_hash": ""
+  },
+  "blender/models/side_table.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902055,
+    "ast_hash": "8f3aa2b9c68f670b3e4fac8122bfb0c7",
+    "semantic_hash": ""
+  },
+  "blender/models/skyscraper_roof.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902067,
+    "ast_hash": "35e2c64eaaa03343d1883fb450f6ea72",
+    "semantic_hash": ""
+  },
+  "blender/models/small_bird.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290209,
+    "ast_hash": "48b297bdf1f35b43d8b891891c079f7c",
+    "semantic_hash": ""
+  },
+  "blender/models/smartphone.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902105,
+    "ast_hash": "b8e72c0f93a9d4bc364323b93c6980f7",
+    "semantic_hash": ""
+  },
+  "blender/models/snowman.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290212,
+    "ast_hash": "eca29530f817e74b01a286377694fc27",
+    "semantic_hash": ""
+  },
+  "blender/models/soda_can.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902133,
+    "ast_hash": "ee5c246f206c1e346e28ca86f98b91f7",
+    "semantic_hash": ""
+  },
+  "blender/models/speed_sign_30.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290215,
+    "ast_hash": "dbe553725a16dcf9fa553db28992740e",
+    "semantic_hash": ""
+  },
+  "blender/models/sports_car.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902234,
+    "ast_hash": "607aea05b55c83a52c6553e26fc08095",
+    "semantic_hash": ""
+  },
+  "blender/models/stairwell.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902248,
+    "ast_hash": "30886079aa10e2b0cc84c3f087c6ee66",
+    "semantic_hash": ""
+  },
+  "blender/models/stone_column.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290226,
+    "ast_hash": "98e538487ffd3a686f86894ab8389134",
+    "semantic_hash": ""
+  },
+  "blender/models/stopwatch.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902317,
+    "ast_hash": "b6f8805136cff82c7e49e00062b33a0e",
+    "semantic_hash": ""
+  },
+  "blender/models/store_shelf.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902336,
+    "ast_hash": "a6b091c6d06a7944a187122a20159653",
+    "semantic_hash": ""
+  },
+  "blender/models/suitcase.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902348,
+    "ast_hash": "af6dcea5ec38af0be3d53c421dfd76d1",
+    "semantic_hash": ""
+  },
+  "blender/models/swim_ring.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902365,
+    "ast_hash": "09423dbc4efcf491deb5e11d2887d746",
+    "semantic_hash": ""
+  },
+  "blender/models/temple_colonnade.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902377,
+    "ast_hash": "c66b72cd731dc97ef0aa53c5a2462d45",
+    "semantic_hash": ""
+  },
+  "blender/models/toy_car.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902389,
+    "ast_hash": "4d262e879d6c39c49a405eda4eef3772",
+    "semantic_hash": ""
+  },
+  "blender/models/tv_1964.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902403,
+    "ast_hash": "3be397e96a698017ff35ed5e7438d55a",
+    "semantic_hash": ""
+  },
+  "blender/models/window_frame.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902417,
+    "ast_hash": "284cb76f14baf067d5d9f6d55a63bffd",
+    "semantic_hash": ""
+  },
+  "blender/models/xray_lightbox.py": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2902431,
+    "ast_hash": "2c3dd6dee3173c980ca165e6d74d43df",
+    "semantic_hash": ""
+  },
+  "brand/avatar.tsx": {
+    "mtime": 1796040913.3558166,
+    "seen": 1797269904.2902443,
+    "ast_hash": "d50d8634c989356c7fdbae20f6c99ea1",
+    "semantic_hash": ""
+  },
+  "brand/banner.tsx": {
+    "mtime": 1796040913.3558166,
+    "seen": 1797269904.2902453,
+    "ast_hash": "06ed8b40cf2a9985734e99e4d62f5db3",
+    "semantic_hash": ""
+  },
+  "content/captions/first-offer.json": {
+    "mtime": 1796040913.3694153,
+    "seen": 1797269904.2902465,
+    "ast_hash": "aeb6892388014033866fdaf96010eeb1",
+    "semantic_hash": ""
+  },
+  "content/captions/gta-army.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.2902477,
+    "ast_hash": "36c035e23a1fce71bc94b32424759ed8",
+    "semantic_hash": ""
+  },
+  "content/captions/gta-radio.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.2902486,
+    "ast_hash": "ebe5f3c04523796972fbae1aca7afa1e",
+    "semantic_hash": ""
+  },
+  "content/captions/gta-redlight.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.2902498,
+    "ast_hash": "2a0c43b50f4ff209c1345d74ecf1a5a0",
+    "semantic_hash": ""
+  },
+  "content/captions/gta-ufo.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.2902508,
+    "ast_hash": "398006d6b7428e328be54ba4c3fd44ad",
+    "semantic_hash": ""
+  },
+  "content/captions/pizza.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.290252,
+    "ast_hash": "d5ea57c900d443291650ab650c68c870",
+    "semantic_hash": ""
+  },
+  "content/captions/pole.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.2902527,
+    "ast_hash": "62d2defcee37de109032b2723b4b22a7",
+    "semantic_hash": ""
+  },
+  "content/captions/silent.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.290254,
+    "ast_hash": "e041120e4c47122a18d4ce464986e5f3",
+    "semantic_hash": ""
+  },
+  "content/captions/tickle.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.290255,
+    "ast_hash": "93809f8b917bef0643aab3af7747b360",
+    "semantic_hash": ""
+  },
+  "content/captions/toast.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.2902565,
+    "ast_hash": "bdc519f27a29dd1158ec46c6c42939df",
+    "semantic_hash": ""
+  },
+  "content/captions/wi-gta-leonida.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.2902577,
+    "ast_hash": "12e73c7bcab2f7d7804682a8785a0ea5",
+    "semantic_hash": ""
+  },
+  "content/captions/wi-gta-nosleep.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.2902586,
+    "ast_hash": "8d1ba61ed26195a354ea56900dc93f54",
+    "semantic_hash": ""
+  },
+  "content/captions/winner.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.2902596,
+    "ast_hash": "50648fefa516dbc387f30b40d1f71bf1",
+    "semantic_hash": ""
+  },
+  "content/scripts/first-offer.json": {
+    "mtime": 1796040913.3694983,
+    "seen": 1797269904.290261,
+    "ast_hash": "38781f434cd80a6a4ee3f0d4e175217c",
+    "semantic_hash": ""
+  },
+  "content/scripts/gta-army.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.2902622,
+    "ast_hash": "e4380f76f507b9e64a15d96d3afb06ea",
+    "semantic_hash": ""
+  },
+  "content/scripts/gta-radio.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.2902634,
+    "ast_hash": "9d7f1339138b7de13db623d8dcf15df2",
+    "semantic_hash": ""
+  },
+  "content/scripts/gta-redlight.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.2902646,
+    "ast_hash": "8934fafe57739052b67800c15530cb26",
+    "semantic_hash": ""
+  },
+  "content/scripts/gta-ufo.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.290266,
+    "ast_hash": "ec028870765aabb0ab3e3646d9b91722",
+    "semantic_hash": ""
+  },
+  "content/scripts/pizza.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.2902672,
+    "ast_hash": "120de7ec27a1d79dc5c826bb9d1886c5",
+    "semantic_hash": ""
+  },
+  "content/scripts/pole.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.2902684,
+    "ast_hash": "e2f4301887e75fe753743b0c2c1b707f",
+    "semantic_hash": ""
+  },
+  "content/scripts/silent.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.2902696,
+    "ast_hash": "797fb00354de2a8afd6af9d5f14812d4",
+    "semantic_hash": ""
+  },
+  "content/scripts/tickle.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.290271,
+    "ast_hash": "ee929efd3f699ab836d6e90245fd0639",
+    "semantic_hash": ""
+  },
+  "content/scripts/toast.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.2902725,
+    "ast_hash": "49d66a73a3d83470b45ca98919d9b9bd",
+    "semantic_hash": ""
+  },
+  "content/scripts/wi-gta-leonida.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.290274,
+    "ast_hash": "11449e2b8c4314480d0ec0ea1be61ee5",
+    "semantic_hash": ""
+  },
+  "content/scripts/wi-gta-nosleep.json": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.290275,
+    "ast_hash": "e4552f7c4225ad64c290da79548c8761",
+    "semantic_hash": ""
+  },
+  "content/scripts/winner.json": {
+    "mtime": 1796040913.370221,
+    "seen": 1797269904.290276,
+    "ast_hash": "4440b06bc46e435d7958c76390424009",
+    "semantic_hash": ""
+  },
+  "episodes/coin-flip/episode.json": {
+    "mtime": 1796040913.3953168,
+    "seen": 1797269904.290296,
+    "ast_hash": "7884dfb24c4c726c37ef0fc96c8e521b",
+    "semantic_hash": ""
+  },
+  "episodes/coin-flip/metadata.json": {
+    "mtime": 1796040913.3953168,
+    "seen": 1797269904.2902975,
+    "ast_hash": "8833aca8bf88933dfc8837a097548b5b",
+    "semantic_hash": ""
+  },
+  "episodes/coin-flip/sound.json": {
+    "mtime": 1796040913.4118166,
+    "seen": 1797269904.290299,
+    "ast_hash": "19725335aecad525bee01df339be5845",
+    "semantic_hash": ""
+  },
+  "episodes/coin-flip/story.tsx": {
+    "mtime": 1796040913.4118166,
+    "seen": 1797269904.2903001,
+    "ast_hash": "6d73b5be6e524f1a4570f94cd699532f",
+    "semantic_hash": ""
+  },
+  "episodes/first-offer/episode.json": {
+    "mtime": 1796040913.4172268,
+    "seen": 1797269904.2903018,
+    "ast_hash": "cdfd2e738a10b7aa3f4ca7a1ccc4c415",
+    "semantic_hash": ""
+  },
+  "episodes/first-offer/metadata.json": {
+    "mtime": 1796040913.4172268,
+    "seen": 1797269904.2903028,
+    "ast_hash": "bfdff925260eec8e10b2da286ccb10d5",
+    "semantic_hash": ""
+  },
+  "episodes/first-offer/sound.json": {
+    "mtime": 1796040913.4438167,
+    "seen": 1797269904.2903042,
+    "ast_hash": "657052ac2171807bf11d32c779d475c0",
+    "semantic_hash": ""
+  },
+  "episodes/first-offer/story.tsx": {
+    "mtime": 1796040913.4438167,
+    "seen": 1797269904.2903056,
+    "ast_hash": "5264f2a62d1d25e73c085ceeb7362fb8",
+    "semantic_hash": ""
+  },
+  "episodes/gta-army/episode.json": {
+    "mtime": 1796040913.472114,
+    "seen": 1797269904.2903168,
+    "ast_hash": "e8a7ab9bd43e5be239d264a3e21ea6c1",
+    "semantic_hash": ""
+  },
+  "episodes/gta-army/metadata.json": {
+    "mtime": 1796040913.472114,
+    "seen": 1797269904.290318,
+    "ast_hash": "7ae0413753649ad918cfbd249aded774",
+    "semantic_hash": ""
+  },
+  "episodes/gta-army/sound.json": {
+    "mtime": 1796040913.4918168,
+    "seen": 1797269904.2903194,
+    "ast_hash": "eee525a444430def412d2f76bf0440d5",
+    "semantic_hash": ""
+  },
+  "episodes/gta-army/story.tsx": {
+    "mtime": 1796040913.4958167,
+    "seen": 1797269904.2903209,
+    "ast_hash": "92550ddaed7ae4ee2e8a1af7946688c4",
+    "semantic_hash": ""
+  },
+  "episodes/gta-radio/episode.json": {
+    "mtime": 1796040913.4996068,
+    "seen": 1797269904.2903218,
+    "ast_hash": "77d1e01a6beea8c158d5f839d013c6bc",
+    "semantic_hash": ""
+  },
+  "episodes/gta-radio/metadata.json": {
+    "mtime": 1796040913.4996068,
+    "seen": 1797269904.290323,
+    "ast_hash": "0f0fb002298198da3fcabfdaa4277260",
+    "semantic_hash": ""
+  },
+  "episodes/gta-radio/sound.json": {
+    "mtime": 1796040913.5158167,
+    "seen": 1797269904.2903244,
+    "ast_hash": "3f47e52a4be4e8f76e2ef5921faca7b2",
+    "semantic_hash": ""
+  },
+  "episodes/gta-radio/story.tsx": {
+    "mtime": 1796040913.5158167,
+    "seen": 1797269904.2903254,
+    "ast_hash": "f8383bb63860c21626173a44531f0210",
+    "semantic_hash": ""
+  },
+  "episodes/gta-redlight/episode.json": {
+    "mtime": 1796040913.5221434,
+    "seen": 1797269904.2903266,
+    "ast_hash": "6ec221130860c84c817fc98d4cc687b6",
+    "semantic_hash": ""
+  },
+  "episodes/gta-redlight/metadata.json": {
+    "mtime": 1796040913.5221434,
+    "seen": 1797269904.2903283,
+    "ast_hash": "626660459d42224d1dbbf13fac9d2f3f",
+    "semantic_hash": ""
+  },
+  "episodes/gta-redlight/sound.json": {
+    "mtime": 1796040913.5398166,
+    "seen": 1797269904.2903297,
+    "ast_hash": "c35f86044155ea607093ffd1a914f826",
+    "semantic_hash": ""
+  },
+  "episodes/gta-redlight/story.tsx": {
+    "mtime": 1796040913.5398166,
+    "seen": 1797269904.290331,
+    "ast_hash": "36211c8dfde31d230a915f144c704bcc",
+    "semantic_hash": ""
+  },
+  "episodes/gta-ufo/episode.json": {
+    "mtime": 1796040913.5443568,
+    "seen": 1797269904.290332,
+    "ast_hash": "cb1ad55e8f6cb93e485bac722d8205d3",
+    "semantic_hash": ""
+  },
+  "episodes/gta-ufo/metadata.json": {
+    "mtime": 1796040913.5443568,
+    "seen": 1797269904.2903335,
+    "ast_hash": "3038e811fbf0f4c4e25f330c38b63722",
+    "semantic_hash": ""
+  },
+  "episodes/gta-ufo/sound.json": {
+    "mtime": 1796040913.5558167,
+    "seen": 1797269904.2903345,
+    "ast_hash": "61ec487f09fb44671fd7ab3c333d7f08",
+    "semantic_hash": ""
+  },
+  "episodes/gta-ufo/story.tsx": {
+    "mtime": 1796040913.5558167,
+    "seen": 1797269904.2903357,
+    "ast_hash": "171d0a3f0f072d454b4347993cf4c0eb",
+    "semantic_hash": ""
+  },
+  "episodes/lift-button/episode.json": {
+    "mtime": 1796040913.5618658,
+    "seen": 1797269904.290337,
+    "ast_hash": "7e4c48051f4cdd14aa0ea017984ba30b",
+    "semantic_hash": ""
+  },
+  "episodes/lift-button/metadata.json": {
+    "mtime": 1796040913.5618658,
+    "seen": 1797269904.2903383,
+    "ast_hash": "0d1786aa144d99253cf7167574c7a438",
+    "semantic_hash": ""
+  },
+  "episodes/lift-button/sound.json": {
+    "mtime": 1796040913.5758166,
+    "seen": 1797269904.2903392,
+    "ast_hash": "dd0a64c005a88e51ff17336d8e65b876",
+    "semantic_hash": ""
+  },
+  "episodes/lift-button/story.tsx": {
+    "mtime": 1796040913.5758166,
+    "seen": 1797269904.2903411,
+    "ast_hash": "2bd11b00e45259f826687f6578f3d73a",
+    "semantic_hash": ""
+  },
+  "episodes/pizza/episode.json": {
+    "mtime": 1796040913.5815847,
+    "seen": 1797269904.2903423,
+    "ast_hash": "2fc5550ef62039d81f2c1beb4289e104",
+    "semantic_hash": ""
+  },
+  "episodes/pizza/metadata.json": {
+    "mtime": 1796040913.5815847,
+    "seen": 1797269904.290344,
+    "ast_hash": "a558b4e22f22f204e845d09d236bbeae",
+    "semantic_hash": ""
+  },
+  "episodes/pizza/sound.json": {
+    "mtime": 1796040913.5815847,
+    "seen": 1797269904.290345,
+    "ast_hash": "935df8906dda3354582e935e01d2715e",
+    "semantic_hash": ""
+  },
+  "episodes/pole/episode.json": {
+    "mtime": 1796040913.5817585,
+    "seen": 1797269904.2903464,
+    "ast_hash": "38f22f94f6c7416c6410bf0c05af542f",
+    "semantic_hash": ""
+  },
+  "episodes/pole/metadata.json": {
+    "mtime": 1796040913.5817585,
+    "seen": 1797269904.290348,
+    "ast_hash": "fcf28381b01b3bfaf8f04b79a2220b48",
+    "semantic_hash": ""
+  },
+  "episodes/pole/sound.json": {
+    "mtime": 1796040913.6118166,
+    "seen": 1797269904.2903492,
+    "ast_hash": "186de53e4b0dc502e8f4357fa1a809b8",
+    "semantic_hash": ""
+  },
+  "episodes/pole/story.tsx": {
+    "mtime": 1796040913.6118166,
+    "seen": 1797269904.2903504,
+    "ast_hash": "3edf7c2c73c870a05e6e26d2628c8290",
+    "semantic_hash": ""
+  },
+  "episodes/silent/episode.json": {
+    "mtime": 1796040913.61604,
+    "seen": 1797269904.2903516,
+    "ast_hash": "7ae4e5a3c1ccde17e3e8fc9991ab588d",
+    "semantic_hash": ""
+  },
+  "episodes/silent/metadata.json": {
+    "mtime": 1796040913.61604,
+    "seen": 1797269904.2903528,
+    "ast_hash": "7ece9119d3c789281bcabd0078fd4ba8",
+    "semantic_hash": ""
+  },
+  "episodes/silent/sound.json": {
+    "mtime": 1796040913.6318166,
+    "seen": 1797269904.2903547,
+    "ast_hash": "aa1010bc10d08d31bcaac43ff6deaa45",
+    "semantic_hash": ""
+  },
+  "episodes/silent/story.tsx": {
+    "mtime": 1796040913.6318166,
+    "seen": 1797269904.290356,
+    "ast_hash": "4a17df09ac4ccc42ac09871c7ca6f44e",
+    "semantic_hash": ""
+  },
+  "episodes/tickle/episode.json": {
+    "mtime": 1796040913.6871684,
+    "seen": 1797269904.2903664,
+    "ast_hash": "bec6344b71130eb99ad541b88b15d042",
+    "semantic_hash": ""
+  },
+  "episodes/tickle/metadata.json": {
+    "mtime": 1796040913.6871684,
+    "seen": 1797269904.290368,
+    "ast_hash": "7191f928b3435093ebe50afcad39d8e5",
+    "semantic_hash": ""
+  },
+  "episodes/tickle/sound.json": {
+    "mtime": 1796040913.7118165,
+    "seen": 1797269904.2903697,
+    "ast_hash": "991736d3c097509a77082ff6bee48be1",
+    "semantic_hash": ""
+  },
+  "episodes/tickle/story.tsx": {
+    "mtime": 1796040913.7118165,
+    "seen": 1797269904.2903714,
+    "ast_hash": "f380b683bc6dd515631c85c026d2801d",
+    "semantic_hash": ""
+  },
+  "episodes/toast/episode.json": {
+    "mtime": 1796040913.7178233,
+    "seen": 1797269904.290373,
+    "ast_hash": "36389c41c878233a8cd7cfff67d4a8ce",
+    "semantic_hash": ""
+  },
+  "episodes/toast/metadata.json": {
+    "mtime": 1796040913.7178233,
+    "seen": 1797269904.290375,
+    "ast_hash": "574fe37ee6a56b1b95d5f1128b966f76",
+    "semantic_hash": ""
+  },
+  "episodes/toast/sound.json": {
+    "mtime": 1796040913.7398167,
+    "seen": 1797269904.2903762,
+    "ast_hash": "cc680ecf85bc554122e6471bbca3516b",
+    "semantic_hash": ""
+  },
+  "episodes/toast/story.tsx": {
+    "mtime": 1796040913.7398167,
+    "seen": 1797269904.290377,
+    "ast_hash": "e3851f075df908f9dd2592fe800a38af",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/episode.json": {
+    "mtime": 1796041115.3528502,
+    "seen": 1797269904.2903783,
+    "ast_hash": "62633a5f1f800408a5d70f3d18dc68ca",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/metadata.json": {
+    "mtime": 1796041115.3528502,
+    "seen": 1797269904.2903793,
+    "ast_hash": "2d7dc7274b74e5984fa95a5b9c2701b3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/sound.json": {
+    "mtime": 1796041115.3838286,
+    "seen": 1797269904.2904253,
+    "ast_hash": "ca8f6179a6100e3da9b0dfaaa7253f66",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/story.tsx": {
+    "mtime": 1796041115.3918285,
+    "seen": 1797269904.2904272,
+    "ast_hash": "104bdc3afaa3c54b8269fd30c05ce574",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/episode.json": {
+    "mtime": 1796041115.3961303,
+    "seen": 1797269904.2904289,
+    "ast_hash": "2b8cb7ad2c50087a770ee6729c1eeb8f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/metadata.json": {
+    "mtime": 1796041115.3961303,
+    "seen": 1797269904.2904305,
+    "ast_hash": "2886df3f86b6bf021f102d61c3dc924d",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/sound.json": {
+    "mtime": 1796041115.4438286,
+    "seen": 1797269904.290432,
+    "ast_hash": "c2f300015160f0d843d8e76add7354dc",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/story.tsx": {
+    "mtime": 1796041115.4598286,
+    "seen": 1797269904.2904332,
+    "ast_hash": "37b40adab8abb638e4e2e282156dc203",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/episode.json": {
+    "mtime": 1796041115.463702,
+    "seen": 1797269904.2904348,
+    "ast_hash": "a5e004c564d8ae5a8533a1ca234bb7f8",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/metadata.json": {
+    "mtime": 1796041115.463702,
+    "seen": 1797269904.2904358,
+    "ast_hash": "cf262c27fe589ee6baf1476bb46be9c9",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/sound.json": {
+    "mtime": 1796041115.5078287,
+    "seen": 1797269904.2904377,
+    "ast_hash": "f0d633129cccf7765034d36627f7a384",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/story.tsx": {
+    "mtime": 1796041115.5198286,
+    "seen": 1797269904.290439,
+    "ast_hash": "186beffef0cec00152235fda7c4c7b15",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/episode.json": {
+    "mtime": 1796041115.5198286,
+    "seen": 1797269904.290441,
+    "ast_hash": "310a2ff57e530fe95e6f01f2ecc45034",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/metadata.json": {
+    "mtime": 1796040913.746717,
+    "seen": 1797269904.290442,
+    "ast_hash": "96b65e16b7085d623272c2d927ae8f24",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/sound.json": {
+    "mtime": 1796040913.7598166,
+    "seen": 1797269904.2904434,
+    "ast_hash": "c19b089805a6c16aec1f7e1b6ee77a5e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/story.tsx": {
+    "mtime": 1796041115.5958288,
+    "seen": 1797269904.2904449,
+    "ast_hash": "28f6f00173ee9b4212581810b71f0279",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-money/episode.json": {
+    "mtime": 1796041115.60146,
+    "seen": 1797269904.2904463,
+    "ast_hash": "c7dbd0a7f67bd20d8474912d8d2ee43a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-money/metadata.json": {
+    "mtime": 1796041115.60146,
+    "seen": 1797269904.2904477,
+    "ast_hash": "a4dfad9a5b53a1a0932c6b8c7a168fb3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-money/sound.json": {
+    "mtime": 1796041115.6518288,
+    "seen": 1797269904.290449,
+    "ast_hash": "da9eba0db525148629756e0d832f7cd4",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-money/story.tsx": {
+    "mtime": 1796041115.6518288,
+    "seen": 1797269904.29045,
+    "ast_hash": "3fc11a7e7aac25f7c3496a197d8290a6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/episode.json": {
+    "mtime": 1796041115.6558287,
+    "seen": 1797269904.290452,
+    "ast_hash": "479d46b492a1dd651a89b3efc9b2c212",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/metadata.json": {
+    "mtime": 1796041115.6558287,
+    "seen": 1797269904.2904532,
+    "ast_hash": "505c7fcaf0d0c755ef99f7d6c4b03553",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/sound.json": {
+    "mtime": 1796041115.7038286,
+    "seen": 1797269904.290459,
+    "ast_hash": "56e9f70f3a88ec4171d01b14d9ada0f2",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/story.tsx": {
+    "mtime": 1796041115.7158287,
+    "seen": 1797269904.2904603,
+    "ast_hash": "8a8ba9e0a8f53e322ce175506f5a31ad",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/episode.json": {
+    "mtime": 1796041115.7214932,
+    "seen": 1797269904.290462,
+    "ast_hash": "a0f25e7008aa2f033bdb511e25656de8",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/metadata.json": {
+    "mtime": 1796041115.7214932,
+    "seen": 1797269904.2904634,
+    "ast_hash": "9c8970200b59fb44077bbb1d844749f0",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/sound.json": {
+    "mtime": 1796041115.7598286,
+    "seen": 1797269904.2904649,
+    "ast_hash": "ec74ee041db576e68b0519663215991a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/story.tsx": {
+    "mtime": 1796041115.7678287,
+    "seen": 1797269904.2904658,
+    "ast_hash": "f39fd56cef7fea0a5f6f7b540f7b5284",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/episode.json": {
+    "mtime": 1796041115.7678287,
+    "seen": 1797269904.290467,
+    "ast_hash": "6f46090010519f99e980dcde33665bd8",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/metadata.json": {
+    "mtime": 1796041115.7678287,
+    "seen": 1797269904.2904687,
+    "ast_hash": "c69bfb760d526fcb0a4e1dbc5d75d268",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/sound.json": {
+    "mtime": 1796041115.8198287,
+    "seen": 1797269904.2904701,
+    "ast_hash": "f8934fdbef64a2cec6a060b0cb318e85",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/story.tsx": {
+    "mtime": 1796041115.8318286,
+    "seen": 1797269904.2904708,
+    "ast_hash": "e006270a600414f51294c8d97397e4f6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/episode.json": {
+    "mtime": 1796041115.836335,
+    "seen": 1797269904.2904725,
+    "ast_hash": "889ba51b6b1ae9cb3b483f7c7bb4f5b9",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/metadata.json": {
+    "mtime": 1796041115.836335,
+    "seen": 1797269904.2904735,
+    "ast_hash": "d33e45bfcb4ee7750b1572b02b2fe4ea",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/sound.json": {
+    "mtime": 1796041115.8678286,
+    "seen": 1797269904.2904756,
+    "ast_hash": "cea4b577d07ec00cc20779827c6fa955",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/story.tsx": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2904766,
+    "ast_hash": "599c688b60cb707dbf402a2d7ea98eb5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/episode.json": {
+    "mtime": 1796041115.878556,
+    "seen": 1797269904.290478,
+    "ast_hash": "50e465e5a272be03db4f78954f7283f6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/metadata.json": {
+    "mtime": 1796041115.878556,
+    "seen": 1797269904.2904794,
+    "ast_hash": "13770420c386546bf9e77b778f52ebde",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/sound.json": {
+    "mtime": 1796041115.9198287,
+    "seen": 1797269904.2904806,
+    "ast_hash": "c11ac22aa7e18fb494869d8674e0ca03",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/story.tsx": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2904816,
+    "ast_hash": "a29f173d718df1cc65e98862544c6ed3",
+    "semantic_hash": ""
+  },
+  "episodes/winner/episode.json": {
+    "mtime": 1796040913.7904885,
+    "seen": 1797269904.290483,
+    "ast_hash": "a91d1fc0a6fde37d144cb46af8d888e1",
+    "semantic_hash": ""
+  },
+  "episodes/winner/metadata.json": {
+    "mtime": 1796040913.7904885,
+    "seen": 1797269904.2904844,
+    "ast_hash": "cad4ded56a49479838d5ab9031af6471",
+    "semantic_hash": ""
+  },
+  "episodes/winner/sound.json": {
+    "mtime": 1796040913.8118167,
+    "seen": 1797269904.2904859,
+    "ast_hash": "b6e1a1746170f2524f9b9f4bd66efce3",
+    "semantic_hash": ""
+  },
+  "episodes/winner/story.tsx": {
+    "mtime": 1796040913.8118167,
+    "seen": 1797269904.290487,
+    "ast_hash": "a8fccf757e98db13e415361fbdbadec7",
+    "semantic_hash": ""
+  },
+  "library/environments25/army.tsx": {
+    "mtime": 1796040913.8420427,
+    "seen": 1797269904.290498,
+    "ast_hash": "61416af4f8243a9362037de5bb7a4dd4",
+    "semantic_hash": ""
+  },
+  "library/environments25/auction.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2904997,
+    "ast_hash": "3d07773ebc8f9684464eecea094bf74a",
+    "semantic_hash": ""
+  },
+  "library/environments25/cafe.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.290501,
+    "ast_hash": "eeb2f93e248a88f8ea7f1229a155e4b8",
+    "semantic_hash": ""
+  },
+  "library/environments25/gamenight.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905023,
+    "ast_hash": "075bca8708579d07d7700fbf74854211",
+    "semantic_hash": ""
+  },
+  "library/environments25/kitchen.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905033,
+    "ast_hash": "476df209c5ac373004ae4b056f72c2af",
+    "semantic_hash": ""
+  },
+  "library/environments25/lab.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905047,
+    "ast_hash": "fa970642193139cc2e15fa8c16b33497",
+    "semantic_hash": ""
+  },
+  "library/environments25/livingroom.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905061,
+    "ast_hash": "312f5dcb90006dc922966fdce7371cb7",
+    "semantic_hash": ""
+  },
+  "library/environments25/market.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905073,
+    "ast_hash": "ddf27e8d07acfd14e0763fe36700f31a",
+    "semantic_hash": ""
+  },
+  "library/environments25/office.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905087,
+    "ast_hash": "b921e322d241f1715b8625057bcea3dc",
+    "semantic_hash": ""
+  },
+  "library/environments25/pizzeria.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905107,
+    "ast_hash": "0aad15c3c0e92d4347c185c783f7d8ea",
+    "semantic_hash": ""
+  },
+  "library/environments25/square.tsx": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2905118,
+    "ast_hash": "eba35d5231f1bb65e7bc3b9aefcf4eb3",
+    "semantic_hash": ""
+  },
+  "library/previews/cast-sheet.tsx": {
+    "mtime": 1796040913.8458602,
+    "seen": 1797269904.2905169,
+    "ast_hash": "de004d6f31cb46f18f468a641528c07a",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/build.mjs": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.2905183,
+    "ast_hash": "d378c2402235a24f1c4a3de26cd0da8a",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/kit-sheet.tsx": {
+    "mtime": 1796040913.8537264,
+    "seen": 1797269904.2905192,
+    "ast_hash": "e911e45b5694577ab72c324efc7fb606",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/scripts/contact_sheet.py": {
+    "mtime": 1796041116.0838192,
+    "seen": 1797269904.2905207,
+    "ast_hash": "4412e39610b6cd8f311dc6bf61af0e85",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/scripts/gl3d.js": {
+    "mtime": 1796041116.0840137,
+    "seen": 1797269904.2905219,
+    "ast_hash": "0179121b049b7853cfa2f0ccf4b10b4b",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/scripts/mix.py": {
+    "mtime": 1796041116.0840137,
+    "seen": 1797269904.290523,
+    "ast_hash": "9420613d996f74a1f310044a0a7da6f4",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/scripts/render.mjs": {
+    "mtime": 1796041116.0840137,
+    "seen": 1797269904.2905242,
+    "ast_hash": "8887f083e51a69b2f228d6f351ad614f",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/scripts/synth_sfx.py": {
+    "mtime": 1796041116.0840137,
+    "seen": 1797269904.2905257,
+    "ast_hash": "a2948bef253a7a700380bd8c17790e92",
+    "semantic_hash": ""
+  },
+  "library/stick3d/daylight.tsx": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905269,
+    "ast_hash": "8f43e4525ac4ee3ff12dcb9de7e25b50",
+    "semantic_hash": ""
+  },
+  "library/stick3d/extra.tsx": {
+    "mtime": 1796040913.8582854,
+    "seen": 1797269904.2905283,
+    "ast_hash": "667074ce8b6d94b427c7b41903c4cf78",
+    "semantic_hash": ""
+  },
+  "library/stick3d/glb.tsx": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905293,
+    "ast_hash": "fe90c0c15832f992a726747b803ba358",
+    "semantic_hash": ""
+  },
+  "library/stick3d/kit.tsx": {
+    "mtime": 1796040913.8582854,
+    "seen": 1797269904.2905304,
+    "ast_hash": "146de881f579685d9c6034ee65a6592f",
+    "semantic_hash": ""
+  },
+  "library/stick3d/leonida.tsx": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905319,
+    "ast_hash": "879ac08f660c970115038afe2f93bf20",
+    "semantic_hash": ""
+  },
+  "library/stick3d/neon.tsx": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905328,
+    "ast_hash": "f917ccd6a2345cee2791043284340706",
+    "semantic_hash": ""
+  },
+  "library/stick3d/props.tsx": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905343,
+    "ast_hash": "12f23786b08111b26d392a08ddeaa52d",
+    "semantic_hash": ""
+  },
+  "library/stick3d/puppet.ts": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905357,
+    "ast_hash": "c64990224436b5acfa4dc6bce4c79b09",
+    "semantic_hash": ""
+  },
+  "library/stick3d/toon.tsx": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905366,
+    "ast_hash": "c8d1d64a1063435cde77d6c1b49b7305",
+    "semantic_hash": ""
+  },
+  "library/stick3d/water.tsx": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905383,
+    "ast_hash": "a8c11dc5a77ec706fa49da751e8f2cd8",
+    "semantic_hash": ""
+  },
+  "library/style/channel.ts": {
+    "mtime": 1796040913.8582854,
+    "seen": 1797269904.2905393,
+    "ast_hash": "1f46b56d7e55fb2247fc848f1d98eb37",
+    "semantic_hash": ""
+  },
+  "library/whatif/figure.tsx": {
+    "mtime": 1796040913.8582854,
+    "seen": 1797269904.2905402,
+    "ast_hash": "01f75e6c6ba762032fc0288eced83e30",
+    "semantic_hash": ""
+  },
+  "library/whatif/kit.tsx": {
+    "mtime": 1796040913.8591049,
+    "seen": 1797269904.2905414,
+    "ast_hash": "0d8e1f44ce683cf36e0843ce4427c3d4",
+    "semantic_hash": ""
+  },
+  "pipeline/voice/chatterbox_tts.py": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905552,
+    "ast_hash": "c67fb36615f8e8bafe54d7665917a98f",
+    "semantic_hash": ""
+  },
+  "pipeline/voice/gemini_tts.py": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.2905564,
+    "ast_hash": "061cde3e2c0d15fd478a58853e8f0b70",
+    "semantic_hash": ""
+  },
+  "pipeline/voice/openvoice_convert.py": {
+    "mtime": 1796040913.8636134,
+    "seen": 1797269904.29056,
+    "ast_hash": "4bc1863ce645082f8965affce1803ae8",
+    "semantic_hash": ""
+  },
+  "scripts/motion-check.mjs": {
+    "mtime": 1796040913.8638623,
+    "seen": 1797269904.290584,
+    "ast_hash": "80e755ba877cc57b7c13398772629a6f",
+    "semantic_hash": ""
+  },
+  "src/engine25/motion.tsx": {
+    "mtime": 1796040913.867474,
+    "seen": 1797269904.2906096,
+    "ast_hash": "9f7b4d2f1d2d7e6558706d4ded70100f",
+    "semantic_hash": ""
+  },
+  "src/tests/Stick3DTest.tsx": {
+    "mtime": 1796040913.867474,
+    "seen": 1797269904.2906172,
+    "ast_hash": "f18751bb7366d3d398ead42cca565d54",
+    "semantic_hash": ""
+  },
+  "src/types.ts": {
+    "mtime": 1796040913.867474,
+    "seen": 1797269904.290619,
+    "ast_hash": "3aa50bff2abe3e49b716882bac1f4a3d",
+    "semantic_hash": ""
+  },
+  ".github/workflows/blender-models.yml": {
+    "mtime": 1796041115.3438287,
+    "seen": 1797269904.2906249,
+    "ast_hash": "8ba9c68c65932a29345fb2dc0291f6ec",
+    "semantic_hash": ""
+  },
+  ".github/workflows/gemini-voices.yml": {
+    "mtime": 1796041115.3438287,
+    "seen": 1797269904.2906327,
+    "ast_hash": "8eb2a1c9eeeca3d0c8d9976188f40293",
+    "semantic_hash": ""
+  },
+  ".github/workflows/tts-compare.yml": {
+    "mtime": 1796041115.3438287,
+    "seen": 1797269904.2906432,
+    "ast_hash": "04d9e87c64cc44a129b67142c8c03c78",
+    "semantic_hash": ""
+  },
+  ".github/workflows/voice-compare.yml": {
+    "mtime": 1796041115.3438287,
+    "seen": 1797269904.2906446,
+    "ast_hash": "bb468861d27bdcba1f7c6f57617bea4d",
+    "semantic_hash": ""
+  },
+  ".github/workflows/voice-samples.yml": {
+    "mtime": 1796041115.3438287,
+    "seen": 1797269904.2906463,
+    "ast_hash": "82870eed8335951dc4194fb80e5c8f4b",
+    "semantic_hash": ""
+  },
+  ".github/workflows/voice-take.yml": {
+    "mtime": 1796041176.6801047,
+    "seen": 1797269904.2906473,
+    "ast_hash": "faaf8c9561e163b8586293bf671771c6",
+    "semantic_hash": ""
+  },
+  ".github/workflows/voice-test-chatterbox.yml": {
+    "mtime": 1796040913.3454092,
+    "seen": 1797269904.2906485,
+    "ast_hash": "e8c92794e9a4361db6edf330a8605d3e",
+    "semantic_hash": ""
+  },
+  ".github/workflows/voice-test.yml": {
+    "mtime": 1796040913.3454092,
+    "seen": 1797269904.29065,
+    "ast_hash": "78e4bb1a751963559dcfeacdec2a4bd4",
+    "semantic_hash": ""
+  },
+  "brain/31-day-plan.md": {
+    "mtime": 1796994774.932907,
+    "seen": 1797269904.2906551,
+    "ast_hash": "3f65f1a9715b421496923da57ba1657b",
+    "semantic_hash": ""
+  },
+  "brain/BUILDER-BRIEF.md": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2906568,
+    "ast_hash": "1a8517c7a10cd3f3ed04953dd990607c",
+    "semantic_hash": ""
+  },
+  "brain/HANDOFF.md": {
+    "mtime": 1796477913.5490563,
+    "seen": 1797269904.2906578,
+    "ast_hash": "82cae147bf7db038ab104e428dff48ae",
+    "semantic_hash": ""
+  },
+  "brain/ep02-vesna-facts.md": {
+    "mtime": 1797190676.4125588,
+    "seen": 1797269904.2906666,
+    "ast_hash": "ba0ae7301c67d6300710aad05852e377",
+    "semantic_hash": ""
+  },
+  "brain/ep03-violet-facts.md": {
+    "mtime": 1797196270.0105247,
+    "seen": 1797269904.290668,
+    "ast_hash": "a8d9768cd460f3cb8dfe6fb4a654abdf",
+    "semantic_hash": ""
+  },
+  "brain/ep04-roy-facts.md": {
+    "mtime": 1797204193.8195224,
+    "seen": 1797269904.2906692,
+    "ast_hash": "14c403c506a33c63d6a3b8edb17db9d8",
+    "semantic_hash": ""
+  },
+  "brain/ep05-harrison-facts.md": {
+    "mtime": 1797264374.3232832,
+    "seen": 1797269904.290671,
+    "ast_hash": "d773fb93b4c44d0cfee770d0386794db",
+    "semantic_hash": ""
+  },
+  "brain/ep06-alkemade-facts.md": {
+    "mtime": 1797264490.7971504,
+    "seen": 1797269904.290672,
+    "ast_hash": "8ad2031878a05aafe9b366952e763720",
+    "semantic_hash": ""
+  },
+  "brain/ep07-hodges-facts.md": {
+    "mtime": 1797265711.651656,
+    "seen": 1797269904.290674,
+    "ast_hash": "69c31645e5ae8fcf86783f17c2733cd3",
+    "semantic_hash": ""
+  },
+  "brain/ep08-buxton-facts.md": {
+    "mtime": 1797266243.01378,
+    "seen": 1797269904.290675,
+    "ast_hash": "a08cfc95c770036373306bee20f4ff6a",
+    "semantic_hash": ""
+  },
+  "brain/ep09-hudson-facts.md": {
+    "mtime": 1797266335.4314191,
+    "seen": 1797269904.290676,
+    "ast_hash": "3d651aeacd70dc3356ad49376651b8be",
+    "semantic_hash": ""
+  },
+  "brain/ep10-apollo13-facts.md": {
+    "mtime": 1797266433.833787,
+    "seen": 1797269904.290678,
+    "ast_hash": "e0991e886e1392bb7315145b59a6350c",
+    "semantic_hash": ""
+  },
+  "brain/ep11-petrov-facts.md": {
+    "mtime": 1797266468.4121912,
+    "seen": 1797269904.2906795,
+    "ast_hash": "bd0bbc9e7cdbe18f61a34d0d5c510870",
+    "semantic_hash": ""
+  },
+  "brain/ep12-chile-miners-facts.md": {
+    "mtime": 1797266561.113127,
+    "seen": 1797269904.290681,
+    "ast_hash": "d028621ba8a049ff8ba361889a530855",
+    "semantic_hash": ""
+  },
+  "brain/ep13-pahlsson-facts.md": {
+    "mtime": 1797266967.6738062,
+    "seen": 1797269904.290682,
+    "ast_hash": "106d5be8cd4c4bdb5077b6d4988d9708",
+    "semantic_hash": ""
+  },
+  "brain/ep14-packard-facts.md": {
+    "mtime": 1797267027.1867049,
+    "seen": 1797269904.2906837,
+    "ast_hash": "802178f3b999eb58759353d2bc82fdda",
+    "semantic_hash": ""
+  },
+  "brain/mistakes.md": {
+    "mtime": 1797269843.685909,
+    "seen": 1797269904.290687,
+    "ast_hash": "f96e06edb1f3cc1ba3df8109668a3378",
+    "semantic_hash": ""
+  },
+  "brain/motion-design.md": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2906888,
+    "ast_hash": "77b421c63504914b2330590148c5a0bd",
+    "semantic_hash": ""
+  },
+  "brain/new-style-notes.md": {
+    "mtime": 1797184163.9901059,
+    "seen": 1797269904.2906904,
+    "ast_hash": "0636909a5fd14cfdf5270aee50e35939",
+    "semantic_hash": ""
+  },
+  "brain/series-unbelievable-luck.md": {
+    "mtime": 1796477913.5482857,
+    "seen": 1797269904.2906983,
+    "ast_hash": "394337a8c93e8dd3be3f5a8223ca6a67",
+    "semantic_hash": ""
+  },
+  "brain/stick3d/ACTION-LIBRARY.md": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2906992,
+    "ast_hash": "d763b55ff008ed957c0f646488f7bcb9",
+    "semantic_hash": ""
+  },
+  "brain/stick3d/CREATIVE-FREEDOM.md": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.2907002,
+    "ast_hash": "fb8eccb82d6bbeaf47876faa1c8b8938",
+    "semantic_hash": ""
+  },
+  "brain/stick3d/LEDGER.template.md": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.2907016,
+    "ast_hash": "88032f096a6db5df6de82f69054fd03c",
+    "semantic_hash": ""
+  },
+  "brain/stick3d/MASTER-PROMPT.reference.md": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.290703,
+    "ast_hash": "9589e777d1cae19a0435fcd85d2b5bae",
+    "semantic_hash": ""
+  },
+  "brain/stick3d/QUALITY-CHECKLIST.md": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.2907045,
+    "ast_hash": "83c443c8681585ed74afd42f5da25b10",
+    "semantic_hash": ""
+  },
+  "brain/stick3d/README.md": {
+    "mtime": 1796041115.3485277,
+    "seen": 1797269904.2907062,
+    "ast_hash": "8144d36dc9168688fb3654081904cd60",
+    "semantic_hash": ""
+  },
+  "brain/stick3d/RULES.md": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.2907073,
+    "ast_hash": "fe0d5e6693d4e4ffed841848155c59d2",
+    "semantic_hash": ""
+  },
+  "brain/stick3d/STYLE-RULES-v2.md": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.290709,
+    "ast_hash": "a6e0e641d09ef32e8677229954ac8526",
+    "semantic_hash": ""
+  },
+  "brain/stick3d/STYLE-SPEC.md": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.2907102,
+    "ast_hash": "402f1ac82a68f308a856436aad60d20f",
+    "semantic_hash": ""
+  },
+  "brain/style-bible.md": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.2907119,
+    "ast_hash": "28b239bf3e8ce6143ec0aacab40041e4",
+    "semantic_hash": ""
+  },
+  "brain/style-whatif.md": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.2907152,
+    "ast_hash": "c1c983c83811bbd29bc91baebac3e6e8",
+    "semantic_hash": ""
+  },
+  "brain/voice/recording-script.txt": {
+    "mtime": 1796040913.3540955,
+    "seen": 1797269904.290721,
+    "ast_hash": "62c5850e353cc621eba854ed0ccbbbb5",
+    "semantic_hash": ""
+  },
+  "brain/zelva-analysis-2026-12.md": {
+    "mtime": 1796994774.9292753,
+    "seen": 1797269904.2907226,
+    "ast_hash": "3d50468ffa66315b577725d3e83d8a9d",
+    "semantic_hash": ""
+  },
+  "brain/zelva-camera.md": {
+    "mtime": 1797202477.3944857,
+    "seen": 1797269904.290724,
+    "ast_hash": "d6c80cd330bfbed5bdf1cc264ea04f97",
+    "semantic_hash": ""
+  },
+  "brain/zelva-skill-notes.md": {
+    "mtime": 1796627606.297448,
+    "seen": 1797269904.2907255,
+    "ast_hash": "61d1e452f833ba82e7ac754a03840d31",
+    "semantic_hash": ""
+  },
+  "brand/bio.md": {
+    "mtime": 1796040913.3558166,
+    "seen": 1797269904.290727,
+    "ast_hash": "0bd79ffce1eaffb12eb3a87549d879cd",
+    "semantic_hash": ""
+  },
+  "episodes/coin-flip/RESEARCH.md": {
+    "mtime": 1796040913.3953168,
+    "seen": 1797269904.2907367,
+    "ast_hash": "34a8d0298d068375389a959ca2bffe15",
+    "semantic_hash": ""
+  },
+  "episodes/coin-flip/script.txt": {
+    "mtime": 1796040913.4118166,
+    "seen": 1797269904.290738,
+    "ast_hash": "e2d9f73b869ddfa6046bd7c1a0aee502",
+    "semantic_hash": ""
+  },
+  "episodes/first-offer/RESEARCH.md": {
+    "mtime": 1796040913.4118166,
+    "seen": 1797269904.2907393,
+    "ast_hash": "6ed52ea268e6841e166d66d3ae48f9c0",
+    "semantic_hash": ""
+  },
+  "episodes/first-offer/script.txt": {
+    "mtime": 1796040913.4438167,
+    "seen": 1797269904.2907405,
+    "ast_hash": "888037f6a1099b1f50dcf5da426ccd10",
+    "semantic_hash": ""
+  },
+  "episodes/gta-allnighter/RESEARCH.md": {
+    "mtime": 1796040913.4678166,
+    "seen": 1797269904.2907462,
+    "ast_hash": "52145c07219035add049b91c20493f39",
+    "semantic_hash": ""
+  },
+  "episodes/gta-allnighter/script.txt": {
+    "mtime": 1796040913.47205,
+    "seen": 1797269904.2907476,
+    "ast_hash": "078522686af3eda157575a492afeabcc",
+    "semantic_hash": ""
+  },
+  "episodes/gta-army/RESEARCH.md": {
+    "mtime": 1796040913.47205,
+    "seen": 1797269904.290749,
+    "ast_hash": "8c7314ab44a67c0a485252bbe7bf1b64",
+    "semantic_hash": ""
+  },
+  "episodes/gta-army/script.txt": {
+    "mtime": 1796040913.4918168,
+    "seen": 1797269904.2907505,
+    "ast_hash": "b707a0eec488795245babaa32d4b3145",
+    "semantic_hash": ""
+  },
+  "episodes/gta-countdown/RESEARCH.md": {
+    "mtime": 1796040913.4958167,
+    "seen": 1797269904.2907517,
+    "ast_hash": "594f6d51a4810bc58e937f44bbb5944d",
+    "semantic_hash": ""
+  },
+  "episodes/gta-countdown/script.txt": {
+    "mtime": 1796040913.499329,
+    "seen": 1797269904.2907534,
+    "ast_hash": "89a05ead2bd9740d40731d59088c98cb",
+    "semantic_hash": ""
+  },
+  "episodes/gta-delay/RESEARCH.md": {
+    "mtime": 1796040913.499329,
+    "seen": 1797269904.2907546,
+    "ast_hash": "fe74ac57c679c789e3efa89610be4f2d",
+    "semantic_hash": ""
+  },
+  "episodes/gta-delay/script.txt": {
+    "mtime": 1796040913.4993844,
+    "seen": 1797269904.2907557,
+    "ast_hash": "f25e2f0e1e21cad0cb20b77328b0dadf",
+    "semantic_hash": ""
+  },
+  "episodes/gta-download/RESEARCH.md": {
+    "mtime": 1796040913.4993844,
+    "seen": 1797269904.2907572,
+    "ast_hash": "2b011194450f7c5989149d20043eae8c",
+    "semantic_hash": ""
+  },
+  "episodes/gta-download/script.txt": {
+    "mtime": 1796040913.4994397,
+    "seen": 1797269904.2907586,
+    "ast_hash": "53b8f597b63218c316e42fb8aa7555b0",
+    "semantic_hash": ""
+  },
+  "episodes/gta-hype/RESEARCH.md": {
+    "mtime": 1796040913.4994397,
+    "seen": 1797269904.2907603,
+    "ast_hash": "9aae75134fdc0f86a3bf3c6b7b8d54b8",
+    "semantic_hash": ""
+  },
+  "episodes/gta-hype/script.txt": {
+    "mtime": 1796040913.4995036,
+    "seen": 1797269904.2907615,
+    "ast_hash": "53752cdb048b1e5f1688934f001f52b2",
+    "semantic_hash": ""
+  },
+  "episodes/gta-minimap/RESEARCH.md": {
+    "mtime": 1796040913.4995036,
+    "seen": 1797269904.2907627,
+    "ast_hash": "1c91f7390eedf1c97fde6641876c3921",
+    "semantic_hash": ""
+  },
+  "episodes/gta-minimap/script.txt": {
+    "mtime": 1796040913.4995542,
+    "seen": 1797269904.290764,
+    "ast_hash": "ccb92f59e2f3f830c8180a4f997f2b9c",
+    "semantic_hash": ""
+  },
+  "episodes/gta-radio/RESEARCH.md": {
+    "mtime": 1796040913.4995542,
+    "seen": 1797269904.2907653,
+    "ast_hash": "6159564e2621bfaba7e24ef0137a7876",
+    "semantic_hash": ""
+  },
+  "episodes/gta-radio/script.txt": {
+    "mtime": 1796040913.5158167,
+    "seen": 1797269904.2907672,
+    "ast_hash": "652d4562440529a83a5424405ccda28e",
+    "semantic_hash": ""
+  },
+  "episodes/gta-redlight/RESEARCH.md": {
+    "mtime": 1796040913.5158167,
+    "seen": 1797269904.2907684,
+    "ast_hash": "2e3fa46d9e06dd9c841282c15ed94bce",
+    "semantic_hash": ""
+  },
+  "episodes/gta-redlight/script.txt": {
+    "mtime": 1796040913.5398166,
+    "seen": 1797269904.2907696,
+    "ast_hash": "3473f25191017ff42338c3f748e2703b",
+    "semantic_hash": ""
+  },
+  "episodes/gta-ufo/RESEARCH.md": {
+    "mtime": 1796040913.5398166,
+    "seen": 1797269904.2907708,
+    "ast_hash": "01990d07478989c41ca3da499adaac07",
+    "semantic_hash": ""
+  },
+  "episodes/gta-ufo/script.txt": {
+    "mtime": 1796040913.5558167,
+    "seen": 1797269904.2907717,
+    "ast_hash": "c5255f727609e3fd814a4b6b7a3bc35d",
+    "semantic_hash": ""
+  },
+  "episodes/le-ronald-wayne/RESEARCH.md": {
+    "mtime": 1796041116.1013186,
+    "seen": 1797269904.2907727,
+    "ast_hash": "449e1ef86d725b7351b95044f2a53333",
+    "semantic_hash": ""
+  },
+  "episodes/le-ronald-wayne/STORYBOARD.md": {
+    "mtime": 1796041116.1013317,
+    "seen": 1797269904.290774,
+    "ast_hash": "3c8a6414aad0cd21dbafe32948301f68",
+    "semantic_hash": ""
+  },
+  "episodes/le-ronald-wayne/script.txt": {
+    "mtime": 1796041116.1012988,
+    "seen": 1797269904.2907748,
+    "ast_hash": "598402480429087bb9837c8b0ade2a55",
+    "semantic_hash": ""
+  },
+  "episodes/lift-button/RESEARCH.md": {
+    "mtime": 1796040913.5618658,
+    "seen": 1797269904.2907763,
+    "ast_hash": "5aca47c0ef99214ce9b222529a21fea9",
+    "semantic_hash": ""
+  },
+  "episodes/lift-button/script.txt": {
+    "mtime": 1796040913.5758166,
+    "seen": 1797269904.2907774,
+    "ast_hash": "090b695ca82e7cbcb1510056c3b1d6e5",
+    "semantic_hash": ""
+  },
+  "episodes/pizza/RESEARCH.md": {
+    "mtime": 1796040913.5758166,
+    "seen": 1797269904.2907789,
+    "ast_hash": "23827cebe03cbd51cc7add728b494004",
+    "semantic_hash": ""
+  },
+  "episodes/pizza/script.txt": {
+    "mtime": 1796040913.5815847,
+    "seen": 1797269904.29078,
+    "ast_hash": "d6e5c6b64ddeae884c0e024ea1e1b89d",
+    "semantic_hash": ""
+  },
+  "episodes/pole/RESEARCH.md": {
+    "mtime": 1796040913.5815847,
+    "seen": 1797269904.2907817,
+    "ast_hash": "560febe06db1a511df54330645c032bd",
+    "semantic_hash": ""
+  },
+  "episodes/pole/script.txt": {
+    "mtime": 1796040913.6118166,
+    "seen": 1797269904.2907827,
+    "ast_hash": "d1efd7ceed2f1e40ad3c988982508dc3",
+    "semantic_hash": ""
+  },
+  "episodes/silent/RESEARCH.md": {
+    "mtime": 1796040913.6118166,
+    "seen": 1797269904.290784,
+    "ast_hash": "da4ebb5af5fde61c263c6bb681f8e608",
+    "semantic_hash": ""
+  },
+  "episodes/silent/script.txt": {
+    "mtime": 1796040913.6318166,
+    "seen": 1797269904.2907853,
+    "ast_hash": "d64f0f5de5470e6d9179a89c29070101",
+    "semantic_hash": ""
+  },
+  "episodes/tickle/RESEARCH.md": {
+    "mtime": 1796040913.6798167,
+    "seen": 1797269904.2907898,
+    "ast_hash": "a3acca2aa8fb5b0b5b47a43fe68c45a1",
+    "semantic_hash": ""
+  },
+  "episodes/tickle/script.txt": {
+    "mtime": 1796040913.7118165,
+    "seen": 1797269904.2907913,
+    "ast_hash": "8ffeb1d6fb6486f8bd37cc40e6a9e607",
+    "semantic_hash": ""
+  },
+  "episodes/toast/RESEARCH.md": {
+    "mtime": 1796040913.7118165,
+    "seen": 1797269904.2907925,
+    "ast_hash": "f60cf10930f36641430c81dcf7f3efd0",
+    "semantic_hash": ""
+  },
+  "episodes/toast/script.txt": {
+    "mtime": 1796040913.7398167,
+    "seen": 1797269904.2907934,
+    "ast_hash": "ee2a2f31be80422dd34e60fc34db282f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/RESEARCH.md": {
+    "mtime": 1796041115.3528502,
+    "seen": 1797269904.2907948,
+    "ast_hash": "519a523cd7c41fd44e9693e2e8cc0647",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/script.txt": {
+    "mtime": 1796041115.3838286,
+    "seen": 1797269904.2907958,
+    "ast_hash": "1b76624695c71084354494a787fc5eaa",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/RESEARCH.md": {
+    "mtime": 1796041115.3961303,
+    "seen": 1797269904.290797,
+    "ast_hash": "de65dee881fac5e845fbe113ce635be3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/script.txt": {
+    "mtime": 1796041115.4438286,
+    "seen": 1797269904.2907982,
+    "ast_hash": "f9a2512ba8e5200afc6c75e502561986",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/RESEARCH.md": {
+    "mtime": 1796041115.463702,
+    "seen": 1797269904.2907994,
+    "ast_hash": "0a7ed4479aa0051cab047fd30a4e12f3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/script.txt": {
+    "mtime": 1796041115.5078287,
+    "seen": 1797269904.2908,
+    "ast_hash": "7706bfe01a8057f1796090eaeee16b0d",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/RESEARCH.md": {
+    "mtime": 1796040913.7398167,
+    "seen": 1797269904.2908015,
+    "ast_hash": "c0c0f608bbb0a3d5e4bb400d12945b45",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/script.txt": {
+    "mtime": 1796040913.7598166,
+    "seen": 1797269904.2908027,
+    "ast_hash": "318483680b4cb713e41f69e0f5814c68",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-money/RESEARCH.md": {
+    "mtime": 1796041115.60146,
+    "seen": 1797269904.2908037,
+    "ast_hash": "1534c9a23022622d3849aff964ff4d39",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-money/script.txt": {
+    "mtime": 1796041115.6518288,
+    "seen": 1797269904.2908046,
+    "ast_hash": "c6738c935eb8b3c89cf823b89c2f3137",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/RESEARCH.md": {
+    "mtime": 1796040913.7598166,
+    "seen": 1797269904.2908068,
+    "ast_hash": "6130b80b7ae846135c7c9ced94a445d4",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/script.txt": {
+    "mtime": 1796041115.7038286,
+    "seen": 1797269904.2908077,
+    "ast_hash": "6fd8ca23919348bef1a6211b1a40142d",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/RESEARCH.md": {
+    "mtime": 1796041115.7214932,
+    "seen": 1797269904.2908096,
+    "ast_hash": "2e41480ab829067b7f2d397851824657",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/script.txt": {
+    "mtime": 1796041115.7598286,
+    "seen": 1797269904.2908108,
+    "ast_hash": "88827713db432051693c6e3d5e36a17e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/RESEARCH.md": {
+    "mtime": 1796040913.7838166,
+    "seen": 1797269904.2908123,
+    "ast_hash": "192a694e493c9183d64d13c9b59cdded",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/script.txt": {
+    "mtime": 1796040913.790401,
+    "seen": 1797269904.2908132,
+    "ast_hash": "50aa59fd5b2941df506eb0dcad18729b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/RESEARCH.md": {
+    "mtime": 1796041115.836335,
+    "seen": 1797269904.2908144,
+    "ast_hash": "8e794fceb1776b30c5d26154a5544bf5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/script.txt": {
+    "mtime": 1796041115.8678286,
+    "seen": 1797269904.2908158,
+    "ast_hash": "69f3716d25c3a83bed573aaf705aaeeb",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/RESEARCH.md": {
+    "mtime": 1796041115.878556,
+    "seen": 1797269904.290817,
+    "ast_hash": "d6aa2ffe4dca8c8bf3707d73700e80a9",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/script.txt": {
+    "mtime": 1796041115.9198287,
+    "seen": 1797269904.2908182,
+    "ast_hash": "a6684d5d8127c37e39fae38e21b58bf0",
+    "semantic_hash": ""
+  },
+  "episodes/winner/RESEARCH.md": {
+    "mtime": 1796040913.790401,
+    "seen": 1797269904.2908194,
+    "ast_hash": "cafb7e7a77dcd0bbcd99418bb3042c7a",
+    "semantic_hash": ""
+  },
+  "episodes/winner/script.txt": {
+    "mtime": 1796040913.8118167,
+    "seen": 1797269904.2908206,
+    "ast_hash": "f3c9ef17cefce5624a474a36a0f26e0c",
+    "semantic_hash": ""
+  },
+  "library/models/BUILD-LOG.txt": {
+    "mtime": 1796041115.9958286,
+    "seen": 1797269904.290826,
+    "ast_hash": "053ebdfef0e372577412a6a387a56819",
+    "semantic_hash": ""
+  },
+  "library/models/README.md": {
+    "mtime": 1796041116.0008407,
+    "seen": 1797269904.290827,
+    "ast_hash": "f6e939032e701227d1afeda0836a7a17",
+    "semantic_hash": ""
+  },
+  "library/previews/README.md": {
+    "mtime": 1796040913.842437,
+    "seen": 1797269904.2908282,
+    "ast_hash": "ce57a024be848920cec11fdaae10ddb6",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/SKILL.md": {
+    "mtime": 1796041116.0836222,
+    "seen": 1797269904.2908294,
+    "ast_hash": "aac106c6db27d12e0957a3025feb9846",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/references/engine-3d.md": {
+    "mtime": 1796041116.0837555,
+    "seen": 1797269904.2908306,
+    "ast_hash": "ea2853390ee5a642d2581b40894136a8",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/references/pitfalls.md": {
+    "mtime": 1796041116.0838192,
+    "seen": 1797269904.2908318,
+    "ast_hash": "116ed025928c54c8b504f604e6335663",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/references/sound-and-music.md": {
+    "mtime": 1796041116.0838192,
+    "seen": 1797269904.2908335,
+    "ast_hash": "32d5aa4e909caa3b57fe811356496283",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/references/style-rules.md": {
+    "mtime": 1796041116.0838192,
+    "seen": 1797269904.2908344,
+    "ast_hash": "e4b90b259e66417795ce5374d050ead4",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/templates/storyboard.html": {
+    "mtime": 1796041116.0840137,
+    "seen": 1797269904.2908356,
+    "ast_hash": "a8327ef70eaf0540ae0c02f4c684d0e8",
+    "semantic_hash": ""
+  },
+  "library/skills/motion-design/templates/template-3d.html": {
+    "mtime": 1796041116.0842805,
+    "seen": 1797269904.290837,
+    "ast_hash": "ea0f52506c187f86ed5b1780c26f498e",
+    "semantic_hash": ""
+  },
+  "brand/TheLittleEpic-banner-FINAL.png": {
+    "mtime": 1796040913.3558166,
+    "seen": 1797269904.2908442,
+    "ast_hash": "557e64e06e09423aae215faced19ef60",
+    "semantic_hash": ""
+  },
+  "brand/profile-logo.png": {
+    "mtime": 1796040913.3558166,
+    "seen": 1797269904.2908454,
+    "ast_hash": "c3919d0be099477f104ab882b053734f",
+    "semantic_hash": ""
+  },
+  "brand/profile-mascot.png": {
+    "mtime": 1796040913.3558166,
+    "seen": 1797269904.290846,
+    "ast_hash": "0d89818932b115108f671d1aba47b5ae",
+    "semantic_hash": ""
+  },
+  "brand/youtube-banner-mobile-preview.png": {
+    "mtime": 1796040913.3598166,
+    "seen": 1797269904.2908478,
+    "ast_hash": "56e0d27fb01f471a931f3139b0279034",
+    "semantic_hash": ""
+  },
+  "brand/youtube-banner.png": {
+    "mtime": 1796040913.3638167,
+    "seen": 1797269904.2908492,
+    "ast_hash": "557e64e06e09423aae215faced19ef60",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0040.jpg": {
+    "mtime": 1796041115.3838286,
+    "seen": 1797269904.2908683,
+    "ast_hash": "ecbb15e97ccc74f105f49518cb385dcd",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0150.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908697,
+    "ast_hash": "1b9833e600f6d55dd311afd91350db08",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0240.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908711,
+    "ast_hash": "49e8b470bcc22f9e5b0048d9e7c3cb17",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0330.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908726,
+    "ast_hash": "21668519fa28b559934327dc9ea2e359",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0420.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908735,
+    "ast_hash": "6c38c2d299e05cf10ec78ef885457b8b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0520.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908752,
+    "ast_hash": "707267551f1004f05b5bbdf5e2e53864",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0640.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908762,
+    "ast_hash": "0fca68434705a29989e242296c15ac31",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0720.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.290878,
+    "ast_hash": "48c4d6be1ea588ea5d78665617656744",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0800.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.290879,
+    "ast_hash": "f338143bc0e98e0e9800b307765aa9c8",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f0900.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908804,
+    "ast_hash": "1d43c4c49726cac0ea36c949a2454124",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1000.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908816,
+    "ast_hash": "8595176c1d93b0991df6264e9f2b90f5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1080.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908828,
+    "ast_hash": "bcf438f9080e2b252d1c49087ce32e48",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1180.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908843,
+    "ast_hash": "b7bc78026cb06e047f334a1e704def22",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1260.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908857,
+    "ast_hash": "a824b9e40fe00d6ee1cca10378b4c30d",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1330.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908869,
+    "ast_hash": "964ad7ad1ef16e551df1aa28849f067c",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1420.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908878,
+    "ast_hash": "93dfb954de66bf3e8b279c4471e2b63b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1500.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908893,
+    "ast_hash": "0e6d5a332b8117bc81cea22e0cecfbdd",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1580.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908905,
+    "ast_hash": "8fd6ae9a3b8c83d8e5c3a9ce89e7e9b1",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1660.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.290892,
+    "ast_hash": "ac91e979116a97abc7cb858a056418b5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1740.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908928,
+    "ast_hash": "833fb8d38d503948a09150865d93a68a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1820.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.290894,
+    "ast_hash": "e7eaf87e67c91f7f5f875b0ad7e8a12b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1900.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.290895,
+    "ast_hash": "1bab347dfd04dc8af3cdbb8b60649133",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f1980.jpg": {
+    "mtime": 1796041115.389546,
+    "seen": 1797269904.2908964,
+    "ast_hash": "fde11b2c87ccf63ab427f32266f81f9c",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f2060.jpg": {
+    "mtime": 1796041115.3918285,
+    "seen": 1797269904.2908974,
+    "ast_hash": "3f20d54d934f251d2c91b32971d83316",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/stills/f2122.jpg": {
+    "mtime": 1796041115.3918285,
+    "seen": 1797269904.2908983,
+    "ast_hash": "620b8581ff5f1f40d73d8eee529c0757",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0040.jpg": {
+    "mtime": 1796041115.4438286,
+    "seen": 1797269904.2909,
+    "ast_hash": "fe7af372ad8c15eb454ba96cacd3dfe4",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0120.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.290901,
+    "ast_hash": "148ba44261af272255c35ae648f89603",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0210.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909024,
+    "ast_hash": "2b5a585a785f12deede9b162d8f94d14",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0300.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909033,
+    "ast_hash": "b6ebf3ec2ea3642105fd6b4ef1cfa6c9",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0420.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909043,
+    "ast_hash": "9b8392d760cecb538a620056b75ee7e7",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0520.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909057,
+    "ast_hash": "447e53bafa637d8454272153b21ed27b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0620.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.290907,
+    "ast_hash": "7056b147927927d07a3a89a2f5db8d11",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0639.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909079,
+    "ast_hash": "8e95f1583eeda75b33f23bbfda9edda4",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0645.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909095,
+    "ast_hash": "6ed9003eebf31bd471ecf58faa4e76c2",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0700.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909107,
+    "ast_hash": "4f7bd00bb8e79e9f84549842be1de156",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0760.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909117,
+    "ast_hash": "2dbf7029d0798612e4a3bba8862b184e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0830.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909172,
+    "ast_hash": "88b59c76bf6f007126b84b65285852aa",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0843.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909198,
+    "ast_hash": "4e165a02bd6b8e6903432c31a07f9960",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0920.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909207,
+    "ast_hash": "64b21dca8b0591cf3b710c04635c1c09",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f0990.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909214,
+    "ast_hash": "aaca2741b39f8dda1c8e4320b531358b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1080.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909234,
+    "ast_hash": "27de0f414fafbf2ec4bf82013f6b7bfc",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1200.jpg": {
+    "mtime": 1796041115.450959,
+    "seen": 1797269904.2909243,
+    "ast_hash": "51a455165401cb7d0059f6c413fb3619",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1300.jpg": {
+    "mtime": 1796041115.4518287,
+    "seen": 1797269904.2909255,
+    "ast_hash": "3b7357a49b78cbd878443890e61eff5f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1400.jpg": {
+    "mtime": 1796041115.4518287,
+    "seen": 1797269904.290927,
+    "ast_hash": "f167f0e7a3da92468e88883d7a7acf62",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1540.jpg": {
+    "mtime": 1796041115.4518287,
+    "seen": 1797269904.290928,
+    "ast_hash": "d099cb626a56837abf3a8a4cd5492b86",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1572.jpg": {
+    "mtime": 1796041115.4518287,
+    "seen": 1797269904.2909293,
+    "ast_hash": "b4f34f16042f59317c87f5002d003672",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1650.jpg": {
+    "mtime": 1796041115.4518287,
+    "seen": 1797269904.2909307,
+    "ast_hash": "eeed1c5b9105e9ea38a9c0168834fb45",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1740.jpg": {
+    "mtime": 1796041115.4518287,
+    "seen": 1797269904.2909322,
+    "ast_hash": "cc10c1853bb1f07eef13debb9bbbc6ca",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1766.jpg": {
+    "mtime": 1796041115.4518287,
+    "seen": 1797269904.2909336,
+    "ast_hash": "ba95c20342131f8f6b27b853bc0fe4e1",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1840.jpg": {
+    "mtime": 1796041115.4558287,
+    "seen": 1797269904.2909355,
+    "ast_hash": "327e1088866340c401abf664c932a108",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1920.jpg": {
+    "mtime": 1796041115.4558287,
+    "seen": 1797269904.2909365,
+    "ast_hash": "2c56270ab76d6438db3d84ad6c8d10f0",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f1934.jpg": {
+    "mtime": 1796041115.4558287,
+    "seen": 1797269904.290938,
+    "ast_hash": "2a3e1edc00573bbbbfc80ef4e444cd58",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f2000.jpg": {
+    "mtime": 1796041115.4558287,
+    "seen": 1797269904.290939,
+    "ast_hash": "7f7b5cf5ad469bf4444b4adfb6b22c3f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f2110.jpg": {
+    "mtime": 1796041115.4558287,
+    "seen": 1797269904.2909408,
+    "ast_hash": "f61d1cdaeeded63cef7428865db2180e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f2200.jpg": {
+    "mtime": 1796041115.4558287,
+    "seen": 1797269904.290942,
+    "ast_hash": "2c3447dc441c2921f81c1ecd92a1b335",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f2300.jpg": {
+    "mtime": 1796041115.4558287,
+    "seen": 1797269904.290943,
+    "ast_hash": "cc34270b13688243a9a7e97d81950ad6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f2380.jpg": {
+    "mtime": 1796041115.4558287,
+    "seen": 1797269904.2909443,
+    "ast_hash": "bc6361518372081fa86f81aac300494b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f2400.jpg": {
+    "mtime": 1796041115.4558287,
+    "seen": 1797269904.2909458,
+    "ast_hash": "4aa450c54448b2d0078e8ac679fc5a52",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/stills/f2470.jpg": {
+    "mtime": 1796041115.4598286,
+    "seen": 1797269904.290947,
+    "ast_hash": "7812d6d4ace2e4c03181a9d8f2e7247c",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0000.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.2909482,
+    "ast_hash": "e974ca7bd9bdf088c27297d64ece8434",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0060.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.2909493,
+    "ast_hash": "dc3f40d1d0a8e18b26438a91d56c2bf0",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0150.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.2909513,
+    "ast_hash": "c667816ca345df142dd4903767d0a4c5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0230.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.2909524,
+    "ast_hash": "6e188acd11e9fb563f17e018dcc86ddc",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0300.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.2909544,
+    "ast_hash": "5b76b0619823d42018bedc37ea1740b0",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0400.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.2909555,
+    "ast_hash": "5d49d955f5ad3113c712860143992eb6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0460.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.290957,
+    "ast_hash": "315a23c2143f0811090e6efe4cda7b90",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0540.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.2909584,
+    "ast_hash": "0cc9010db92f5a7eaa38740a70125100",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0617.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.29096,
+    "ast_hash": "361908cc4d41720cda4a709d9d7f2450",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0660.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.2909613,
+    "ast_hash": "64578fb189cf286dbdbf56db9841ff33",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0701.jpg": {
+    "mtime": 1796041115.5118287,
+    "seen": 1797269904.2909625,
+    "ast_hash": "60a4b8167c47c554266bb011be456789",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0820.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.290964,
+    "ast_hash": "1ea2451794fd9a3c3c66370dad206f02",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f0937.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909648,
+    "ast_hash": "f401527227e24bea82ce010fb12f9b46",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1050.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909691,
+    "ast_hash": "84a7bfa9e0516fb71856618df4e9ee28",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1200.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909713,
+    "ast_hash": "0ccdaa08644335a875f5471bc33753b6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1350.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909727,
+    "ast_hash": "dbd1ab116b74b7c0d1879102960d70e2",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1480.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.290974,
+    "ast_hash": "c2f534df02bc9ffed7f45094cd40c6b9",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1535.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909756,
+    "ast_hash": "0baf771eed2e2ca0326e9b3f9180d974",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1650.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909768,
+    "ast_hash": "ca2aa019c8cf0c62cef0eadf49bcb2a7",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1740.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909782,
+    "ast_hash": "c3a050a3bcfe0bb79aaeeb44ed372e0a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1850.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909799,
+    "ast_hash": "54ad8b5ce6fd4efc6bedc9ad025b2dcd",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1950.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.290981,
+    "ast_hash": "32f64232f83f73f19fe3ba41ce9b8ef3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f1989.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909827,
+    "ast_hash": "77c4bdeececc607814e043bc5859c1f9",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f2100.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909837,
+    "ast_hash": "3d6beea06a8a5f743fcc66865338686a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f2189.jpg": {
+    "mtime": 1796041115.5158286,
+    "seen": 1797269904.2909849,
+    "ast_hash": "8dd564f7080042f71a8e9bf3bbbb366a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f2260.jpg": {
+    "mtime": 1796041115.5198286,
+    "seen": 1797269904.2909858,
+    "ast_hash": "09d5c3e0ce44f6a211e7b014846c9fdd",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f2420.jpg": {
+    "mtime": 1796041115.5198286,
+    "seen": 1797269904.290987,
+    "ast_hash": "a178d8ff194a946ca9f5dd2db33069e4",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/stills/f2600.jpg": {
+    "mtime": 1796041115.5198286,
+    "seen": 1797269904.2909877,
+    "ast_hash": "067023cbfd3613065ba230710f80fc76",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0140.jpg": {
+    "mtime": 1796041115.5838287,
+    "seen": 1797269904.2909896,
+    "ast_hash": "27f23e9aba49b5f0aa362b1c2656837f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0260.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2909904,
+    "ast_hash": "c616da8b403701494ff747e43518b9bb",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0302.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2909918,
+    "ast_hash": "e9edf8d894767e7e4cddd010db407834",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0350.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2909932,
+    "ast_hash": "cbf685671979d6899be1a5e08e701397",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0445.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.290995,
+    "ast_hash": "41b2f0ea7966715a05dda6ce98f9e5bc",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0520.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2909956,
+    "ast_hash": "bfd538e4ca03bfd95fb661bd494ddcaa",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0590.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2909973,
+    "ast_hash": "d384a3c69e6a25c83fe874238a598ca3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0660.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2909987,
+    "ast_hash": "22505847a84c2585423649cd776ef623",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0770.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2910004,
+    "ast_hash": "b64c5efdd07d49fe0f9c4703f45edd92",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0809.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.291002,
+    "ast_hash": "ce0b57b0ca94e74c9690b1522278d68e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0870.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2910037,
+    "ast_hash": "279f7a138df6fc71eca69557090b679e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f0980.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2910047,
+    "ast_hash": "a1d67a4b64367518dda7bc8fe62c8964",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1100.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2910063,
+    "ast_hash": "c2de9133a6ce9c15d148e194e757498c",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1160.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2910075,
+    "ast_hash": "9da99ed02d813acd130e744b4ccab6f2",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1230.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2910085,
+    "ast_hash": "ac04021a2a7935e49e8ef2436c250712",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1251.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2910094,
+    "ast_hash": "652a1e2bab68be6070fbe194e24454e1",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1310.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2910109,
+    "ast_hash": "dcc704c5db08eb2971d07ea933e4195c",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1395.jpg": {
+    "mtime": 1796041115.5891519,
+    "seen": 1797269904.2910116,
+    "ast_hash": "04df03fdd54a70e376b210237780c8b5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1500.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.291013,
+    "ast_hash": "16e0920fbb17070833d49a29c9e5e5b8",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1630.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.291014,
+    "ast_hash": "1a6f18002786260398f282040b466d1f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1663.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.2910151,
+    "ast_hash": "afb26701c0052cbf95d9b2c17fe0535c",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1675.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.2910163,
+    "ast_hash": "58775033d862e6f2624c9af35a3a47a1",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1760.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.2910175,
+    "ast_hash": "4dd3ac446f9de3fedb8efb7ae7b8bbc9",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1880.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.2910187,
+    "ast_hash": "1b70d89bdd2601c6c710633383cbb428",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f1940.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.29102,
+    "ast_hash": "8583ea7e6d0a608b8938f44ac5549e87",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f2080.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.291021,
+    "ast_hash": "a8cda622330eeccbdabd8610520a4aac",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f2160.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.2910223,
+    "ast_hash": "3bfd4bcce48e3dccd196880c68a8d2b6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f2210.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.2910233,
+    "ast_hash": "6c7a93716a1378be44248cf8a60ca7d6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f2290.jpg": {
+    "mtime": 1796041115.5918286,
+    "seen": 1797269904.291025,
+    "ast_hash": "f8220e977605826fb4a73299333749ef",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f2321.jpg": {
+    "mtime": 1796041115.5958288,
+    "seen": 1797269904.2910264,
+    "ast_hash": "9c8c9dcb2869a902a421085f79e95e86",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f2450.jpg": {
+    "mtime": 1796041115.5958288,
+    "seen": 1797269904.2910278,
+    "ast_hash": "23348afdca9c63ba9caec7d1bbf8b6e6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/stills/f2590.jpg": {
+    "mtime": 1796041115.5958288,
+    "seen": 1797269904.2910287,
+    "ast_hash": "79b9522cfb742f3c31d301f49364b127",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0000.jpg": {
+    "mtime": 1796041115.7038286,
+    "seen": 1797269904.2910297,
+    "ast_hash": "feb401621d0a6fac20a8689430142c62",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0060.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910316,
+    "ast_hash": "8f58887776598293d1e2c1b97ad6eb1d",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0210.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.291033,
+    "ast_hash": "0e070e919339f2e73e32f541a21bd863",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0300.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910342,
+    "ast_hash": "1aab67fa3a838af4f41dd12c74256742",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0345.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910361,
+    "ast_hash": "6cfb13480fa9bece7e2ff7d28d55f57b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0400.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910373,
+    "ast_hash": "15c6186b1924c2202cdecb43b697b8b6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0450.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.291039,
+    "ast_hash": "a2b614ca73bd8769322b415e307f98a5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0506.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910404,
+    "ast_hash": "b7243685413aa24e3f3be45e3d392136",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0512.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910423,
+    "ast_hash": "cd7b4cfed11ed8a83738013f33a88a48",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0560.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910435,
+    "ast_hash": "da8434f11c8d317aa1de695b8102bd84",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0700.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910447,
+    "ast_hash": "29f90c764961221800871910ac73b26b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0850.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910457,
+    "ast_hash": "24a0ff044ca86491c49e511ac26cf313",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f0950.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.291047,
+    "ast_hash": "752add94b0c31706fa43a596e5c85b85",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1040.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910483,
+    "ast_hash": "e19e9b20a1d23223d63b7b2b23fc7612",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1150.jpg": {
+    "mtime": 1796041115.7101805,
+    "seen": 1797269904.2910492,
+    "ast_hash": "3552e3b73ee3d3e9ca5f37a429dfa508",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1195.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.2910502,
+    "ast_hash": "9af5371218dbac0737d03058752dd0b3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1236.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.2910519,
+    "ast_hash": "daba7440d1785b6c7bc1ac9e568607cc",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1300.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.291053,
+    "ast_hash": "db10ea626382a22d46f4b70b90c45a01",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1450.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.2910542,
+    "ast_hash": "6d10b3bfca8478c523eedbcf490d9686",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1600.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.2910557,
+    "ast_hash": "9d0f1c7bd9cdf85a789b355d42882698",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1700.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.2910569,
+    "ast_hash": "374940a4737cf702135f19c58c4017ec",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1800.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.291058,
+    "ast_hash": "f38a31ac39a481cf2f5d77ff11e455fd",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1930.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.29106,
+    "ast_hash": "8d3d0f8d663747d411ee667635793334",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f1999.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.291061,
+    "ast_hash": "5b06820e0b22bae5e4d819802c7246ff",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f2050.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.291062,
+    "ast_hash": "66f1322019f439d8bcf9be220d43037a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f2150.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.2910633,
+    "ast_hash": "f88eaa87d983bb5be2528c30068edccf",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f2259.jpg": {
+    "mtime": 1796041115.7118287,
+    "seen": 1797269904.2910647,
+    "ast_hash": "4435170bd46faf12f1edb50ed90b6c79",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f2320.jpg": {
+    "mtime": 1796041115.7158287,
+    "seen": 1797269904.291066,
+    "ast_hash": "9e48b4fc6184f7aa5f89e9ad8f7e1515",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f2420.jpg": {
+    "mtime": 1796041115.7158287,
+    "seen": 1797269904.2910671,
+    "ast_hash": "f32a0e333873f65ce7eab58e17cd2373",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f2479.jpg": {
+    "mtime": 1796041115.7158287,
+    "seen": 1797269904.2910686,
+    "ast_hash": "23504dd907c27ed161b5a929664858fa",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/stills/f2560.jpg": {
+    "mtime": 1796041115.7158287,
+    "seen": 1797269904.29107,
+    "ast_hash": "ff66ebeac7424c7b5e2e10297c268641",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f0060.jpg": {
+    "mtime": 1796041115.7598286,
+    "seen": 1797269904.291071,
+    "ast_hash": "eb4f80aa0f62a24c05c9386c57bb5b42",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f0180.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910724,
+    "ast_hash": "13b4c2c864aed8db4d1e0723bbde1ba4",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f0262.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910736,
+    "ast_hash": "7b39b76f7151a46538a3a2b5a3f7be66",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f0420.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.291075,
+    "ast_hash": "0bb42b9a912ea506bfd337132c36cf70",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f0560.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910764,
+    "ast_hash": "ac986b8a19cd47ce4b05677c552a30a4",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f0760.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910776,
+    "ast_hash": "c6caf56b8139cbb1a2ad9c31b0d0022f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f0880.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910788,
+    "ast_hash": "eaaa0d46c4f95d512c23b66882303831",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1050.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910802,
+    "ast_hash": "847bab366c28333b524b6d388bcfc8f3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1180.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.291081,
+    "ast_hash": "45ca8657795616b44d04f185f266d9b6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1270.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910824,
+    "ast_hash": "96884ef6565e2ecf60b66580c3c25c08",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1340.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910836,
+    "ast_hash": "4736ead11977a318303764aa6b7e8931",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1474.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910848,
+    "ast_hash": "07c4f567e77c9ea51287f32c06e399e0",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1540.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910857,
+    "ast_hash": "f7f5461d19a4377f2da59e520fd8ef31",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1610.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.291087,
+    "ast_hash": "d23801c2b18c72a9dc87742c0a0e594f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1720.jpg": {
+    "mtime": 1796041115.7658472,
+    "seen": 1797269904.2910879,
+    "ast_hash": "2bdb0d67550ec3252e9b56bb882f52e0",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1780.jpg": {
+    "mtime": 1796041115.7678287,
+    "seen": 1797269904.291089,
+    "ast_hash": "7b349c255e712e581a29c84ef4c9dd62",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1870.jpg": {
+    "mtime": 1796041115.7678287,
+    "seen": 1797269904.2910903,
+    "ast_hash": "1a203f065a751c0b6e3fe05c16bdc3e8",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/stills/f1990.jpg": {
+    "mtime": 1796041115.7678287,
+    "seen": 1797269904.2910914,
+    "ast_hash": "4b207d3656aa6f7ad200ec24c84271a9",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0000.jpg": {
+    "mtime": 1796041115.8198287,
+    "seen": 1797269904.2910926,
+    "ast_hash": "9510f919030ce051f4aac540f80d27d1",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0050.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.291094,
+    "ast_hash": "7f584e45ad4a85c798123d0193f910ac",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0150.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.291095,
+    "ast_hash": "55e221d8c27a2b4081c73627ecb2b9ce",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0215.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2910957,
+    "ast_hash": "d19937aa89ced7a3e0ffb2fee4b742ea",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0300.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2910972,
+    "ast_hash": "56b40d4b2385db34321f38763ea56d4b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0390.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.291098,
+    "ast_hash": "ec8954ef09e8d965ca922737a3466c70",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0420.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2910993,
+    "ast_hash": "a801b1bb6fcf74c3851357a19809082f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0495.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911005,
+    "ast_hash": "edc727ae3c8369234a036c9da5dd28ae",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0515.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911017,
+    "ast_hash": "be4c822d93e921f138d67f6b454271c2",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0600.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911026,
+    "ast_hash": "25823e1b0c4d96314e7681481afba9ab",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0690.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.291104,
+    "ast_hash": "934c246c40e1f36f18a6631bf14df86d",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0760.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.291105,
+    "ast_hash": "cb487b10c27daddbc21f72dc2e369416",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0840.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911065,
+    "ast_hash": "282f58e0f30523de7e96d8412ac090eb",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0885.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.291108,
+    "ast_hash": "7065063ed85625676b9baa9b3ae6ea1f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0919.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.291109,
+    "ast_hash": "08c844f73f1949cdc7739df2d23da13b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0940.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911105,
+    "ast_hash": "fe50c6fc95271eb796752053cbb8acd4",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f0969.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.291112,
+    "ast_hash": "0280432f8c060911d249c33f7afc0ac3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1060.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911131,
+    "ast_hash": "f62bc54a8d69188782e3504a3d71240f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1160.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911146,
+    "ast_hash": "8fdf679c9fac8563fb18844d75a39108",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1250.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911158,
+    "ast_hash": "897a2c11ec6cc1a861f8811bc9bc826e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1400.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911167,
+    "ast_hash": "b8a062873bfe3be0d8b53607ec6eebf2",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1447.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.291118,
+    "ast_hash": "8a341306fc4df24ad81af8b2bedde35e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1520.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911189,
+    "ast_hash": "95bb10ad32bde43f7d6c07634e43dc0e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1630.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911198,
+    "ast_hash": "3b01ed5605010d05381c1471a9748a06",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1662.jpg": {
+    "mtime": 1796041115.8242004,
+    "seen": 1797269904.2911212,
+    "ast_hash": "c48a15f2104df5f697832031068fd009",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1750.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911224,
+    "ast_hash": "dfb2aade03e8e2cdb11eea3777d2c4bd",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1840.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911232,
+    "ast_hash": "7836c239e49d6e297ebcc5c5c48d28a2",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1869.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911246,
+    "ast_hash": "2e7f4c6bc87776453f3a5d6244afbcf3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f1950.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911253,
+    "ast_hash": "c12c2a327cfe3826c0d689d6e73273fd",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2040.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911267,
+    "ast_hash": "b6bbe90c1832fbeb5b4f753d62ac2561",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2150.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911282,
+    "ast_hash": "ca3c3af769814ae7d40877d9c40d96fa",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2330.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911294,
+    "ast_hash": "0a6c26bc78e56839e1a353eca29a3cdc",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2420.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911308,
+    "ast_hash": "d2c0b16a203672a7d9948d9c0d3333cb",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2460.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911325,
+    "ast_hash": "563444ed299bd60b70f6840ee47c1146",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2560.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911334,
+    "ast_hash": "9e57df4138d37465721df62b9fcd10d1",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2660.jpg": {
+    "mtime": 1796041115.8278286,
+    "seen": 1797269904.2911348,
+    "ast_hash": "1090d5ac3bd9e514960e946bfc01336a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2681.jpg": {
+    "mtime": 1796041115.8318286,
+    "seen": 1797269904.2911358,
+    "ast_hash": "df4e72bed1203026e10a6e8c0ffd807c",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2750.jpg": {
+    "mtime": 1796041115.8318286,
+    "seen": 1797269904.291137,
+    "ast_hash": "36524a3c48f89c93dcac9ee6d773ed21",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/stills/f2810.jpg": {
+    "mtime": 1796041115.8318286,
+    "seen": 1797269904.291138,
+    "ast_hash": "8e974a67eca37a32e107a5fc304abd10",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0020.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911396,
+    "ast_hash": "721955c1c686318a3c4c2daf485f3fd7",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0100.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911406,
+    "ast_hash": "e343f49f21eafcdda1455b9f058b90d2",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0180.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911417,
+    "ast_hash": "ada412c43e6626e35ea82c08561d1437",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0250.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911427,
+    "ast_hash": "34a73b16562a90b4979a1a1fc7344710",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0290.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911437,
+    "ast_hash": "efa3603eac444b03cade285fd8d155f6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0310.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911444,
+    "ast_hash": "e9ea0ae2134553709f1421254c301638",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0322.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911458,
+    "ast_hash": "878796c93bf4a3d7b9b3b39f3cf7cce1",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0360.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911465,
+    "ast_hash": "e5a8ef99079f423ca5264302cc0339c5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0470.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911477,
+    "ast_hash": "3f13d33bca6e79a719f127fea0f43463",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0560.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.2911491,
+    "ast_hash": "f4f0b375f6348ee616899ccdbc534705",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/stills/f0635.jpg": {
+    "mtime": 1796041115.8718286,
+    "seen": 1797269904.29115,
+    "ast_hash": "63ec5994502c6260b31e5de8a2116216",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0040.jpg": {
+    "mtime": 1796041115.9198287,
+    "seen": 1797269904.2911515,
+    "ast_hash": "e3e6eaf89dd48222eaa5efbde71dd4c5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0120.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911527,
+    "ast_hash": "f0027974fa4ae3ce034541f82d5eb3b6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0160.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911537,
+    "ast_hash": "634c3d24eadba4f71f8dda0116b478a6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0240.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911549,
+    "ast_hash": "46a2dd089d000779a631f2d90d1f2adb",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0268.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911634,
+    "ast_hash": "155d890eb2c3eabfb3ef9ee01fd7aa56",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0290.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911644,
+    "ast_hash": "7c013bfb707eece53d85934143ff9c98",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0400.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911654,
+    "ast_hash": "641cc22ad2ee65ce3da7fd2dc8c1f0c6",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0520.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911663,
+    "ast_hash": "6133ec1f96f58457c28e7c582f2e6c47",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0640.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911673,
+    "ast_hash": "a4943a0e22a55c247bd90b0bd2c3ae9b",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0700.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911682,
+    "ast_hash": "ebfb9996e5047ce4f48213e81f9398c1",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0800.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911692,
+    "ast_hash": "34c2558a54f631e2df96b5122f24ae3a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0853.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911701,
+    "ast_hash": "3726a80a9fc81e909d280bdfeb44fd43",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0880.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911713,
+    "ast_hash": "41395509077ceeab1af48dd82e78a833",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f0980.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911723,
+    "ast_hash": "798f391aaa249da5dcae5f52a120c056",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1040.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911737,
+    "ast_hash": "0f830208f55159d13e9d10946a891949",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1090.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911751,
+    "ast_hash": "ee98f8ce3f867addf2ee992b26144943",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1200.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.291176,
+    "ast_hash": "8ac716ba074b500c28ac746715821185",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1268.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911773,
+    "ast_hash": "4ff0a1c77025baeb753990971e2cf260",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1320.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911785,
+    "ast_hash": "41188f2a0f5c40d6e3700f5cf414325a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1450.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911794,
+    "ast_hash": "8c87f502540f59bcf71a3c1fccd7aa3e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1511.jpg": {
+    "mtime": 1796041115.9251623,
+    "seen": 1797269904.2911808,
+    "ast_hash": "b7e0b21e78854f0e3818c301b1824bc3",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1560.jpg": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2911818,
+    "ast_hash": "4690e7143e66c2f718fe87304bb0ade1",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1610.jpg": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.291183,
+    "ast_hash": "7ead1f4ddc32eceb91b656d899778d17",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1660.jpg": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2911844,
+    "ast_hash": "050d8f2a8f39d458c6f66fbcce941b8c",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1720.jpg": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2911856,
+    "ast_hash": "d7b32548f32e44c4373237b1ec405f10",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1760.jpg": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2911866,
+    "ast_hash": "f07a6c65c1eb60b91908b79f4c9a69ca",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1820.jpg": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2911878,
+    "ast_hash": "e6fa23357f15de0fde2267914c566b36",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f1930.jpg": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2911887,
+    "ast_hash": "a5f8ce0c4852bc3b5cbd692ede0d11bd",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f2050.jpg": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2911894,
+    "ast_hash": "542ce8521a361ddb629baf62f25b9ce9",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/stills/f2100.jpg": {
+    "mtime": 1796041115.9278288,
+    "seen": 1797269904.2911909,
+    "ast_hash": "f014fe250ee70e0647407ada83bb378e",
+    "semantic_hash": ""
+  },
+  "health/stills/caption_0045.jpg": {
+    "mtime": 1796041115.9318287,
+    "seen": 1797269904.2911918,
+    "ast_hash": "a652d4617052a5dcf3bc8442f7f6525c",
+    "semantic_hash": ""
+  },
+  "health/stills/skill_0100.jpg": {
+    "mtime": 1796041115.9318287,
+    "seen": 1797269904.291193,
+    "ast_hash": "e9ed923b64b1f6da28b92cb143106d44",
+    "semantic_hash": ""
+  },
+  "health/stills/skill_0900.jpg": {
+    "mtime": 1796041115.9318287,
+    "seen": 1797269904.291194,
+    "ast_hash": "eb9d18a7fed89feda10b3cf07ad7b425",
+    "semantic_hash": ""
+  },
+  "health/stills/skill_1500.jpg": {
+    "mtime": 1796041115.9318287,
+    "seen": 1797269904.291195,
+    "ast_hash": "6a17c08f635441bbce492d67a85fa9a4",
+    "semantic_hash": ""
+  },
+  "library/models/previews/acacia_tree.png": {
+    "mtime": 1796041116.0158286,
+    "seen": 1797269904.2911956,
+    "ast_hash": "0ddd54a9a89bfdb89ab7ed283b8be326",
+    "semantic_hash": ""
+  },
+  "library/models/previews/alligator.png": {
+    "mtime": 1796041116.0158286,
+    "seen": 1797269904.2911966,
+    "ast_hash": "cc7d3f1db691341bcc6f8ba7182ca934",
+    "semantic_hash": ""
+  },
+  "library/models/previews/arm_cast.png": {
+    "mtime": 1796041116.0158286,
+    "seen": 1797269904.291198,
+    "ast_hash": "ce96996560a523420d16c3d035b12dce",
+    "semantic_hash": ""
+  },
+  "library/models/previews/bank_counter.png": {
+    "mtime": 1796041116.0158286,
+    "seen": 1797269904.291199,
+    "ast_hash": "d47e14bf897148591aa44f0a330b49c5",
+    "semantic_hash": ""
+  },
+  "library/models/previews/beach_umbrella.png": {
+    "mtime": 1796041116.0158286,
+    "seen": 1797269904.2912,
+    "ast_hash": "67bfd4a369f9c35d458e67ff223df4f6",
+    "semantic_hash": ""
+  },
+  "library/models/previews/bed_1964.png": {
+    "mtime": 1796041116.0158286,
+    "seen": 1797269904.2912014,
+    "ast_hash": "6beea1a5b10170c2943a8a4516fedd9b",
+    "semantic_hash": ""
+  },
+  "library/models/previews/bed_modern.png": {
+    "mtime": 1796041116.0158286,
+    "seen": 1797269904.291202,
+    "ast_hash": "4a070fb83a8acc61197655bd33826b61",
+    "semantic_hash": ""
+  },
+  "library/models/previews/blood_bag_stand.png": {
+    "mtime": 1796041116.0158286,
+    "seen": 1797269904.291203,
+    "ast_hash": "286e6830dddc27d9136f1cd4d429fd7d",
+    "semantic_hash": ""
+  },
+  "library/models/previews/broom.png": {
+    "mtime": 1796041116.0198288,
+    "seen": 1797269904.2912045,
+    "ast_hash": "0410ab3599f5482dc44bfd336cc1dabf",
+    "semantic_hash": ""
+  },
+  "library/models/previews/buoy.png": {
+    "mtime": 1796041116.0198288,
+    "seen": 1797269904.2912056,
+    "ast_hash": "757e534a9a78037c269861180e37cdb3",
+    "semantic_hash": ""
+  },
+  "library/models/previews/burger.png": {
+    "mtime": 1796041116.0198288,
+    "seen": 1797269904.2912066,
+    "ast_hash": "e17ee0b259280331dd4836e4a995c04e",
+    "semantic_hash": ""
+  },
+  "library/models/previews/bus_stop.png": {
+    "mtime": 1796041116.0198288,
+    "seen": 1797269904.2912078,
+    "ast_hash": "433a63db1b96d907d3afda9c973e515d",
+    "semantic_hash": ""
+  },
+  "library/models/previews/cactus.png": {
+    "mtime": 1796041116.0198288,
+    "seen": 1797269904.2912087,
+    "ast_hash": "ae0866a6e14a016f287f53344038c1eb",
+    "semantic_hash": ""
+  },
+  "library/models/previews/car_seat.png": {
+    "mtime": 1796041116.0198288,
+    "seen": 1797269904.2912097,
+    "ast_hash": "fbdd9614fceb5e505da604ad64383f84",
+    "semantic_hash": ""
+  },
+  "library/models/previews/cash_bill.png": {
+    "mtime": 1796041116.0198288,
+    "seen": 1797269904.2912104,
+    "ast_hash": "7eaa32aea1ec001393d0a7d0490fb5c0",
+    "semantic_hash": ""
+  },
+  "library/models/previews/cash_brick.png": {
+    "mtime": 1796041116.0238287,
+    "seen": 1797269904.2912118,
+    "ast_hash": "e5290dbb72fdeb09d77bba0a0e2ab353",
+    "semantic_hash": ""
+  },
+  "library/models/previews/chips_bag.png": {
+    "mtime": 1796041116.0238287,
+    "seen": 1797269904.2912128,
+    "ast_hash": "af71ef7954dfab88709877e092708780",
+    "semantic_hash": ""
+  },
+  "library/models/previews/city_block.png": {
+    "mtime": 1796041116.0238287,
+    "seen": 1797269904.2912138,
+    "ast_hash": "6140e14956308bf1657022f0c68394f2",
+    "semantic_hash": ""
+  },
+  "library/models/previews/city_bus.png": {
+    "mtime": 1796041116.0238287,
+    "seen": 1797269904.2912147,
+    "ast_hash": "90efc826405644144da2264193c26baa",
+    "semantic_hash": ""
+  },
+  "library/models/previews/cloud_puff.png": {
+    "mtime": 1796041116.0238287,
+    "seen": 1797269904.291216,
+    "ast_hash": "3dfd3fc58dc90873ef073c0b35853360",
+    "semantic_hash": ""
+  },
+  "library/models/previews/couch.png": {
+    "mtime": 1796041116.0238287,
+    "seen": 1797269904.2912169,
+    "ast_hash": "90ef8dae28f7a1de0187459d9361471a",
+    "semantic_hash": ""
+  },
+  "library/models/previews/crash_dummy.png": {
+    "mtime": 1796041116.0238287,
+    "seen": 1797269904.2912178,
+    "ast_hash": "44dbec1af70fc04d277b3ba6c5e44094",
+    "semantic_hash": ""
+  },
+  "library/models/previews/cyan_coupe.png": {
+    "mtime": 1796041116.0238287,
+    "seen": 1797269904.291219,
+    "ast_hash": "d6238a6a4e72410497d80119742c501b",
+    "semantic_hash": ""
+  },
+  "library/models/previews/deco_hotel_mint.png": {
+    "mtime": 1796041116.0238287,
+    "seen": 1797269904.2912197,
+    "ast_hash": "f861ccfa5d6b8d463b63c882c5e9b412",
+    "semantic_hash": ""
+  },
+  "library/models/previews/deco_hotel_pink.png": {
+    "mtime": 1796041116.0278287,
+    "seen": 1797269904.2912207,
+    "ast_hash": "1de1eccc89e73d8ff421367498aee3c4",
+    "semantic_hash": ""
+  },
+  "library/models/previews/desert_mesa.png": {
+    "mtime": 1796041116.0278287,
+    "seen": 1797269904.2912219,
+    "ast_hash": "7a71c1619340954a0eb9dc553835584b",
+    "semantic_hash": ""
+  },
+  "library/models/previews/desk_clock.png": {
+    "mtime": 1796041116.0278287,
+    "seen": 1797269904.291223,
+    "ast_hash": "1ff94d7485a567f7deb170bf6dbee012",
+    "semantic_hash": ""
+  },
+  "library/models/previews/donation_chair.png": {
+    "mtime": 1796041116.0278287,
+    "seen": 1797269904.291224,
+    "ast_hash": "c7420b7e25247ffac9f15232623004ef",
+    "semantic_hash": ""
+  },
+  "library/models/previews/duffel_bag.png": {
+    "mtime": 1796041116.0278287,
+    "seen": 1797269904.2912254,
+    "ast_hash": "5becc3a45e90eb6a9b06f4820f6a233c",
+    "semantic_hash": ""
+  },
+  "library/models/previews/flat_tv.png": {
+    "mtime": 1796041116.0278287,
+    "seen": 1797269904.2912264,
+    "ast_hash": "c524fad2528666a95603e6b4ebfb78dc",
+    "semantic_hash": ""
+  },
+  "library/models/previews/game_controller.png": {
+    "mtime": 1796041116.0278287,
+    "seen": 1797269904.2912273,
+    "ast_hash": "048a246c86d63f21a0c9b0f02e33d254",
+    "semantic_hash": ""
+  },
+  "library/models/previews/golf_flag.png": {
+    "mtime": 1796041116.0278287,
+    "seen": 1797269904.2912285,
+    "ast_hash": "32e2bc5e98acf13841d95c92336945ff",
+    "semantic_hash": ""
+  },
+  "library/models/previews/hospital_bed.png": {
+    "mtime": 1796041116.0318286,
+    "seen": 1797269904.2912297,
+    "ast_hash": "4216143d068ae8854567ec432877ce05",
+    "semantic_hash": ""
+  },
+  "library/models/previews/ice_floe.png": {
+    "mtime": 1796041116.0318286,
+    "seen": 1797269904.2912304,
+    "ast_hash": "ae3d80e50faa3dd58d4d71c09331c45f",
+    "semantic_hash": ""
+  },
+  "library/models/previews/iguana.png": {
+    "mtime": 1796041116.0318286,
+    "seen": 1797269904.2912314,
+    "ast_hash": "119bf44931cec3e10ef918314102b0bc",
+    "semantic_hash": ""
+  },
+  "library/models/previews/kitchen_counter.png": {
+    "mtime": 1796041116.0318286,
+    "seen": 1797269904.2912326,
+    "ast_hash": "c6c7263f31e73c37129b471ae0323913",
+    "semantic_hash": ""
+  },
+  "library/models/previews/kitchen_scale.png": {
+    "mtime": 1796041116.0318286,
+    "seen": 1797269904.2912338,
+    "ast_hash": "66d37a962069d67e107971efa8d41f1c",
+    "semantic_hash": ""
+  },
+  "library/models/previews/life_jacket.png": {
+    "mtime": 1796041116.0318286,
+    "seen": 1797269904.2912345,
+    "ast_hash": "1f04c855d3c57da0ecb7e4f8a382cc7e",
+    "semantic_hash": ""
+  },
+  "library/models/previews/life_ring_post.png": {
+    "mtime": 1796041116.0318286,
+    "seen": 1797269904.2912357,
+    "ast_hash": "671d524d4693a5992006a6ab458b1347",
+    "semantic_hash": ""
+  },
+  "library/models/previews/lifeguard_chair.png": {
+    "mtime": 1796041116.0318286,
+    "seen": 1797269904.2912366,
+    "ast_hash": "89aa2fc0b56cf306f9b7e638ac2b682a",
+    "semantic_hash": ""
+  },
+  "library/models/previews/manatee.png": {
+    "mtime": 1796041116.0358286,
+    "seen": 1797269904.2912378,
+    "ast_hash": "7c0ef89be124d5816c4d69b284d7ae11",
+    "semantic_hash": ""
+  },
+  "library/models/previews/map_pin.png": {
+    "mtime": 1796041116.0358286,
+    "seen": 1797269904.2912385,
+    "ast_hash": "c69689bd565e33d043686cbea070045f",
+    "semantic_hash": ""
+  },
+  "library/models/previews/mic_stand.png": {
+    "mtime": 1796041116.0358286,
+    "seen": 1797269904.29124,
+    "ast_hash": "774d2235d7be60377c87b5dfb0ffa1f7",
+    "semantic_hash": ""
+  },
+  "library/models/previews/office_desk.png": {
+    "mtime": 1796041116.0358286,
+    "seen": 1797269904.291241,
+    "ast_hash": "fa63e48db3a9505b2813af7eaafa8b0b",
+    "semantic_hash": ""
+  },
+  "library/models/previews/palm_tree.png": {
+    "mtime": 1796041116.0358286,
+    "seen": 1797269904.291242,
+    "ast_hash": "e69f9e4a0976e68e0aedd6d4370f3e83",
+    "semantic_hash": ""
+  },
+  "library/models/previews/palm_tree_day.png": {
+    "mtime": 1796041116.0358286,
+    "seen": 1797269904.291243,
+    "ast_hash": "fc9b6f9f6d54f4e2c0f6e696b52551a9",
+    "semantic_hash": ""
+  },
+  "library/models/previews/parachute.png": {
+    "mtime": 1796041116.0358286,
+    "seen": 1797269904.2912443,
+    "ast_hash": "83dbbe33a6083a93d6ff2b66065610d2",
+    "semantic_hash": ""
+  },
+  "library/models/previews/picnic_table.png": {
+    "mtime": 1796041116.0358286,
+    "seen": 1797269904.2912452,
+    "ast_hash": "f186f75da4e8213db15ccdb460f69f1d",
+    "semantic_hash": ""
+  },
+  "library/models/previews/pier.png": {
+    "mtime": 1796041116.0398288,
+    "seen": 1797269904.2912464,
+    "ast_hash": "9865f8b6c86f48ea8b117954778f3e46",
+    "semantic_hash": ""
+  },
+  "library/models/previews/pizza_box.png": {
+    "mtime": 1796041116.0398288,
+    "seen": 1797269904.2912476,
+    "ast_hash": "f4a85749f11030cb5cf2bd8b7f848810",
+    "semantic_hash": ""
+  },
+  "library/models/previews/plaster.png": {
+    "mtime": 1796041116.0398288,
+    "seen": 1797269904.2912483,
+    "ast_hash": "54d6df4e7b38bc8d91a0274b53f90538",
+    "semantic_hash": ""
+  },
+  "library/models/previews/pool_ladder.png": {
+    "mtime": 1796041116.0398288,
+    "seen": 1797269904.2912498,
+    "ast_hash": "a4933747836f8a1b6ca29f656787530b",
+    "semantic_hash": ""
+  },
+  "library/models/previews/potato_sack.png": {
+    "mtime": 1796041116.0398288,
+    "seen": 1797269904.2912507,
+    "ast_hash": "85869cf0a8994fa8fe60fbb08b474f6b",
+    "semantic_hash": ""
+  },
+  "library/models/previews/power_plant.png": {
+    "mtime": 1796041116.0398288,
+    "seen": 1797269904.2912517,
+    "ast_hash": "0b88afdacb3a462d667023526467baff",
+    "semantic_hash": ""
+  },
+  "library/models/previews/radio_1964.png": {
+    "mtime": 1796041116.0398288,
+    "seen": 1797269904.2912529,
+    "ast_hash": "59ce3d97c2f83e2a16283909867f1180",
+    "semantic_hash": ""
+  },
+  "library/models/previews/school_building.png": {
+    "mtime": 1796041116.0398288,
+    "seen": 1797269904.2912538,
+    "ast_hash": "52a1571bbcda655fb2b35502a645c2a3",
+    "semantic_hash": ""
+  },
+  "library/models/previews/side_table.png": {
+    "mtime": 1796041116.0438287,
+    "seen": 1797269904.2912548,
+    "ast_hash": "b84074440f7c9eea0d6b83222b5ba4b8",
+    "semantic_hash": ""
+  },
+  "library/models/previews/skyscraper_roof.png": {
+    "mtime": 1796041116.0438287,
+    "seen": 1797269904.2912557,
+    "ast_hash": "06612914e1cf23d54cf9790d1c7f9ccd",
+    "semantic_hash": ""
+  },
+  "library/models/previews/small_bird.png": {
+    "mtime": 1796041116.0438287,
+    "seen": 1797269904.291257,
+    "ast_hash": "13da6fd436decc298843d03491469f27",
+    "semantic_hash": ""
+  },
+  "library/models/previews/smartphone.png": {
+    "mtime": 1796041116.0438287,
+    "seen": 1797269904.2912583,
+    "ast_hash": "2e1925ff89b3a954e5169edeb4f5ccfc",
+    "semantic_hash": ""
+  },
+  "library/models/previews/snowman.png": {
+    "mtime": 1796041116.0438287,
+    "seen": 1797269904.2912598,
+    "ast_hash": "ca8e25dd2771aa377b95fd43a629b9f9",
+    "semantic_hash": ""
+  },
+  "library/models/previews/soda_can.png": {
+    "mtime": 1796041116.0438287,
+    "seen": 1797269904.2912607,
+    "ast_hash": "199eab8162fc37d2dcf756fa18185ef9",
+    "semantic_hash": ""
+  },
+  "library/models/previews/speed_sign_30.png": {
+    "mtime": 1796041116.0438287,
+    "seen": 1797269904.2912621,
+    "ast_hash": "ec0295de91f5ffbbaeef91eae366eab3",
+    "semantic_hash": ""
+  },
+  "library/models/previews/sports_car.png": {
+    "mtime": 1796041116.0478287,
+    "seen": 1797269904.2912636,
+    "ast_hash": "e5aeea3b20b210158331fe73be3887cd",
+    "semantic_hash": ""
+  },
+  "library/models/previews/stairwell.png": {
+    "mtime": 1796041116.0478287,
+    "seen": 1797269904.2912645,
+    "ast_hash": "49e6d15bce7f4cf48e0070320725629e",
+    "semantic_hash": ""
+  },
+  "library/models/previews/stone_column.png": {
+    "mtime": 1796041116.0478287,
+    "seen": 1797269904.2912657,
+    "ast_hash": "03e7395a3ca297484f2b1af8cb22966d",
+    "semantic_hash": ""
+  },
+  "library/models/previews/stopwatch.png": {
+    "mtime": 1796041116.0478287,
+    "seen": 1797269904.291267,
+    "ast_hash": "f03d1bf518c8df4e079a4021b31a98f7",
+    "semantic_hash": ""
+  },
+  "library/models/previews/store_shelf.png": {
+    "mtime": 1796041116.0478287,
+    "seen": 1797269904.2912679,
+    "ast_hash": "729e063dd872bd77faa7ee6614988ea1",
+    "semantic_hash": ""
+  },
+  "library/models/previews/suitcase.png": {
+    "mtime": 1796041116.0478287,
+    "seen": 1797269904.291269,
+    "ast_hash": "d1a0a67f8847ef9595ea57e1fa519d3e",
+    "semantic_hash": ""
+  },
+  "library/models/previews/swim_ring.png": {
+    "mtime": 1796041116.0478287,
+    "seen": 1797269904.2912703,
+    "ast_hash": "27136f6e4d1cac4d360f1d6fadf9454d",
+    "semantic_hash": ""
+  },
+  "library/models/previews/temple_colonnade.png": {
+    "mtime": 1796041116.0478287,
+    "seen": 1797269904.2912712,
+    "ast_hash": "7ecdadf4ed388fa174ee0cc475a9f082",
+    "semantic_hash": ""
+  },
+  "library/models/previews/toy_car.png": {
+    "mtime": 1796041116.0518286,
+    "seen": 1797269904.2912722,
+    "ast_hash": "e48ae13229b310e188af4ae14ddf7553",
+    "semantic_hash": ""
+  },
+  "library/models/previews/tv_1964.png": {
+    "mtime": 1796041116.0518286,
+    "seen": 1797269904.291273,
+    "ast_hash": "b9fe7d575cf35d8f1fa2a0764935ae32",
+    "semantic_hash": ""
+  },
+  "library/models/previews/window_frame.png": {
+    "mtime": 1796041116.0518286,
+    "seen": 1797269904.2912743,
+    "ast_hash": "3e60b49f1ecb48e11fc58494269454c9",
+    "semantic_hash": ""
+  },
+  "library/models/previews/xray_lightbox.png": {
+    "mtime": 1796041116.0518286,
+    "seen": 1797269904.2912753,
+    "ast_hash": "429d81521d0197e89752b3f13580aed1",
+    "semantic_hash": ""
+  },
+  "library/previews/army/gym.png": {
+    "mtime": 1796040913.844595,
+    "seen": 1797269904.2912765,
+    "ast_hash": "b1dd0a9359ed18412bc85d1e07f429a9",
+    "semantic_hash": ""
+  },
+  "library/previews/army/office.png": {
+    "mtime": 1796040913.8458602,
+    "seen": 1797269904.291278,
+    "ast_hash": "9dfa4d0c7d290ae228727dfa37dace14",
+    "semantic_hash": ""
+  },
+  "library/previews/army/park0.png": {
+    "mtime": 1796040913.8458602,
+    "seen": 1797269904.2912788,
+    "ast_hash": "3e300995aa7d04ef26827a539a37a305",
+    "semantic_hash": ""
+  },
+  "library/previews/army/props.png": {
+    "mtime": 1796040913.8458602,
+    "seen": 1797269904.2912798,
+    "ast_hash": "5d87eabd12437fcfa08e67a64e93dbaa",
+    "semantic_hash": ""
+  },
+  "library/previews/cast.jpg": {
+    "mtime": 1796040913.8458602,
+    "seen": 1797269904.291281,
+    "ast_hash": "ee019b5c542aab2bb893af5175cd54ae",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/ant-kitchen.jpg": {
+    "mtime": 1796040913.8458602,
+    "seen": 1797269904.2912822,
+    "ast_hash": "3c34bb6e63175a9aa6f491c4a249926c",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/coin-flip.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.2912831,
+    "ast_hash": "d68e6c868309203b968a401b2f3f320a",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/first-offer.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.2912843,
+    "ast_hash": "c40cd28ae9a9299555c30bafa522471b",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/goalkeeper-still.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.2912853,
+    "ast_hash": "6e2ef89db85c8194f5887bf3c5f6d7af",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/lift-button.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.2912862,
+    "ast_hash": "6e2d2ddb3c4c3681642aded36b22613b",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/pole.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.291287,
+    "ast_hash": "92a3aa3172016f793215937af16b5565",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/silent.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.2912881,
+    "ast_hash": "0db7d251d0620a07d3ab6c6c1b51cda5",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/slow-queue.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.291289,
+    "ast_hash": "1a49c496215f10611c9d9f077d17416f",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/tickle.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.29129,
+    "ast_hash": "445d39421a6aba402b1657f16c376b98",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/toast.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.291291,
+    "ast_hash": "119d1b942609e10db20dfa1afdf3ec02",
+    "semantic_hash": ""
+  },
+  "library/previews/sets/winner.jpg": {
+    "mtime": 1796040913.850028,
+    "seen": 1797269904.2912922,
+    "ast_hash": "ebe16360604c734099e1ea2a7d5e358e",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/characters.png": {
+    "mtime": 1796040913.8537264,
+    "seen": 1797269904.2912931,
+    "ast_hash": "77e0bfc79d67ab35f740fbc123b6f903",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/kit.png": {
+    "mtime": 1796040913.8537264,
+    "seen": 1797269904.2912946,
+    "ast_hash": "8e304d9ca98c4bb988a23340bf1a94ab",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-eclipse-2027-stick3d.png": {
+    "mtime": 1796041116.0638287,
+    "seen": 1797269904.2912955,
+    "ast_hash": "b4bebef8d282ccdb1b19f73dd44ee454",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-gta-breath-stick3d.png": {
+    "mtime": 1796041116.0678287,
+    "seen": 1797269904.2912965,
+    "ast_hash": "21a30b509698a88854541043665280b2",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-gta-healing-stick3d.png": {
+    "mtime": 1796041116.0678287,
+    "seen": 1797269904.2912974,
+    "ast_hash": "2aa5a5a2bf542f505fa7e7f46e728efc",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-gta-leonida-stick3d.png": {
+    "mtime": 1796041116.0678287,
+    "seen": 1797269904.2912984,
+    "ast_hash": "526f832fdcc02b1f39afe8173db092f3",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-gta-money-stick3d.png": {
+    "mtime": 1796041116.0718286,
+    "seen": 1797269904.2912993,
+    "ast_hash": "b27ee6bf78ab5f29e4903626029d8142",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-gta-nosleep-stick3d.png": {
+    "mtime": 1796041116.0718286,
+    "seen": 1797269904.2913003,
+    "ast_hash": "7c10ba2abd64b577ae7d8fe7bbcdcb05",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-gta-npc-stick3d.png": {
+    "mtime": 1796041116.0718286,
+    "seen": 1797269904.291301,
+    "ast_hash": "ec5097559ea2c8b0358b55d54369e51c",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-gta-physics-stick3d.png": {
+    "mtime": 1796041116.0758288,
+    "seen": 1797269904.2913027,
+    "ast_hash": "c4998070a986efbca2068213b4d9c39c",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-gta-respawn-stick3d.png": {
+    "mtime": 1796041116.0758288,
+    "seen": 1797269904.2913036,
+    "ast_hash": "a81c510ea6cb5cad154f999b2bdb8509",
+    "semantic_hash": ""
+  },
+  "library/previews/whatif/wi-gta-snow-stick3d.png": {
+    "mtime": 1796041116.0798287,
+    "seen": 1797269904.2913043,
+    "ast_hash": "bd2d6417578680f69f1ba0e049b9e0f6",
+    "semantic_hash": ""
+  },
+  "episodes/coin-flip/preview.mp4": {
+    "mtime": 1796040913.4118166,
+    "seen": 1797269904.291307,
+    "ast_hash": "a1108655f4af604d4f96334fcff98cd0",
+    "semantic_hash": ""
+  },
+  "episodes/first-offer/preview.mp4": {
+    "mtime": 1796040913.4438167,
+    "seen": 1797269904.291308,
+    "ast_hash": "64fea48b3ff9d7661084a2867f1f88e1",
+    "semantic_hash": ""
+  },
+  "episodes/gta-army/preview.mp4": {
+    "mtime": 1796040913.4918168,
+    "seen": 1797269904.2913103,
+    "ast_hash": "5f2e1dce23bfe71d286f105c19d92196",
+    "semantic_hash": ""
+  },
+  "episodes/gta-radio/preview.mp4": {
+    "mtime": 1796040913.5158167,
+    "seen": 1797269904.2913115,
+    "ast_hash": "57561bc4b8b1dad83d83e81bbfe2bfb8",
+    "semantic_hash": ""
+  },
+  "episodes/gta-redlight/preview.mp4": {
+    "mtime": 1796040913.5398166,
+    "seen": 1797269904.2913127,
+    "ast_hash": "befdeef80c8f32c08eefe275da186d76",
+    "semantic_hash": ""
+  },
+  "episodes/gta-ufo/preview.mp4": {
+    "mtime": 1796040913.5558167,
+    "seen": 1797269904.2913134,
+    "ast_hash": "e7162a890b80184672b14f7546acdad9",
+    "semantic_hash": ""
+  },
+  "episodes/lift-button/preview.mp4": {
+    "mtime": 1796040913.5758166,
+    "seen": 1797269904.2913144,
+    "ast_hash": "7454af152bbd9af86a46720a87919422",
+    "semantic_hash": ""
+  },
+  "episodes/pole/preview.mp4": {
+    "mtime": 1796040913.6118166,
+    "seen": 1797269904.2913153,
+    "ast_hash": "edc51cafdaa428bae8fe06e26d902f81",
+    "semantic_hash": ""
+  },
+  "episodes/silent/preview.mp4": {
+    "mtime": 1796040913.6318166,
+    "seen": 1797269904.2913163,
+    "ast_hash": "999b79da4ec309cb5de0f6e9f195ce1d",
+    "semantic_hash": ""
+  },
+  "episodes/slow-queue/preview.mp4": {
+    "mtime": 1796040913.6798167,
+    "seen": 1797269904.2913172,
+    "ast_hash": "a83eda87e245ec5f77b6f33e8b3d729a",
+    "semantic_hash": ""
+  },
+  "episodes/tickle/preview.mp4": {
+    "mtime": 1796040913.7118165,
+    "seen": 1797269904.2913184,
+    "ast_hash": "4aa52a08916015008b20be1b7edd2dce",
+    "semantic_hash": ""
+  },
+  "episodes/toast/preview.mp4": {
+    "mtime": 1796040913.7398167,
+    "seen": 1797269904.2913196,
+    "ast_hash": "4e963b393afed59ffd5cfff52d1cec7f",
+    "semantic_hash": ""
+  },
+  "episodes/wi-eclipse-2027/preview.mp4": {
+    "mtime": 1796041115.3838286,
+    "seen": 1797269904.2913203,
+    "ast_hash": "a2556622a925eca0b4fcb478b4e705ed",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-breath/preview.mp4": {
+    "mtime": 1796041115.4438286,
+    "seen": 1797269904.291322,
+    "ast_hash": "8f41e8c644669544f2ef344e00a6d1bc",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-healing/preview.mp4": {
+    "mtime": 1796041115.5078287,
+    "seen": 1797269904.291323,
+    "ast_hash": "41c9efa8163989f02e27b49e6acc73e5",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-leonida/preview.mp4": {
+    "mtime": 1796041115.5838287,
+    "seen": 1797269904.2913241,
+    "ast_hash": "df3592cc9704f4b0a10b83c436561706",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-money/preview.mp4": {
+    "mtime": 1796041115.6518288,
+    "seen": 1797269904.291325,
+    "ast_hash": "e457b4be0f0dd3df57c101057cb8151a",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-nosleep/preview.mp4": {
+    "mtime": 1796041115.7038286,
+    "seen": 1797269904.2913265,
+    "ast_hash": "25e5b7b3f748e1a2c4771bb9d212eaeb",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-npc/preview.mp4": {
+    "mtime": 1796041115.7598286,
+    "seen": 1797269904.2913275,
+    "ast_hash": "f1e2739c3cfa95da57d4c2c668910e5e",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-physics/preview.mp4": {
+    "mtime": 1796041115.8198287,
+    "seen": 1797269904.2913287,
+    "ast_hash": "95d717835d0048a549a9a8d01d59bb95",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-respawn/preview.mp4": {
+    "mtime": 1796041115.8678286,
+    "seen": 1797269904.2913299,
+    "ast_hash": "f582d07f5322960fbc006e17bc7bdd96",
+    "semantic_hash": ""
+  },
+  "episodes/wi-gta-snow/preview.mp4": {
+    "mtime": 1796041115.9198287,
+    "seen": 1797269904.291331,
+    "ast_hash": "330c38d59e9616032c56bae4b349824f",
+    "semantic_hash": ""
+  },
+  "episodes/winner/preview.mp4": {
+    "mtime": 1796040913.8118167,
+    "seen": 1797269904.291332,
+    "ast_hash": "5e92fe684a18dc6aab406eabec08e356",
+    "semantic_hash": ""
+  },
+  "health/voice/compare/1_kokoro_am_liam.mp3": {
+    "mtime": 1796041115.9318287,
+    "seen": 1797269904.2913334,
+    "ast_hash": "5840d88ae5997782de3322c7cd5bbbec",
+    "semantic_hash": ""
+  },
+  "health/voice/compare/2_chatterbox.mp3": {
+    "mtime": 1796041115.9378846,
+    "seen": 1797269904.2913344,
+    "ast_hash": "1a6d0d87ea6cdbeb490eafb1e6060e2d",
+    "semantic_hash": ""
+  },
+  "health/voice/compare/3_chatterbox_turbo.mp3": {
+    "mtime": 1796041115.9378846,
+    "seen": 1797269904.2913353,
+    "ast_hash": "03d5fa61af0b26c8da82e7d09ed3eb15",
+    "semantic_hash": ""
+  },
+  "health/voice/compare/4_kitten_expr-voice-2-m.mp3": {
+    "mtime": 1796041115.9378846,
+    "seen": 1797269904.291337,
+    "ast_hash": "8efb93aa93ca7740f4acd47222e0f9ce",
+    "semantic_hash": ""
+  },
+  "health/voice/compare/4_kitten_expr-voice-3-m.mp3": {
+    "mtime": 1796041115.9398286,
+    "seen": 1797269904.291338,
+    "ast_hash": "78dddd0d1cd483297b29e3bcf00b53d9",
+    "semantic_hash": ""
+  },
+  "health/voice/compare/4_kitten_expr-voice-4-m.mp3": {
+    "mtime": 1796041115.9398286,
+    "seen": 1797269904.291339,
+    "ast_hash": "17fc8c3172c482add6bbf3591de0f560",
+    "semantic_hash": ""
+  },
+  "health/voice/gemini/Algieba.mp3": {
+    "mtime": 1796041115.9438286,
+    "seen": 1797269904.2913399,
+    "ast_hash": "38713ede921bc81a1d09369b35b518bc",
+    "semantic_hash": ""
+  },
+  "health/voice/gemini/Charon.mp3": {
+    "mtime": 1796041115.9478288,
+    "seen": 1797269904.2913408,
+    "ast_hash": "3b6ecc2e9130e4a8a20b6fde41c39c1a",
+    "semantic_hash": ""
+  },
+  "health/voice/gemini/Iapetus.mp3": {
+    "mtime": 1796041115.9478288,
+    "seen": 1797269904.2913418,
+    "ast_hash": "2dc4b669995319eed752b3f3e68f457e",
+    "semantic_hash": ""
+  },
+  "health/voice/gemini/Orus.mp3": {
+    "mtime": 1796041115.9518287,
+    "seen": 1797269904.2913427,
+    "ast_hash": "abc0f0f022179f66d500a072619d26f8",
+    "semantic_hash": ""
+  },
+  "health/voice/gemini/Puck.mp3": {
+    "mtime": 1796041115.9518287,
+    "seen": 1797269904.2913437,
+    "ast_hash": "dcc8692a8e5fc68afdd1a6751cc9d093",
+    "semantic_hash": ""
+  },
+  "health/voice/gemini/Sadaltager.mp3": {
+    "mtime": 1796041115.9558287,
+    "seen": 1797269904.2913446,
+    "ast_hash": "bae84bdf9ef4967070bb9994f3332df0",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/am_adam.mp3": {
+    "mtime": 1796041115.9838288,
+    "seen": 1797269904.2913542,
+    "ast_hash": "2fb1cb6aab54193d6e474d08d621d0b6",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/am_echo.mp3": {
+    "mtime": 1796041115.9906225,
+    "seen": 1797269904.2913551,
+    "ast_hash": "c6b07b7dcb8022987d308181faaee307",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/am_eric.mp3": {
+    "mtime": 1796041115.9906225,
+    "seen": 1797269904.2913558,
+    "ast_hash": "0cb01df1e88d4074eb2f361df11f3596",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/am_liam.mp3": {
+    "mtime": 1796041115.9906225,
+    "seen": 1797269904.2913573,
+    "ast_hash": "e4ed2d77a50a7b61411f19f50c373b7f",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/am_michael.mp3": {
+    "mtime": 1796041115.9906225,
+    "seen": 1797269904.2913582,
+    "ast_hash": "d9d6fcde2a0a7c43c9da3eda932defcb",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/am_onyx.mp3": {
+    "mtime": 1796041115.9918287,
+    "seen": 1797269904.291359,
+    "ast_hash": "117978a4c3e7740af26dbc87c729f808",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/am_puck.mp3": {
+    "mtime": 1796041115.9918287,
+    "seen": 1797269904.2913601,
+    "ast_hash": "2dae9c26ba71b1f513a39c5fcaac9115",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/bm_daniel.mp3": {
+    "mtime": 1796041115.9918287,
+    "seen": 1797269904.2913616,
+    "ast_hash": "bff2caf693d1ef059971cac93b511ca7",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/bm_fable.mp3": {
+    "mtime": 1796041115.9918287,
+    "seen": 1797269904.2913625,
+    "ast_hash": "21f439139bd9b45d261bb5435bbd0811",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/bm_george.mp3": {
+    "mtime": 1796041115.9958286,
+    "seen": 1797269904.291364,
+    "ast_hash": "24ccadb5f696db33737d15a9d0c213bc",
+    "semantic_hash": ""
+  },
+  "health/voice/samples/bm_lewis.mp3": {
+    "mtime": 1796041115.9958286,
+    "seen": 1797269904.2913651,
+    "ast_hash": "9c76d65ca318d7c9c69338e099de41f5",
+    "semantic_hash": ""
+  },
+  "health/voice/takes/le-ronald-wayne/Rasalgethi.mp3": {
+    "mtime": 1796041450.6078486,
+    "seen": 1797269904.2913663,
+    "ast_hash": "e3d9700be6eda593c7960d47a5d03fae",
+    "semantic_hash": ""
+  },
+  "health/voice/takes/le-ronald-wayne/Schedar.mp3": {
+    "mtime": 1796041450.6158485,
+    "seen": 1797269904.2913678,
+    "ast_hash": "0608308c74cbba5d0e3beaae1bb606ae",
+    "semantic_hash": ""
+  },
+  "health/voice/takes/le-ronald-wayne/Sulafat.mp3": {
+    "mtime": 1796041450.6278486,
+    "seen": 1797269904.291369,
+    "ast_hash": "10d3f848adcee5281f46cd71a57d24a5",
     "semantic_hash": ""
   }
 }

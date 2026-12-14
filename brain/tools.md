@@ -31,3 +31,11 @@ render-final `_pipeline-test`: voice 74 s, mix 16 s, 4 parallel chunks 20-28 min
 Lessons: R3F clamps dpr >= 1 (set ThreeCanvas dpr explicitly); the lens blur needs a depth texture (MSAA 4 or the ink pass depth);
 memoise EffectComposer children (it rebuilds passes when they change); keep camera near/far fixed (effects read them once);
 Remotion serialises composition props to JSON (episode stories are wrapped in a component, not passed as props).
+
+## Sound (from Day 7 on)
+- Openverse API: https://api.openverse.org/v1/audio/?q=...&license=cc0,pdm (anonymous, throttled: wait and retry).
+  Files come from cdn.freesound.org and upload.wikimedia.org (hosts allowed in the Default environment). Keep credits.
+- earshot (pip from github Leonxlnx/earshot, CLI `earshot make "..." -o x.wav`): 922 designs rendered by code, many learned
+  from public-domain recordings; output is ours to use. `earshot describe`/`match` need the listen extra.
+- clipwing/skills real-sfx (read only, /home/user/clipwing/skills): cue list -> library pick -> frame-exact placement,
+  levels and critique scripts. Needs a library: point it at our Openverse cache.

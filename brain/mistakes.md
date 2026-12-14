@@ -106,3 +106,6 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     - the Day 5 diver shot ended inside the wreck hull, the 60-hours two-shot lost Harrison at the end, the wall
     walk ended with his head in the upside-down sink.
 55. Moving a person for a contact can put another person or a helmet in front of the face: re-check the camera.
+56. Every shot zoomed in (Day 7: 46 push-ins, 1 pull-out; Day 8: 43/7). The zcam defaults pull out 1 in 5, but explicit
+    zm push values in epN.js overrode them all to positive. Use zoomMix() and plan pull-outs per shot.
+57. All sound effects were synthesized in code (thin, synthetic). Use real recordings: Openverse + earshot (see tools.md).

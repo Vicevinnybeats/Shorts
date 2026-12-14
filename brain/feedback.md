@@ -112,3 +112,11 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - "The camera movements of day 6 are out of sight sometimes."
   RULE: the subject must stay in frame for the WHOLE shot, not only in the middle still. Check first, middle and last
   frame of every moving shot (start/mid/end stills), with the zm push/pan/roll applied, before the full render.
+- 2026-12-14 owner: "for the next videos dont always zoom in but also zoom out and you use wordpress/openverse to improve
+  sounds for the other next videos after 6 and also the repo Leonxlnx/earshot and clipwing/skills"
+  RULE (camera, Day 7+): about 1 in 3 moving shots zooms OUT (zm push -0.08..-0.25 or a dolly back): reveals, big-picture
+  moments, ends of beats, the last shot. Never more than 3 push-ins in a row. Check with zoomMix() in shot_rules.js.
+  RULE (sound, Day 7+): real recordings instead of code-made sounds: Openverse (api.openverse.org, CC0/PDM first, CC-BY
+  only with credit in the post txt, never NC/ND), earshot (`earshot make "<words>"`, public-domain learned, ours to use)
+  and clipwing/skills real-sfx ideas (cue list -> pick -> place on the exact frame, levels, critique). Code synthesis only
+  as a last resort for things no recording has.
