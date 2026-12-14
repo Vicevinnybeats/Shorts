@@ -825,3 +825,13 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Lesson: the clearing air in sets_ep6 forest is full of neighbour cones (radius up to 7 m from 3 m up), so keep cameras above them or close to the subject.
 - build/share/luck-06-day6-3d.mp4: 87.7 s, 44.4 MB, mix -15.3 LUFS (fx -27.9), flicker spikes none, contact sheet OK.
 - Drive: NOT replaced yet, waiting for owner approval (old file 1umy6ylpgEtJmRmHx-RW73ckoDfI5trNA).
+
+## Day 8 (Buxton) shot fixes, 2026-12-14
+- Day 8 shot fixes done; frames wait for the ink style (owner: every video is remade in the new ink-painted style). The full ep8 render was stopped at about 600 of 2463 frames; build/three/ep8f is partial, do not mix it.
+- Fixed in ep8.js (commits 36cc703, 740f1e8, 4c01796), checked with start/mid/end stills of all 51 shots (build/three/ep8chk + targeted re-checks):
+  - popInHand bug: localToWorld re-read the new position, so the popped balloon sat at the world origin and two cameras looked there (farmer out of frame in "A popped balloon" and "Then he reads the card"). Now in his hand.
+  - Reach misses gone: Laura1 pen hand (moved 8 cm, card nearer), farmer lane/gate hands, Laura2 at the door (stands back, hand at door-edge height), girls stroking the Labs (dogs at ±0.95), bin-lid slam (hand comes onto a less-open lid). One 2-frame miss remains while the farmer lets go of the gate (release blend, not a contact).
+  - Card insert: camera high top-down with a longer lens, card drawn 1.6x, so the text reads around her hands.
+  - In frame: let-go shot keeps her in, the balloon is in frame from the start of "Into a hedge", farmer seen through the gate gap from the first frame, "Then he reads the card" camera no longer behind the bin lid, the twist shows his head, gentler pushes on the two-girl shots.
+  - ZOOM_MIX: zoomMix ok, 30 push-ins / 20 pull-outs, longest push-in run 3; the last shot dollies back.
+- reach() warnings now print the render time (t=...), set by pipeline/three/index.html.
