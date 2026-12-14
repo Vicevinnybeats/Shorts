@@ -157,3 +157,8 @@ Includes the v2 fixes (empty-scene prompt, named characters, four-legged cat she
 Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man -> sheet fixed, not re-run. 05-baker script written, waiting for OK.
 
 ## 2026-12-05 owner picked "Unbelievable Luck" (31 videos, brain/series-unbelievable-luck.md). Waiting for his Zelva-look improvement list before episode 1 (Yamaguchi). Cat re-render + 05-baker parked.
+
+## 2026-12-14 remake queue (owner: "remake all of them; continue when the limit hits and my computer is off")
+- Hourly scheduled task "Shorts remake: hourly resume" fires into this session (resumes stopped agents, runs the queue).
+- Queue: character bodies (before/after to owner) -> camera presets Days 1-8 + Day 9 build -> full re-render Days 1-9
+  one at a time (ink B) -> mix with build/three/epN/audio_real stems -> checks -> replace on Drive -> build Days 10-14.
