@@ -14,3 +14,19 @@
 | 2026-11-14 | 2.5D speed rules: crowd drawn once per pose into a cached image (CrowdImg); lighting overlays without CSS blend modes; render with --concurrency=2 and 6 chunks for 2.5D | First 2.5D render ran 2.2-3 s/frame on the 2-CPU runner (0.49 locally) |
 | 2026-11-14 | Animation polish: breathing + arm sway on idle characters, run cycle with knee lift + arm pump + body bob, kick wind-up, diving arcs with 2 ghost trail copies + grass burst, squash on catch, 7-frame crossfade only where the place changes, captions at 80 % height | Owner: "make good animations" |
 | 2026-11-15 | Owner: "forget video 1, keep the style you're making now". The 3D style (ant-kitchen test, WebGL/swangle) is retired; every video is the current 2.5D look (style-bible.md, team build, swiftshader renders) | Owner choice |
+
+## 2026-12-14 Ink-painted characters (owner: "i prefer ink painted characters so remake them all")
+- Code: pipeline/three/src/toon.js INK_U + INK_PRESETS + setInk(); every person.js part is a character part (char:1).
+  Switch: `node record.mjs ... --ink off|A|B|C`, URL `?ink=`, default INK_DEFAULT = 'B'. Sets keep the toon look.
+- B (default, strong, Zelva-like): warm ink contour 2.6x, wobbly (noise on local position, stable on the object) and
+  thicker on the shadow side; light paper fills (shadow lifted 70 %) so hatching carries the shadow; diagonal hatching
+  from the terminator, cross-hatch in the core shadow (10 px spacing at 1080 wide, 2.6 px pen); skin hatched only
+  along the light/shadow turn (a face fully in shadow stays clean); paper wash + riso grain.
+- A (subtle): 1.45x outline, single light hatching. C (painterly wash): watercolour mottling + pigment pooling at
+  edges, soft bands, sparse hatching (reads blotchy on skin; not recommended).
+- Hatching is screen-space but anchored to each part's projected origin, so lines travel with the body (no
+  "shower door" swimming) and keep a constant pen width on screen.
+- Cost: no measurable change per frame (stills 1.8-2.2 s for off/A/B/C alike).
+- Test: pipeline/three/inktest.mjs renders the same stills in several styles; sheets in the session scratchpad
+  (ink/compare_*.jpg). Known limits: dark clothes and dark skin show little hatching (dark-on-dark); box-shaped props
+  can show a slightly detached lower stroke (sketchy, acceptable).
