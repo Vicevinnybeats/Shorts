@@ -87,3 +87,9 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   stand, front + side). Boats: floatBoat()/oceanHoles() in sets_ep3.js (gunwale above water, no water inside the hull,
   foam ring). Zelva camera: zelva-camera.md + src/zcam.js + edge blur and lighter grain in post.js.
 - Publishing: Drive folder only. Never YouTube/Instagram/TikTok until the owner says so.
+
+## 2026-12-14 owner after Day 4 (luck-04-day4-3d.mp4)
+- "i dont like the countdown from 1 to 7 its not so nice so make it different" -> replaced the big yellow number
+  disc + bolt row with hand-drawn tally marks (4 strokes + a slash for 5), each scratched on with a spark and a chalk
+  scratch sound at the strike. Rule: no big centre number badges / counters; count with in-style marks instead.
+- "make already the next one while rendering the other" -> start the next video while a render runs.

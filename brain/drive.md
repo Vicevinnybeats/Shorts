@@ -64,3 +64,4 @@ How a finished video gets into Drive (no rclone secrets needed):
 | 2026-11-28 | What If 5-9 (money, breath, snow, npc, respawn) -> What if folder (owner: upload) | What If 5..9 mp4 + txt each |
 | 2026-12-13 | luck-03 Violet Jessop -> Unbelievable Luck - Shorts | 3 - mp4 + post txt |
 | 2026-12-14 | luck-04 Roy Sullivan -> Unbelievable Luck - Shorts (Drive only, not YouTube/IG/TikTok) | 4 - Lightning Hit Him 7 Times.mp4 (52 MB) + 4 - ... title, description, tags, script.txt |
+| 2026-12-14 | luck-04 v2 (tally marks instead of the 1-7 disc) -> Unbelievable Luck - Shorts; old v1 mp4 moved to Drive trash | 4 - Lightning Hit Him 7 Times.mp4 (51 MB) |
