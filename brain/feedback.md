@@ -120,3 +120,10 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   only with credit in the post txt, never NC/ND), earshot (`earshot make "<words>"`, public-domain learned, ours to use)
   and clipwing/skills real-sfx ideas (cue list -> pick -> place on the exact frame, levels, critique). Code synthesis only
   as a last resort for things no recording has.
+- 2026-12-14 owner: "could you also add a soundtrack for each video like zelva does and fix the camera movements for every
+  video again analyze again zelva studio how they do and i prefer ink painted characters so remake them all and reupload
+  them again"
+  PLAN: (1) music bed per video (quiet under the voice, swells at the twist/end, CC0 from Openverse);
+  (2) Zelva camera re-analysis -> camera grammar presets in zcam.js, applied to every episode;
+  (3) ink-painted characters (ink outlines, hatching, riso grain) -> style test first, then re-render Days 1-14 and
+  replace them on Drive (owner approved the re-upload). Days 7/8 full renders paused until the ink style is chosen.
