@@ -102,3 +102,13 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   parallel agents: Day 7 builder (ep7.js + stills), Day 8 writer (facts + script + voice; topic Laura Buxton balloon,
   plan row 15, picked for variety after two fall stories); main session does Day 5 mix/upload + Day 6 render.
   Rule: when several videos are in flight, give each task its own agent.
+
+## 2026-12-14 owner on Day 5 + Day 6 (fix + remember for every next video)
+- "Fix day 5 his arms and that objects doesn't touch each other, and at 1:20 he's going through the bench."
+  RULE: when a hand should touch something (sink, wall, rope, panel, another person, own hands when praying) the hand
+  must really touch it: solve the arm with person.reach(side, target) (IK in person.js), never eyeball armR/elbowR.
+  Seated people sit ON the seat: use person.sitOn(seatY) after set({sit:1}). Nobody may pass through furniture.
+  Check every contact shot in a close still before the full render.
+- "The camera movements of day 6 are out of sight sometimes."
+  RULE: the subject must stay in frame for the WHOLE shot, not only in the middle still. Check first, middle and last
+  frame of every moving shot (start/mid/end stills), with the zm push/pan/roll applied, before the full render.
