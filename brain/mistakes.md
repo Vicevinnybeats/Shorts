@@ -94,3 +94,15 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     (keep voice_orig.wav + pause_cuts.json, remap words.json), keep 0.8 s before big beats.
 50. Object literal typo (`step = 0.26` instead of `step: 0.26`) kills the whole module silently in the page.
     Run `node --check` on new set files before rendering.
+51. Hands that should touch something (sink, wall, rail, rope, panel, another person, own hands praying) floated
+    5-15 cm off it (Day 5, owner). Eyeballed armR/elbowR/crossR never land. Use person.reach(side, worldTarget) (IK,
+    warns "misses by" when out of reach: then move the person, the arm is only 0.54 m).
+52. Seated Harrison sat 0.4 m too low and his legs went through the chamber bench (Day 5, 1:20, owner). Use
+    set({ sit: 1 }) then person.sitOn(seatTopY); never guess the root y of a seated person.
+53. zcam zm pan/tilt are FRACTIONS of the frame, not direction flags: pan: 1 swept a whole frame width and lost the
+    subject (Days 5, 7; owner "camera movements out of sight"). zelvaMove now caps |pan| 0.15, |tilt| 0.12.
+    Use ±0.05-0.12.
+54. Mid-shot stills hide framing errors. Check start, middle and end of EVERY shot (shot_rules.js checkTimes())
+    - the Day 5 diver shot ended inside the wreck hull, the 60-hours two-shot lost Harrison at the end, the wall
+    walk ended with his head in the upside-down sink.
+55. Moving a person for a contact can put another person or a helmet in front of the face: re-check the camera.

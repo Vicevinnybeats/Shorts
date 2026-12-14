@@ -75,3 +75,10 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
 - makeLawOffice (cash, magnifier, papers), makeMuseum7, makeFarm (cotton, barn, silo, hay, new car),
   makeNewspaper (made-up masthead). person.js presets: ann, annCoat, landlady, airman, cop, reporter (fedora),
   doctor, lawyer, farmer.
+
+## person.js tools (2026-12-14)
+- reach(side 'R'|'L', worldTarget) -> miss in m: arm IK so the palm lands on the point (seeds + pattern search,
+  works with the ik flag that lifts the cross cap). Use for every touch/hold. set() of arm keys resets it.
+- sitOn(seatTopY): after set({ sit: 1 }), moves the root so the bottom rests on the seat. point('seat').
+- pipeline/three/rerender.py: re-render only some shots (voice-time ranges) into the full-frame folder.
+- pipeline/three/src/shot_rules.js: SHOT_RULES checklist + checkTimes(s, e) for start/mid/end stills.
