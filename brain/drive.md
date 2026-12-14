@@ -62,3 +62,5 @@ How a finished video gets into Drive (no rclone secrets needed):
 | 2026-11-26 | wi-gta-leonida + wi-gta-physics (bright look, Algieba) -> What if folder as What If 2 + 3 (owner: upload) | What If 2 - You Moved to the Real Leonida.mp4 (88.5 MB) + txt; What If 3 - GTA Physics in Real Life.mp4 (75.7 MB) + txt |
 | 2026-11-27 | wi-gta-healing (run 45906889106) -> What if folder as What If 4 (APPROVED) | What If 4 - You Healed Like a GTA 6 Character.mp4 + txt |
 | 2026-11-28 | What If 5-9 (money, breath, snow, npc, respawn) -> What if folder (owner: upload) | What If 5..9 mp4 + txt each |
+| 2026-12-13 | luck-03 Violet Jessop -> Unbelievable Luck - Shorts | 3 - mp4 + post txt |
+| 2026-12-14 | luck-04 Roy Sullivan -> Unbelievable Luck - Shorts (Drive only, not YouTube/IG/TikTok) | 4 - Lightning Hit Him 7 Times.mp4 (52 MB) + 4 - ... title, description, tags, script.txt |

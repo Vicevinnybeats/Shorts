@@ -77,3 +77,5 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 39. Lightning flashes: cap post flash at 0.6 and scene uFlash at 0.55, or the frame turns pure white.
 40. Bolt cylinders + halos near the camera read as fat pipes. Keep halo widths small and bolts 30+ m from the lens.
 41. A hat brim hides the face in close-ups. Plan a hatOff state or a low camera when the face is the beat.
+42. Any bolt in a close-up (camera within ~3 m of the target) renders as a white slab, even thin. In close-ups show
+    only the flash + smoke; show the bolt itself in wide shots.

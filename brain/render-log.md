@@ -776,3 +776,6 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   flooded lake shore, fat bolts near camera.
 - Sound: sfx_ep4.py (rain/wind/forest beds, near crack+thunder, far rumble, counter dings, fire crackle, radio, lake).
 - Render: 2571 frames, 3 parallel processes, ~1.75 s/frame each.
+- Rendered 2571 frames in 24 min, no page errors. Contact sheet caught a white bolt slab in the hook close-up:
+  re-rendered 0-2.1 s with flash + hat smoke only (bolt hidden in close-ups). Mix: voice -14.7, fx -28.4 LUFS
+  (13.7 LU under), mix -14.6 LUFS. build/share/luck-04-day4-3d.mp4 (85.7 s, 52 MB). Uploaded to Drive only.
