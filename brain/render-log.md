@@ -818,3 +818,10 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Fixes: hands reach objects (person.reach), seated on the chamber bench (sitOn 0.635), pan/tilt capped, 60-hours and diver shots keep the subject in frame.
 - build/share/luck-05-day5-3d.mp4: 95.7 s, 43.1 MB, mix -15.2 LUFS (voice -15.9, fx -28.8), flicker spikes none, contact sheet OK.
 - Drive: NOT replaced yet, waiting for owner approval (old file 1qjtdTF9UpLg9FV37mjJQf_KebU8GymQ5).
+
+## 2026-12-14 Day 6 in-frame fix re-render (owner feedback: camera out of sight)
+- Changed shots (commit 1475edd): 20 shots with pan/tilt ±1 → ±0.1/±0.08 plus retargeted cameras ('Three miles up', '18,000 feet', gun turret fall, 'Tall pine trees', 'March 1944', branches). Already re-rendered 17:28-17:48 (mtimes checked).
+- Start/mid/end check of all 20 changed shots found 2 more: 'He reaches for his parachute' (turret door hid him at the start → doors open all shot) and 'The branches slow him down' (camera ended inside neighbour pine cones → he drifts past the branch tips, camera holds ≥9.5 m). Commit 83a0695, re-rendered 20.6-22.4 and 44.82-47.0.
+- Lesson: the clearing air in sets_ep6 forest is full of neighbour cones (radius up to 7 m from 3 m up), so keep cameras above them or close to the subject.
+- build/share/luck-06-day6-3d.mp4: 87.7 s, 44.4 MB, mix -15.3 LUFS (fx -27.9), flicker spikes none, contact sheet OK.
+- Drive: NOT replaced yet, waiting for owner approval (old file 1umy6ylpgEtJmRmHx-RW73ckoDfI5trNA).
