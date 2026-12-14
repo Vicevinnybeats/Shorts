@@ -98,3 +98,7 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - 2026-12-14 "Make 7 already while 6 is rendering" -> plan row 7 (Roy Sullivan) was already Day 4, so Day 7 =
   plan row 8, Ann Hodges meteorite 1954 (row 2 Joughin skipped for now: Titanic again after Day 3). Facts in
   ep07-hodges-facts.md, script + voice dispatched.
+- 2026-12-14 "Make 8 also already" + "make agents like i did before each task for each thing" -> work split into
+  parallel agents: Day 7 builder (ep7.js + stills), Day 8 writer (facts + script + voice; topic Laura Buxton balloon,
+  plan row 15, picked for variety after two fall stories); main session does Day 5 mix/upload + Day 6 render.
+  Rule: when several videos are in flight, give each task its own agent.
