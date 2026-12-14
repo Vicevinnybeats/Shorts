@@ -109,3 +109,8 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 56. Every shot zoomed in (Day 7: 46 push-ins, 1 pull-out; Day 8: 43/7). The zcam defaults pull out 1 in 5, but explicit
     zm push values in epN.js overrode them all to positive. Use zoomMix() and plan pull-outs per shot.
 57. All sound effects were synthesized in code (thin, synthetic). Use real recordings: Openverse + earshot (see tools.md).
+58. three.js localToWorld() calls updateWorldMatrix() first, so `o.position.copy(p).sub(o.localToWorld(off))` re-reads
+    the NEW position and leaves the object near the origin (Day 8: the popped balloon was never in the farmer's hand and
+    two cameras looked at the world origin, so the farmer was out of frame). Compute the offset first, then copy.
+59. Reach targets for a kid (arm 0.40 m) must be within about chest height -0.15 m and to the side or front: a point at the
+    shoulder or behind it misses even when it is "close". Reach warnings now print the render time (t=...).
