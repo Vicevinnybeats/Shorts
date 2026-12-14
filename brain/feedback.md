@@ -95,3 +95,6 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - "make already the next one while rendering the other" -> start the next video while a render runs.
 - 2026-12-14 "also start day 6 while this renders" -> Day 6 (Alkemade) facts + script + voice started during the
   Day 5 render.
+- 2026-12-14 "Make 7 already while 6 is rendering" -> plan row 7 (Roy Sullivan) was already Day 4, so Day 7 =
+  plan row 8, Ann Hodges meteorite 1954 (row 2 Joughin skipped for now: Titanic again after Day 3). Facts in
+  ep07-hodges-facts.md, script + voice dispatched.
