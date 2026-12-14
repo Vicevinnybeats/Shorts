@@ -114,3 +114,11 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     two cameras looked at the world origin, so the farmer was out of frame). Compute the offset first, then copy.
 59. Reach targets for a kid (arm 0.40 m) must be within about chest height -0.15 m and to the side or front: a point at the
     shoulder or behind it misses even when it is "close". Reach warnings now print the render time (t=...).
+60. A "held" prop placed at hands(p) + offset floats: the palms never touch it. Use a two-hand hold (ep7 holdAt: reach R
+    and L to the prop centre +- 0.11 m along the body's right axis) and keep the prop within reach (about 0.25 m in
+    front of the chest, 0.2 m below it). Day 7: the rock in her hands, the hug, the rock in her lap.
+61. A set prop can be out of a person's reach (Day 7 clothes line at 2.0 m, adult reach about 1.9 m): lower the prop for
+    that episode instead of letting the arms wave in the air. Also check that a person does not stand inside furniture
+    (Day 7: Ann stood inside the coffee table in three shots).
+62. Owner (Day 7): do not always zoom in. About 1 in 3 moving shots pulls out (zm push -0.1 plus the dolly reversed, so
+    the END frame is the old, already checked start frame); never more than 3 push-ins in a row; run zoomMix().
