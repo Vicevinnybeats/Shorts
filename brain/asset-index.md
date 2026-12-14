@@ -82,3 +82,6 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
 - sitOn(seatTopY): after set({ sit: 1 }), moves the root so the bottom rests on the seat. point('seat').
 - pipeline/three/rerender.py: re-render only some shots (voice-time ranges) into the full-frame folder.
 - pipeline/three/src/shot_rules.js: SHOT_RULES checklist + checkTimes(s, e) for start/mid/end stills.
+- zcam.js PRESETS (2026-12-14, camera grammar v2 from zelva-camera-v2.md): pushFace, crashFace, pullReveal, slideFaces,
+  orbitHero, craneUp, craneDown, followFall, groundLookUp, topDownSpin, whipTo, rushAtLens, drift. Use zm: { preset } and
+  call zelvaMove(camera, sh, u, t, si, c.lens, c) so dolly/orbit/crane/slide pivot on c.look. Checks: zoomMix, presetRuns.
