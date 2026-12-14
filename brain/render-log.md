@@ -807,3 +807,8 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - Day 7 Ann Hodges (meteorite 1954): voice-luck-07-full-9 (76.85 s), sets_ep7.js + presets, ep7.js by an agent.
 - Day 8 Laura Buxton balloon, Day 9 Flight 1549 (voice 85.5 s), Day 10 Apollo 13 (voice pauses trimmed 116 -> 83.8 s,
   original kept), Day 11 Petrov (voice 99.7 s, slow read), Day 12 Chile miners: facts files ep08..ep12.
+
+### Day 6 result (2026-12-14)
+- Full render: 3 processes, 2631 frames, about 30 min each (~2 s/frame). Mix: voice -15.5, fx -27.9, mix -15.3 LUFS.
+- 87.7 s, 1080x1920, 30 fps, 45.4 MB. Flicker spikes: none. Contact sheet OK.
+- Uploaded to Drive only (folder "Unbelievable Luck - Shorts"). Day 7 full render started right after (ep7f, 3 processes).
