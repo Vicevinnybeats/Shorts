@@ -93,3 +93,5 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   disc + bolt row with hand-drawn tally marks (4 strokes + a slash for 5), each scratched on with a spark and a chalk
   scratch sound at the strike. Rule: no big centre number badges / counters; count with in-style marks instead.
 - "make already the next one while rendering the other" -> start the next video while a render runs.
+- 2026-12-14 "also start day 6 while this renders" -> Day 6 (Alkemade) facts + script + voice started during the
+  Day 5 render.
