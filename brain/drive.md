@@ -65,3 +65,4 @@ How a finished video gets into Drive (no rclone secrets needed):
 | 2026-12-13 | luck-03 Violet Jessop -> Unbelievable Luck - Shorts | 3 - mp4 + post txt |
 | 2026-12-14 | luck-04 Roy Sullivan -> Unbelievable Luck - Shorts (Drive only, not YouTube/IG/TikTok) | 4 - Lightning Hit Him 7 Times.mp4 (52 MB) + 4 - ... title, description, tags, script.txt |
 | 2026-12-14 | luck-04 v2 (tally marks instead of the 1-7 disc) -> Unbelievable Luck - Shorts; old v1 mp4 moved to Drive trash | 4 - Lightning Hit Him 7 Times.mp4 (51 MB) |
+| 2026-12-14 | luck-05 Harrison Okene -> Unbelievable Luck - Shorts (Drive only) | 5 - Trapped at the Bottom of the Sea for 3 Days.mp4 (44.7 MB) + post.txt |

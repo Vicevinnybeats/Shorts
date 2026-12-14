@@ -792,3 +792,18 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   60-hours two-shot (over the diver's helmet onto his face), "a diver himself" camera pulled back.
 - Sound: sfx_ep5.py (waves/wind/rain/thunder, metal groans + crash for the capsize, rushing water, under water
   rumble, bubbles, regulator breathing, drips in the pocket, light shimmer, splash, hand-grab hit, chamber clunk).
+- Result: 3 parallel renders (2871 frames, ~28 min each), mix -15.2 LUFS (voice -15.9, fx -28.8), no flicker
+  spikes, 44.7 MB -> build/share/luck-05-day5-3d.mp4. Uploaded to Drive 'Unbelievable Luck - Shorts' only.
+
+## 2026-12-14 luck-06-full: Day 6 Nicholas Alkemade (full render started after Day 5)
+- ep6.js 47 shots + sets_ep6.js (bomber, fighter, night sky + cloud deck, turret interior, snowy pine forest, office,
+  wreck, certificate) + presets nick/nickPOW/villager*/greyOfficer*. Voice release voice-luck-06-full-8 (86.63 s);
+  words 0-27.7 s rebuilt from silences. sfx_ep6.py (engine drone, fire crackle, gun bursts, turret doors, fall
+  wind, blackout duck, branch cracks, snow thump, whistle, snow footsteps, office clock, stamp). post.txt written.
+- Still fixes: hook camera closer, night fighter shot = camera trailing the fighter, pine shot from above Nick looking
+  down at the tips, certificate held low + camera at face height.
+
+## 2026-12-14 Days 7-12 in parallel (agents, owner asked "make 8/9/10/11/12 already")
+- Day 7 Ann Hodges (meteorite 1954): voice-luck-07-full-9 (76.85 s), sets_ep7.js + presets, ep7.js by an agent.
+- Day 8 Laura Buxton balloon, Day 9 Flight 1549 (voice 85.5 s), Day 10 Apollo 13 (voice pauses trimmed 116 -> 83.8 s,
+  original kept), Day 11 Petrov (voice 99.7 s, slow read), Day 12 Chile miners: facts files ep08..ep12.
