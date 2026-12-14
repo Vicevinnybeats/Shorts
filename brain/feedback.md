@@ -127,3 +127,7 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   (2) Zelva camera re-analysis -> camera grammar presets in zcam.js, applied to every episode;
   (3) ink-painted characters (ink outlines, hatching, riso grain) -> style test first, then re-render Days 1-14 and
   replace them on Drive (owner approved the re-upload). Days 7/8 full renders paused until the ink style is chosen.
+- 2026-12-14 owner: "B strong is good ... look back to zelva how the hands and characters look like and use the same style
+  but with my characters look at the hands clothing feet legs" -> zelva-characters.md + person.js body restyle.
+- 2026-12-14 owner: "just remake from 1 to 9 and then start making the other ones till 14".
+  ORDER: remake Days 1-9 (ink B, new bodies, Zelva camera presets, real sounds + music), replace on Drive, then build 10-14.
