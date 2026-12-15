@@ -172,3 +172,7 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
   Days 15-31: builder A (15,18,21,24,27,30), builder B (16,19,22,25,28,31 recap), builder C (17,20,23,26,29); story list
   in series-unbelievable-luck.md. Render manager v2 renders up to Day 31 and deletes each day's frames once it passes.
   At the end: send all 31 videos to the owner, and upload NOTHING until they approve.
+- 2026-12-15 ~22:00: ALL 31 DONE. build/share/luck-NN-dayN-ink.mp4 for Days 1-31, all "QA passed" (qa-log.md),
+  1080x1920/30 fps, -14.0 to -14.4 LUFS. All 31 sent to the owner to watch. Day 22 = Shackleton's Endurance (swapped,
+  Prosperi's story is contested). Hourly scheduled task disabled. WAITING: the owner's verdict on the 31 videos, and which
+  to upload to Drive (replace 1-6, add 7-31 with post txt; brain/drive.md flow). Then after-31-plan.md (channel name, Zapier, analytics).
