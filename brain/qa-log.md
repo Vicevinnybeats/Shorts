@@ -214,3 +214,16 @@ Day 19: QA passed
   pulls her main parachute") are designed beats filled with wind and engine sound. minor.
 - Captions: 180 words = script, in sync (see the caption check above). Hand gaps (qa_reach): none > 2 cm.
 Day 20: QA passed
+## Day 21 (84.5 s, 40 shots, swell 82 %, tail 0.34 s)
+- TP -1.0 dBTP, "voice buried" at 21.88 and fx louder at 21.0/31.5/58.5/74.0 s. MUST. Fixed: qa_remix --duck 9 ->
+  -14.1 LUFS, TP -1.8. Re-checked in 0.25 s steps: every fx peak left now sits in a pause between words
+  (11.5-12.2, 21.25-21.6, 23.0-23.6, 74.0-74.6); lowest margin on a spoken word is 4.5 dB on "And" at 74.75. minor.
+- 59.5-59.8 "he sees it": crash zoom so close that one eye is cut at the left edge for ~0.3 s. Designed punch-in.
+  minor.
+- 37.2 "Ginestlay": the woman behind him is cut at the right edge. minor.
+- 45.97-46.6 opening the laptop: right hand 5.8 cm off the rising lid at the start of the move, then on the lid
+  edge (hand at the frame edge). Reads as reaching. minor.
+- Voice ends 84.1 s, video 84.5 s: not cut mid-word; the end is the same rising loop sting as Days 19-20.
+- Captions: 230 words = script. Sync checked at 12 points across the video (onsets after pauses): all within
+  0.05 s except a soft "And" at 3.34 (0.17 s). In sync.
+Day 21: QA passed
