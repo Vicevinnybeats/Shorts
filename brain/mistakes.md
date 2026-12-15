@@ -136,3 +136,6 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     ink render). Use `/* ... */` inside a line, and render one still after every edit before committing.
 69. A one-frame dip inside a flash envelope (lightning 1 -> 0.3 -> 0.85) is an A-B-A flicker spike when the dip is
     shorter than two frames (0.06 s at 30 fps can land on one frame). Keep every step of a flash >= 0.07 s (Day 4).
+70. sets_ep3 makeIceberg() leaves its ice pieces at unit size (scale 1) over a huge flat base disk, so at sea scale
+    an iceberg reads as pebbles on a pale blue slab. Independent per-vertex jitter on a non-indexed Icosahedron also
+    cracks it into glass shards. Use makeBerg() from sets_ep15.js (position-hashed jitter, no disk) (Day 15).
