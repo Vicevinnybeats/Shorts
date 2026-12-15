@@ -27,10 +27,16 @@ Title cards that repeat the caption are the Zelva style for this series (feedbac
 ## Day 2 (102.4 s, -14.1 LUFS, swell 79 %)
 - TP -0.3 dBTP (AAC overshoot after the sample-peak limiter). MUST. Fix: qa_remix.py (true-peak limiter) - pending splice.
 - 76.4-78.8 shot 34 "She's paralysed": hospital blanket floats as a slab above her, hands and feet poke out under it.
-  MUST. Fixed: ep2.js lieBed blanket y 0.95 -> 0.84; shots 32-34 (71.4-78.85) re-rendered, splicing.
+  MUST. Fixed: ep2.js lieBed blanket is now a duvet block (y 0.82, scale y 2.6, reset each frame); 4.1-6.0 and
+  71.45-78.85 re-rendered and spliced (trim+concat, 3072 frames). Re-checked in the mp4: duvet lies on her, no
+  hands or feet under it; -14.1 LUFS, TP -1.8. Fixed.
 - s9 subject small in frame. minor.
 - Hand gaps (qa_reach): none > 2 cm.
 ## Day 3 (continued)
+- 0.3-3.6 opening captions out of sync: the aligner gave "She" and "was" 1.07 s each, so "She was on" stayed on
+  screen while the voice already said "And she survived", and "Titanic. And she survived." flashed by in the pause
+  (up to 2 s late, in the hook). MUST (aligner fault, mistake 81 type). Fix: words 1-8 set by the voice's pauses
+  (0.05-1.3 / 1.75-2.75), TITANIC card moved to the word (0.75-1.65); re-rendering 0-3.6, then splice.
 - 35.0-36.75 shot 16 "it hits an iceberg": the iceberg is a cluster of ball-size lumps (makeIceberg scales its
   lumps by 1, size only moves them), reads as pebbles against the liner; far bergs at 3.0-4.5 and 42.4-45.7 are
   invisible specks. MUST (lead from builder A, mistake 70). Fixing: additive makeBigBerg in sets_ep3.js (the
@@ -104,3 +110,13 @@ Day 9: QA passed
 
 Day 8: QA passed
 Day 10: QA passed
+
+## Caption sync check, all days (lead from builder A, mistake 81)
+- words.json word count = script word count on every built day (1-23, 25, 26, 28, 29, 31).
+- Voice vs caption mask (8 s windows) and opening pauses: in sync everywhere except
+  - Day 3 opening (above, fixing);
+  - Day 29: words 1-80 are interpolated (0.15 s each, "He fell" starts at 5.16 s while the voice starts at 0.3 s;
+    the first 17 s of captions are wrong). MUST before render: rebuild words.json from the pauses (mistake 81 recipe).
+    Not touched by QA (builder's day, not rendered yet).
+  - Day 20 26-36 s and 48-56 s match the voice weakly (no clear shift); check by eye when Day 20 renders.
+Day 2: QA passed
