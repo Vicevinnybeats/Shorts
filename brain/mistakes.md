@@ -205,3 +205,6 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 92. Day 30 sump: the lens 0.75 m off the diver in a 1.35 m tube plus a sideways slide sat inside the wall for the first
     frames and swept wall rocks over the subject. In tubes and tunnels keep the lens near the centre line and the
     slide small; still the first frames of each shot.
+93. Caption sync check only looked at words after a pause in the word times. Where the aligner runs the words on
+    without a gap ("number... and", "below. And") but the voice pauses, the caption came up 0.45-0.65 s before the
+    voice and no check saw it. Check every caption chunk start (3 words or punctuation) against the voice stem.

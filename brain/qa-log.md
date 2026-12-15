@@ -365,3 +365,32 @@ Day 29: QA passed
 - Hand gaps (qa_reach): the stretcher grips 62.3-66.2 miss by 3.7-4.3 cm in a wide shot (rescuers ~1/6 of the frame
   height) - reads as held. minor.
 Day 30: QA passed
+## Day 31 (82.8 s, 38 shots, swell 82 %, tail 0.56 s) - the museum recap
+- Loudness -14.1 LUFS, TP -1.0 (at the limit), but the cut whooshes at each exhibit covered the first word: "The"
+  17.72 at 0 dB, "And" 77.28 at 0.2 dB, "map." 56.36 at 1.2. MUST (voice buried). Fixed: qa_remix --duck 9 ->
+  -14.2 LUFS, TP -3.3; the low words left are the whoosh BEFORE the voice starts (voice onset 0.1-0.2 s after the
+  word time), >= 5 dB once he speaks.
+- Captions: "and tell me" 0.45 s early and "And the twist?" 0.50 s early (no pause in the word times before them, so
+  the pause-based phrase check missed both; found with a chunk-start check). Fixed: words.json 217 and 221 retimed
+  to voice.wav (backup ep31qa/words_before_capfix.json); re-rendered 76.0-77.9, spliced; switches at f2298, f2334.
+- Name cards are right for Days 1-30 (Day 27 Beck Weathers .. Day 30 Thai cave boys); they slide in from the left, so
+  the first frame of each shot cuts the first letters - complete a few frames later. Exhibits stand on their
+  plinths or are held (ticket, lottery tickets); the lightning bolt (Day 4) and the parachute (Day 20) hang as
+  display symbols. minor/none.
+- Hand gaps (qa_reach): none > 2 cm.
+Day 31: QA passed
+## Caption timing pass, Days 2-31 (coordinator: fix > 0.4 s, check voice.wav first, leave 0.2-0.4 s)
+- Fixed (words.json retimed to voice.wav, backup epNqa/words_before_capfix.json; ~1-2 s re-rendered and spliced;
+  every switch checked on the frame in the final mp4; loudness unchanged):
+  Day 2: "January 1972" +0.54 late, "A villager" 0.42 early, "Some reporters later" 0.42 early, "So.." / "luck?"
+  (f283, f1798, f2577, f2851, f2877). Day 4: "1942" +0.58, "1972" +0.49, "1976" +0.50 late (f339, f1015, f1575).
+  Day 5: "Then.." +0.80 late, "They didn't expect" 0.44 early, "Would you ever" 0.66 early (f1598, f1823, f2675).
+  Day 6: "The branches slow" 0.65 early (f1373). Day 12: "Day ten" 0.42 early (f1602). Day 15: "The ship is"
+  0.42 early (f891). Day 18: "Would you fly" 0.44 early (f2134). Day 31: see above.
+- Checked and fine (skipped): Day 20 "Two" (voice 75.03 vs caption 74.96). Day 10 "Then..." is 0.27 s LATE (spoken
+  14.36-14.61), Day 13 "it." x2 (the word's quiet tail), Day 17 "Wait..." (spoken 39.46-39.61, caption +0.05),
+  Days 16/22/26 (0.42-0.44 at -30 dB, < 0.3 at -36 dB: soft onsets).
+- Left (0.2-0.4 s band): Day 2 The/January/Vesna 0.24-0.26, Day 4 Roy/1973/Seven, Day 5 into/Two, Day 12 six
+  groups 0.22-0.38, Day 15 Charles/April/Then/Tell, Day 18 Frostbite, Day 29 "on Christmas Day" 0.25.
+- New check: scratchpad chunkcheck.py looks at EVERY caption chunk start (3 words or punctuation), not only words
+  after a pause, against the v_n stem: all 31 days now show no chunk shown > 0.4 s before the voice.
