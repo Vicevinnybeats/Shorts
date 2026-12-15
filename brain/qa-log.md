@@ -295,3 +295,16 @@ Day 25: QA passed
   The 1993 slip is 3 cm off her hands (9.5-16.3) - reads as held. minor.
 - 37.1-37.3 the clerk's hand is cut at the lower left edge. minor.
 Day 26: QA passed
+## Day 27 (84.6 s, 42 shots, swell 82 %, tail 0.44 s)
+- TP -0.7 dBTP, fx louder than the voice in 9 windows. MUST. Fixed: qa_remix --duck 9 -> -14.1 LUFS, TP -1.6;
+  every word peaks >= 8 dB over the fx. (The mp4 was re-muxed once after my first remix; I remixed again after
+  the splice and re-checked Days 20-27: all -14.0..-14.2 LUFS, TP -1.4..-1.9.)
+- Captions: three phrase starts off the voice: "Beck Weathers" 0.22 s late, "May," 0.30 s late, "He says he"
+  0.34 s early. Fixed: words.json retimed to the voice (backup ep27qa/words_before_qa.json); re-rendered 5.6-6.1,
+  11.85-12.4, 75.1-75.7 and spliced (2538 frames). Re-checked: all 40 phrase starts within 0.2 s.
+- 20.0-23.4 "and up here the air is thin": over-the-shoulder, his hood a blurred shape and his raised hand; no
+  face for 3.4 s. Designed POV. minor.
+- 31.0-31.6 "Snow": low camera behind him, only legs and pack. minor.
+- 75.2-77.4 the family on the sofa: a standing man is cut at the right edge. minor.
+- Hand gaps (qa_reach): none > 2 cm.
+Day 27: QA passed
