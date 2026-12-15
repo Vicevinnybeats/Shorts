@@ -170,6 +170,8 @@ Day 16: QA passed
 - Day 29: the Upper East Side shot shows only the tower, no person; the "ropes" shot shows only part of his hat;
   a yellow post at the right edge of the twist shot; the instructor is cut off in "if it falls" and fills the top
   of the frame in "lie down". Plus the words.json fault above.
+- Day 30 (builder A): the night "Alive" crowd shot is dark and hard to read; "blocks the way out" shows only water
+  under the low roof, no boy; 4 stretcher-grip reach misses of 4 cm.
 ## Day 17 (71.4 s, 41 shots, swell 75 %, tail 0.64 s)
 - TP -0.8 dBTP and fx over the voice at 57.5-58.0 s. MUST. Fixed: qa_remix --duck 6 -> -14.1 LUFS, TP -1.8.
 - 65.7-68.9 closing shots ("When did you last check your old pockets?" / "Tell me below"): the shirt hanger's hook
