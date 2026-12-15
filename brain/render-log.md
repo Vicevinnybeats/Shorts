@@ -969,3 +969,4 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - Day 14 built; stills pass (ep14.js 78.8 s, 50 shots, zoomMix 25 in / 17 out, max run 3, no preset 3x; stems build/three/ep14/audio_real/ fx_real.wav (249 cues, 8 openverse files, 0 CC-BY) + music.wav (-34.1 LUFS), placed voice build/three/ep14/audio/voice.wav; post episodes/luck-14-full/post.txt; code ee0b2d6)
 - Day 5: build/share/luck-05-day5-ink.mp4, 95.7 s, -14.1 LUFS, flicker none (2871 frames), sheet looked at. No fixes.
 - Day 14 touch fix: reach() misses now 0 in all 150 start/mid/end stills (baleen hand, crewmate rail and pull-out grip, pier rail); person moved by the miss instead of a floating hand; code 2c6dac2. Re-render Day 14 from this commit.
+- Day 6: build/share/luck-06-day6-ink.mp4, 87.7 s, -14.1 LUFS, flicker none (2631 frames), sheet looked at. No fixes.
