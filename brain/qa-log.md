@@ -283,7 +283,13 @@ Day 25: QA passed
   qa_remix --duck 9 -> -14.0 LUFS, TP -1.9; every spoken word now peaks >= 8 dB over the fx.
 - Captions: 179 words = script. Mostly in sync, but a few chunks start 0.3-0.4 s before the voice: "Four wins."
   (37.2, voice at 37.65), "it." (42.7, said at ~42.5), "So how did she" (62.8, voice at 63.1). minor (under
-  0.5 s, the chunk is still on screen while it is said).
+  0.5 s, the chunk is still on screen while it is said). -> FIXED on the coordinator's request: words.json retimed
+  from words_aligner.json where the voice stem confirms it ("Four wins. More than twenty million dollars in
+  total.", "People could hardly believe it. One lucky", "Newspapers called her the", "So how did she do"), plus
+  "Thirteen" (21.75), "Reporters" (46.12) and "And" (55.82) set to their real onsets (backup:
+  ep26qa/words_before_qa.json). Re-rendered 21.6-22.5, 37.0-43.6, 46.0-46.9, 47.4-49.1, 55.85-56.5, 62.6-63.8 and
+  spliced (2184 frames). Re-checked: every phrase start within 0.2 s of the voice, captions switch on the word,
+  -14.0 LUFS, TP -1.9.
 - Coordinator leads: the bench man's hands are 9 cm off his knees (qa_reach, same value in every shot where he is
   in the set) - in the mp4 at 41.1-42.9 his hands rest on his knees and the woman holds the newspaper. minor.
   The 1993 slip is 3 cm off her hands (9.5-16.3) - reads as held. minor.
