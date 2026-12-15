@@ -973,3 +973,4 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - Day 7: build/share/luck-07-day7-ink.mp4, 77.6 s, -14.1 LUFS, flicker none (2328 frames), sheet looked at. No fixes.
 - Day 8: build/share/luck-08-day8-ink.mp4, 82.1 s, -14.1 LUFS, flicker none (2463 frames), sheet looked at. Fix: the SAME NAME card shot (5.06-6.96) cut her face at the frame top under the title; camera pulled back (ep8.js 7cafc3d), range re-rendered with rerender.py.
 - Day 9: build/share/luck-09-day9-ink.mp4, 86.1 s, -14.1 LUFS, flicker none (2583 frames), sheet looked at. No fixes.
+- Day 10: build/share/luck-10-day10-ink.mp4, 84.6 s, -14.1 LUFS, flicker none (2538 frames), sheet looked at. Fix before the render (from the mid stills): the Warning-lights shot had the instrument panel over the top half of the frame and the faces; camera moved below the panel (ep10.js 994a442).
