@@ -46,13 +46,31 @@ Title cards that repeat the caption are the Zelva style for this series (feedbac
   TP -1.7 dBTP.
 - 6.5-7.85 shot 4 "Nicholas Alkemade" (his name card): the camera sat OUTSIDE the turret dome, a dark frame rib
   sweeps across and covers his face. MUST. Fixed: ep6.js camera moved inside the dome (offset 0.55/1.15 ->
-  0.32/0.85); stills checked, face clear; 6.5-7.85 re-rendered (41 frames), splicing.
+  0.32/0.85); 6.5-7.85 re-rendered (41 frames) and spliced; re-checked 6.4-7.9 in the mp4: face clear.
 - 8 voice gaps of 1.2-1.7 s (15.7, 19.7, 28.1, 32.1, 41.1, 56.9, 73.1, 80.9) = dramatic beats filled by fx. minor.
 - 38.3-39.1 "Stars spinning": empty starry sky POV. minor.
+- Hand gaps (qa_reach): none > 2 cm.
 ## Day 7 (77.6 s, swell 84 %)
 - TP -0.7 dBTP. MUST. Fixed: qa_remix --duck 6 -> I -14.2 LUFS, TP -1.6 dBTP.
 - 14.7-16.3 "under a blanket": no blanket visible in the close-up. minor.
 - Picture: no must-fix (handover at 70.7, magnifier at 47, rock at 33 checked zoomed).
 ## Day 8 (82.1 s, -14.1 LUFS, TP -1.2, swell 90 %)
 - 62.4-63.9 grey rabbits sit in the foreground at knee height, little contact shadow. minor.
+- No must-fix (hand-gap check pending).
+## Day 9 (86.1 s, -14.1 LUFS, TP -1.1, swell 86 %)
+- 77.4-80.8 shots 49-50 "Twice / nobody is left behind": Sully walks the aisle with both hands out to the seat
+  backs, but the backs are out of reach: hands hover 5-11 cm off them (qa_reach). MUST. Fix: ep9.js sullyAisle - a
+  hand that misses by > 3 cm hangs relaxed; re-render 77.4-80.8 pending.
+- 40.2-43.0 + 68.0-70.0 first officer's hand 3.3 cm off the binder (QRH). minor (at the 3 cm tolerance).
+- 80.9-82.4 Sully's hand 4 cm off the door frame, hidden behind the door panel in frame. minor.
+- 74.2-75.4 a red seat-belt light glows above his head. minor.
+- 63.6-65.9 deckhand pulls a passenger up the ferry ladder: reads as stacked people, but feet are on the rungs. minor.
+## Day 10 (84.6 s, -14.1 LUFS, TP -1.0, voice gap 62.1-63.3 = radio silence beat, swell 83 %)
+- No must-fix in the sheets (hand-gap check pending).
+## Day 11 (80.4 s, -14.0 LUFS, TP -1.2)
+- 0-6.6 + 18-32: red alarm light gives the same hard terminator band on Petrov's face. minor (style).
+- 66.1 "medal": push-in crops the top of his head. minor.
+- No must-fix (hand-gap check pending).
+## Day 12 (88.8 s, -14.1 LUFS, TP -1.1, swell 78 %)
+- 64.5-65.0 "the drill": camera drifts until half his face leaves the right edge (last 0.4 s of the shot). minor.
 - No must-fix (hand-gap check pending).
