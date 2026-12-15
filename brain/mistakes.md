@@ -182,3 +182,6 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 86. Day 20 free-fall close-up: the looping speed wisps (small cloud puffs) flew straight through a camera 0.75 m
     from her face, giving three white frames (a flash). Turn the wisps off (or keep them away from the lens) in
     every close shot; check every sky close-up for flicker.
+87. Day 22 helm close-up: the hand was aimed at a fixed point where the tiller rests, but the tiller swings, so in
+    the close-up his hand floated in the air above the deck. Aim a grip at the moving part itself
+    (part.localToWorld(...)) every frame, and check the hand in every close-up where something moves.

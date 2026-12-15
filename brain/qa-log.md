@@ -227,3 +227,18 @@ Day 20: QA passed
 - Captions: 230 words = script. Sync checked at 12 points across the video (onsets after pauses): all within
   0.05 s except a soft "And" at 3.34 (0.17 s). In sync.
 Day 21: QA passed
+## Day 22 (81.5 s, 45 shots, swell 83 %, tail 0.67 s)
+- TP -0.5 dBTP. MUST. Fixed: qa_remix --duck 9 -> -14.2 LUFS, TP -1.7. The fx note at 68.0 is the designed
+  "And the twist?" suck/impact: it peaks in the pause and drops 10 dB when the voice starts at 68.7. minor.
+- 46.2-51.1 in the boat (s24-s26, "across the wildest sea on Earth"): his left hand aimed at a fixed point while
+  the tiller swings, so in the close-up the hand floats in the air over the deck (12-19 cm off). MUST. Fixed:
+  ep22.js atHelm() aims the grip at the tiller itself; re-rendered 45.82-50.87 and spliced (2445 frames).
+  Re-checked: hand on the rail/tiller bar, seams clean, -14.2 LUFS, TP -1.7. qa_reach still reports ~15 cm to the
+  tiller end (arm at full stretch), but in the picture the hand rests on the bar. minor.
+- 12.0-14.1 name card "Ernest Shackleton": binoculars cover his eyes (mouth and cheek visible). minor.
+- 14.3-14.6 foreground man cut at the right edge as the shot opens. minor.
+- 30.0-32.7 "On floating ice": top-down camp, the stove smoke rises straight at the lens as a column of blue
+  puffs; reads a bit odd but clear. minor.
+- 40.3-42.5 "nobody will ever look for them there": wide of the island beach, the men are specks. minor.
+- Captions: 224 words = script; 12 sample onsets within 0.14 s except one at 0.34 s. In sync.
+Day 22: QA passed
