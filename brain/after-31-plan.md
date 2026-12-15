@@ -24,3 +24,9 @@ Survived Somehow / Inked Odds / Luck Ink / Born Lucky Stories / Unbelievable Luc
 - Weekly Zap (or a GitHub Actions cron) -> a Google Sheet -> I read it and write the lessons into
   brain/feedback.md + performance.md: the second where viewers drop, which hooks hold, best post hour, best topics.
 - Use the lessons in the next scripts (hook, first 3 s, length, pacing).
+
+## Instagram handles (owner 2026-12-15: "find some names for instagram because i cant use spaces there")
+Rules: letters, numbers, . and _ only, max 30 chars, no space, can't start or end with a dot, no ".." in a row.
+Ideas: unbelievable.luck / unbelievableluck.daily / oddsdefied / odds.defied / the.lucky.ones / theluckyones.daily /
+survivedsomehow / still.here.stories / inked.odds / bornlucky.stories / oneinamillion.stories / dailyluckstories
+Availability not checked yet (instagram.com is outside this container's network). The owner types the name into the app.
