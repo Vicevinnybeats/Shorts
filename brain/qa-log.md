@@ -62,7 +62,8 @@ Title cards that repeat the caption are the Zelva style for this series (feedbac
 ## Day 9 (86.1 s, -14.1 LUFS, TP -1.1, swell 86 %)
 - 77.4-80.8 shots 49-50 "Twice / nobody is left behind": Sully walks the aisle with both hands out to the seat
   backs, but the backs are out of reach: hands hover 5-11 cm off them (qa_reach). MUST. Fix: ep9.js sullyAisle - a
-  hand that misses by > 3 cm hangs relaxed; re-render 77.4-80.8 pending.
+  hand that misses by > 3 cm hangs relaxed; 75.4-80.8 re-rendered and spliced; re-checked in the mp4: hands on the
+  seat backs where they reach, relaxed where not. Final mp4 -14.1 LUFS, TP -1.1.
 - 40.2-43.0 + 68.0-70.0 first officer's hand 3.3 cm off the binder (QRH). minor (at the 3 cm tolerance).
 - 80.9-82.4 Sully's hand 4 cm off the door frame, hidden behind the door panel in frame. minor.
 - 74.2-75.4 a red seat-belt light glows above his head. minor.
@@ -98,3 +99,5 @@ Day 7: QA passed
 - No picture must-fix.
 
 Day 14: QA passed
+
+Day 9: QA passed
