@@ -162,3 +162,9 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - Hourly scheduled task "Shorts remake: hourly resume" fires into this session (resumes stopped agents, runs the queue).
 - Queue: character bodies (before/after to owner) -> camera presets Days 1-8 + Day 9 build -> full re-render Days 1-9
   one at a time (ink B) -> mix with build/three/epN/audio_real stems -> checks -> replace on Drive -> build Days 10-14.
+- 2026-12-15 03:30: Days 1-11 built (camera presets, bodies, ink B, real sound stems). Day 1 rendered in ink:
+  build/share/luck-01-day1-ink.mp4 (93.2 s, -14.0 LUFS, sheet OK). Render manager v2 renders Days 2-14 (no uploads);
+  builder makes Days 12-14. Drive uploads need the owner's approval prompt -> do all uploads together when the owner
+  is back. Current Drive ids: 1 1fCOoEnIjAioe3_qrnN8aaDek8QIGxTnV, 2 1juSzJdVlC0mztUbu9J2PHGgx_aQcOgsT,
+  3 1NLIYCP40ut3JjpN31bHvOxhrlzTSY_bg, 4 1woJwCqczbaMTeEsaTWVtAZM91XBhU7wl, 5 1bP8pODwyCHZUYcYunzQiNia0BRyo2wyY,
+  6 1Ns6aOJA8iXfJDykBkHExu4qooIzF8Uki (folder 1YEB0M-8xNapliuDjuRkxJrXCiY1bOWiw, staging 1Jt8dk9P8FMI9Q_R5WIdbOYrrOvdQKl_X).
