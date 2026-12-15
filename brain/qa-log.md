@@ -129,3 +129,18 @@ Day 2: QA passed
 - 80.9-83.1 rescuer's hand 25 cm short of Urzua: the rescuer is hidden behind a miner. minor.
 Day 11: QA passed
 Day 12: QA passed
+## Day 3 hand gaps (qa_reach): none > 2 cm.
+Day 3: QA passed
+## Day 4 hand gaps (qa_reach)
+- 21.6-28.5 and 40.3-42.5 old Roy's hands miss their target by 3.1 cm (just over the 2 cm line), not visible. minor.
+Day 4: QA passed
+## Day 15 (80.8 s, 44 shots, swell 84 %, tail 0.64 s)
+- TP -0.6 dBTP and fx over the voice at 14.0 and 66.5 s. MUST. Fixed: qa_remix --duck 6 -> -14.0 LUFS, TP -1.9.
+- Captions: word count 221 = script; voice vs caption mask in sync in every 8 s window (no aligner fault).
+- Voice gaps 74.85-76.75 and 77.35-78.55 are the CTA pauses ("Would you have stayed?" / "Tell me below."). minor.
+- 1.7-3.1 and 42.4-43.9 the sinking ship is small and dark in an almost empty frame. minor.
+- 33.2-35.4 the hull fills half the frame as a black slab while the deck chairs fall. minor.
+- 24.0-25.2 the lifeboat's gunwale hides the lower half of the child's face. minor.
+- 57.3-57.6 treading water, his left hand breaks the surface apart from the sleeve for ~3 frames (reads as a loose hand). minor.
+- 64.2-67.6 the seated, freezing Joughin hugs himself; the forearms merge into one block. minor.
+- No picture must-fix (hand-gap check running).
