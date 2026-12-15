@@ -189,3 +189,9 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     hull; (b) kneeling used the floor height of the boat at rest while the boat heaves, so his boots poked out
     below. Seat people inboard with knees tucked (knee ~2.0), take the floor height from boat.localToWorld every
     frame, and look under every hull in low side shots.
+89. Day 28 sloop: he stood on the centre line of the cockpit and the boom (x 0, 1.35 m above the cockpit floor) ran
+    through his shoulder. Before standing anyone on a boat, list the spars at body height (boom, tiller, stays) and
+    stand them off those lines; look at the back view too.
+90. Day 28: two agents re-encoded the same day at once - a builder's SKIP_RENDER re-encode from the frames folder
+    wiped a QA splice made minutes earlier. Put fix frames into the day's frames folder as well as splicing, and
+    re-check the mp4 after anyone else's re-encode.

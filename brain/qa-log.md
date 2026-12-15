@@ -308,3 +308,23 @@ Day 26: QA passed
 - 75.2-77.4 the family on the sofa: a standing man is cut at the right edge. minor.
 - Hand gaps (qa_reach): none > 2 cm.
 Day 27: QA passed
+## Day 28 (89.5 s, 50 shots, swell 81 %, tail 0.47 s)
+- TP -0.4 dBTP, fx louder than the voice at 19.0/19.5/71.5. MUST. Fixed: qa_remix --duck 9 -> -14.1 LUFS,
+  TP -1.0 (remixed again after the builder's re-encode and my splice). The three windows are pauses (cut whooshes,
+  the twist hit at 72); every word is >= 13 dB over the fx in 0.25 s windows.
+- Captions: "He jumps into his life raft" 0.46 s late, "Ships pass by" 0.31 s late (checked on voice.wav). Fixed:
+  words.json 60-65 and 134-136 retimed (backup ep28qa/words_before_qa.json); re-rendered 25.4-26.95 and 51.6-52.45,
+  spliced. phrase check: no phrase start off by > 0.2 s.
+- 22.4-23.8 "Water pours in": the boom ran through his shoulder (he stood on the centre line under it). MUST. Fixed:
+  ep28.js stands him at x 0.38; re-rendered 22.38-23.8, spliced; the boom is behind him now.
+- The builder's second re-encode (20:28) replaced my first splice. Spliced again, remixed (-14.1 LUFS, TP -1.0)
+  and copied my 115 fix frames into build/three/ep28x (originals kept in my scratchpad), so a later SKIP_RENDER
+  re-encode keeps them. Re-checked in the mp4: boom behind him (f690), captions switch at f764 and f1551.
+- Coordinator lead: the pumping shot 47.7-50.2, canopy over his face - the builder re-shot it from the door side
+  (a76bf31, b14e16c) and re-encoded. Checked in the final mp4 (46.2-50.0): his face shows in both. fixed (builder).
+- 63.2-63.9 "Birds": low camera, his face slides in half-cut at the bottom then the right edge; the far birds read
+  as small grey T shapes. minor.
+- 67.1 "that lived under it": face cut at the left edge behind the canopy. minor.
+- Hand gaps (qa_reach): 3 cm on the spear gun 44.2-45.7 minor; 13-24 cm at 53-54 (waving), 62-63 (pointing),
+  75-79 (pointing) are free-air gestures, no object.
+Day 28: QA passed
