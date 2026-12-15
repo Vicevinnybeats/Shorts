@@ -118,7 +118,9 @@ Day 10: QA passed
   - Day 29: words 1-80 are interpolated (0.15 s each, "He fell" starts at 5.16 s while the voice starts at 0.3 s;
     the first 17 s of captions are wrong). MUST before render: rebuild words.json from the pauses (mistake 81 recipe).
     Not touched by QA (builder's day, not rendered yet).
-  - Day 20 26-36 s and 48-56 s match the voice weakly (no clear shift); check by eye when Day 20 renders.
+  - Day 20 26-36 s and 48-56 s: the weak match was breath/noise at -40 dB in the voice track; per-phrase check
+    (She pulls / Nothing / It doesn't open / She starts to spin / Faster / At seven hundred feet / her reserve opens)
+    shows every caption within 0.4 s of its words. In sync.
 Day 2: QA passed
 - Day 3 opening captions: re-rendered 0-3.6 with the fixed words, spliced (2538 frames); re-checked in the mp4:
   "She was on" / "the Titanic" + card / "And she survived" / "But that wasn't" now follow the voice. -14.1 LUFS, TP -1.1. Fixed.
@@ -161,3 +163,10 @@ Day 15: QA passed
 - 35.0-36.4 the cut on her arm shows only as a white bandage, no gore. ok.
 - Hand gaps (qa_reach): none > 2 cm.
 Day 16: QA passed
+## Leads to check when the days render (builders B and C)
+- Day 23: one hand misses the torch by 2 cm.
+- Day 26: the bench people's hands sit 9 cm off their knees; the 1993 slip is 3 cm off.
+- Day 28: in the pumping shot the raft's canopy hides most of his face.
+- Day 29: the Upper East Side shot shows only the tower, no person; the "ropes" shot shows only part of his hat;
+  a yellow post at the right edge of the twist shot; the instructor is cut off in "if it falls" and fills the top
+  of the frame in "lie down". Plus the words.json fault above.
