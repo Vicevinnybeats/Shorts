@@ -242,3 +242,13 @@ Day 21: QA passed
 - 40.3-42.5 "nobody will ever look for them there": wide of the island beach, the men are specks. minor.
 - Captions: 224 words = script; 12 sample onsets within 0.14 s except one at 0.34 s. In sync.
 Day 22: QA passed
+## Day 23 (77.5 s, 41 shots, swell 81 %, tail 0.60 s)
+- TP -0.9 dBTP, fx over the voice at 65.5-66.5. MUST. Fixed: qa_remix --duck 9 -> -14.2 LUFS, TP -1.5. What is
+  left at 66.0 is the designed "And the twist?" hit: it peaks in the pause and drops 13 dB as the voice starts at
+  66.2. minor.
+- Coordinator lead (hand 2 cm off the torch): qa_reach finds no gap > 2 cm; at 30.6 the firefighter's hand holds
+  the torch. OK.
+- 28.9-30.2 the second woman behind the mother is cut at the right edge. minor.
+- 66.1-75 grown-up Jessica close-ups: a child is cut at the right edge. minor.
+- Captions: 201 words = script; 12 sample onsets within 0.16 s. In sync.
+Day 23: QA passed
