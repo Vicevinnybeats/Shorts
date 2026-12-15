@@ -136,3 +136,5 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - 2026-12-15 owner: "Make them al to 31 show them at the end before upload" -> build Days 15-31 in the same
   remake look (ink B, Zelva bodies + camera presets, real sounds + music, all shot rules), render all 31, then SHOW
   all videos to the owner before ANY Drive upload. No upload until the owner approves after seeing them.
+- 2026-12-15 owner: "Make them all and check the errors or fauls per video when it's rendered" -> QA agent reviews every
+  rendered ink mp4 (technical + picture + sound), logs faults in qa-log.md, fixes the must-fix ones before showing.
