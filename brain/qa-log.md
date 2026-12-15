@@ -252,3 +252,14 @@ Day 22: QA passed
 - 66.1-75 grown-up Jessica close-ups: a child is cut at the right edge. minor.
 - Captions: 201 words = script; 12 sample onsets within 0.16 s. In sync.
 Day 23: QA passed
+## Day 24 (75.6 s, 36 shots, swell 83 %, tail 0.44 s)
+- TP -0.6 dBTP, fx louder at 14.0/19.0/23.0/43.5/47.5/55.0. MUST. Fixed: qa_remix --duck 9 -> -14.2 LUFS, TP
+  -1.6. Per-word check: the weak spots (2.77 "a", 27.14 "But", 34.94 "He") are cut whooshes in the silence just
+  before the voice comes in (words.json starts ~0.15 s early there); the spoken vowels sit 15-25 dB over the fx.
+  minor.
+- 32.1-33.5 "He tries to cut it free": empty fist in front of his chest, no knife. 35.0-36.5 "reserve": hand in
+  front of the chest near the handle. Read as gestures. minor.
+- Canopy cells red/yellow/black/white alternate; not a flag layout. OK.
+- Captions: 191 words = script; 12 sample onsets within 0.1 s except 0.32 s and 0.24 s. In sync. Hand gaps
+  (qa_reach): none > 2 cm.
+Day 24: QA passed
