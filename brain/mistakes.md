@@ -195,3 +195,7 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 90. Day 28: two agents re-encoded the same day at once - a builder's SKIP_RENDER re-encode from the frames folder
     wiped a QA splice made minutes earlier. Put fix frames into the day's frames folder as well as splicing, and
     re-check the mp4 after anyone else's re-encode.
+91. Days 27/28 (render manager): the builder fixed shots and re-encoded/re-muxed AFTER QA had started (ep27qa/ep28qa
+    existed): Day 28's re-encode wiped a QA splice, Day 27's re-mux brought back a too-loud peak. Rule: once a day has
+    a qa-log entry or a build/three/epNNqa/ folder, the builder never re-encodes or remixes it; send the fix (file,
+    shot, frames) to the QA agent instead. Check for epNNqa before every SKIP_RENDER re-encode.
