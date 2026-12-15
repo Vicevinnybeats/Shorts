@@ -185,3 +185,7 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 87. Day 22 helm close-up: the hand was aimed at a fixed point where the tiller rests, but the tiller swings, so in
     the close-up his hand floated in the air above the deck. Aim a grip at the moving part itself
     (part.localToWorld(...)) every frame, and check the hand in every close-up where something moves.
+88. Day 25 open boat: (a) sitting near the side of a round hull with straight shins, his feet came out under the
+    hull; (b) kneeling used the floor height of the boat at rest while the boat heaves, so his boots poked out
+    below. Seat people inboard with knees tucked (knee ~2.0), take the floor height from boat.localToWorld every
+    frame, and look under every hull in low side shots.

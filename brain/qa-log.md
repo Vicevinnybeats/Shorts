@@ -263,3 +263,18 @@ Day 23: QA passed
 - Captions: 191 words = script; 12 sample onsets within 0.1 s except 0.32 s and 0.24 s. In sync. Hand gaps
   (qa_reach): none > 2 cm.
 Day 24: QA passed
+## Day 25 (82.5 s, 50 shots, swell 83 %, tail 0.52 s)
+- TP -0.7 dBTP. MUST. Fixed: qa_remix --duck 6 -> -14.1 LUFS, TP -1.7.
+- 17.2-19.1 and 33.8-35.1 fishing in the boat ("a quick shark-fishing trip", "He catches fish"): his feet stick
+  out under the hull. MUST. Fixed: ep25.js fishing() seats him inboard (x -0.05) with knees tucked (knee 2.0).
+- 35.1-37.2 "He grabs turtles": his boots poke out under the hull (kneel height ignored the boat heave) and the
+  turtle's head pushes into his face. MUST. Fixed: that shot lifts him to the boat's real floor height each frame
+  and turns the turtle's head away from him.
+  Re-rendered 17.22-19.12, 33.84-35.12 and 35.12-37.23, spliced (2475 frames). Re-checked: no feet under the
+  hull, face clear, seams clean, -14.1 LUFS, TP -1.7.
+- 33.8-35.1 the fish jumps on the line beside the hull, not in his hands. minor.
+- Hand gaps (qa_reach), checked in the mp4, all minor: 40.0 hands up to the rain (5.5 cm); 45.7-47.2 the
+  mother's hand near the daughter's raised hand (11.5 cm); 56.9-58.1 swimming (hands at the water, head only).
+- 74.4-76.4 the scientist is cut at the top edge. minor.
+- Captions: 226 words = script; 12 sample onsets within 0.1 s except 0.22 s and 0.17 s. In sync.
+Day 25: QA passed
