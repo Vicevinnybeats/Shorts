@@ -199,3 +199,9 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     existed): Day 28's re-encode wiped a QA splice, Day 27's re-mux brought back a too-loud peak. Rule: once a day has
     a qa-log entry or a build/three/epNNqa/ folder, the builder never re-encodes or remixes it; send the fix (file,
     shot, frames) to the QA agent instead. Check for epNNqa before every SKIP_RENDER re-encode.
+91. Day 30 rain shot: a craneDown move on a hillside ended under the ground (the crane drops the lens ~0.6 m and the
+    path rises toward the cave), showing the underside of the rocks and the cave tube. Start crane moves high enough
+    for the ground under the END position, and still the last frames of every crane shot.
+92. Day 30 sump: the lens 0.75 m off the diver in a 1.35 m tube plus a sideways slide sat inside the wall for the first
+    frames and swept wall rocks over the subject. In tubes and tunnels keep the lens near the centre line and the
+    slide small; still the first frames of each shot.

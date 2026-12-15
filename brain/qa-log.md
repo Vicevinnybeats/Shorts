@@ -343,3 +343,25 @@ Day 28: QA passed
 - 13.2-15.0 top-down on the platform: his head at the top edge. minor. 38.6 a doctor cut at the right edge. minor.
 - Hand gaps (qa_reach): none > 2 cm.
 Day 29: QA passed
+## Day 30 (76.6 s, 41 shots, swell 86 %, tail 0.46 s)
+- Loudness -14.0 LUFS, TP -1.1, but 21 words had the fx within 8 dB ("the" 3.6 s at 1.1 dB, "the" 66.4 at 3.1 dB,
+  "them..." 22.2 at 3.8). MUST (voice buried). Fixed: qa_remix --duck 9 -> -14.1 LUFS, TP -1.9; lowest word now
+  6.3 dB ("cave..." 2.56, under the cave-drip cue).
+- 19.93-20.13 "rain comes": the craneDown move took the lens under the hillside for the last 6 frames (flat green, then
+  a grey underside with the black cave tube). MUST. Fixed: ep30.js starts the camera at y 4.0 (was 3.2); re-rendered
+  18.48-20.15.
+- 59.70-59.90 "and divers carry": the lens started inside the tube wall - 6 near-black frames of rock at the cut.
+  MUST. Fixed: camera nearer the tube centre (x -0.4 off the diver, was -0.75) and slide 0.12 (was 0.3; -0.3 tested
+  and swept a rock over his face at 60.6); re-rendered 59.7-62.2. Both runs spliced (2298 frames), seams checked,
+  fix frames copied into build/three/ep30x.
+- Captions: all 40 phrase starts within 0.2 s of the voice.
+- Render manager leads (re-shoots it tested read worse): "Their coach once" 28.0-29.4 almost black apart from a torch;
+  "and blocks the way out" 22.6-24.2 water only; the night "Alive" crowd 64.6-65.9 dark and small. minor. The Saman
+  Kunan lines (50.5-55.3) show the tanks and the empty passage - fits, no face of the man who died.
+- 55.4-57.9 "Today a statue of him stands near the cave": shown as a white plinth with candles and marigolds, no
+  statue. minor (no face of the dead man, but the words say statue).
+- 45.7-46.5 "Brilliant": the divers' heads at both frame edges, half cut. 67.4 the first monk cut at the left edge.
+  37.9-38.7 the soldiers half hidden in the bushes. minor.
+- Hand gaps (qa_reach): the stretcher grips 62.3-66.2 miss by 3.7-4.3 cm in a wide shot (rescuers ~1/6 of the frame
+  height) - reads as held. minor.
+Day 30: QA passed
