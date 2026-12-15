@@ -278,3 +278,14 @@ Day 24: QA passed
 - 74.4-76.4 the scientist is cut at the top edge. minor.
 - Captions: 226 words = script; 12 sample onsets within 0.1 s except 0.22 s and 0.17 s. In sync.
 Day 25: QA passed
+## Day 26 (72.8 s, 40 shots, swell 78 %, tail 0.64 s)
+- TP -1.2 dBTP but fx over the voice at 8.5/21.0/36.5 and on the first word "She" (0.2 dB margin). MUST. Fixed:
+  qa_remix --duck 9 -> -14.0 LUFS, TP -1.9; every spoken word now peaks >= 8 dB over the fx.
+- Captions: 179 words = script. Mostly in sync, but a few chunks start 0.3-0.4 s before the voice: "Four wins."
+  (37.2, voice at 37.65), "it." (42.7, said at ~42.5), "So how did she" (62.8, voice at 63.1). minor (under
+  0.5 s, the chunk is still on screen while it is said).
+- Coordinator leads: the bench man's hands are 9 cm off his knees (qa_reach, same value in every shot where he is
+  in the set) - in the mp4 at 41.1-42.9 his hands rest on his knees and the woman holds the newspaper. minor.
+  The 1993 slip is 3 cm off her hands (9.5-16.3) - reads as held. minor.
+- 37.1-37.3 the clerk's hand is cut at the lower left edge. minor.
+Day 26: QA passed
