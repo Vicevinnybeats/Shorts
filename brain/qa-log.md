@@ -152,3 +152,12 @@ Day 4: QA passed
 ## Day 14 hand gaps (qa_reach): none > 2 cm.
 ## Day 15 hand gaps (qa_reach): none > 2 cm.
 Day 15: QA passed
+## Day 16 (82.0 s, 49 shots, swell 80 %, tail 0.63 s)
+- TP -0.8 dBTP and fx over the voice at 21.0-21.5 s. MUST. Fixed: qa_remix --duck 6 -> -14.1 LUFS, TP -1.9.
+- Captions: 243 words = script, in sync with the voice in every 8 s window.
+- 50.6-53.9 the river is the same brown as the forest floor, so "she floats down the river" reads as lying on the ground. minor.
+- 66.6-68.6 Herzog is a speck far down the runway. minor.
+- 77.4-78.6 grown-up Juliane: hatching runs over the face where it meets the grey hair. minor.
+- 35.0-36.4 the cut on her arm shows only as a white bandage, no gore. ok.
+- Hand gaps (qa_reach): none > 2 cm.
+Day 16: QA passed
