@@ -170,3 +170,14 @@ Day 16: QA passed
 - Day 29: the Upper East Side shot shows only the tower, no person; the "ropes" shot shows only part of his hat;
   a yellow post at the right edge of the twist shot; the instructor is cut off in "if it falls" and fills the top
   of the frame in "lie down". Plus the words.json fault above.
+## Day 17 (71.4 s, 41 shots, swell 75 %, tail 0.64 s)
+- TP -0.8 dBTP and fx over the voice at 57.5-58.0 s. MUST. Fixed: qa_remix --duck 6 -> -14.1 LUFS, TP -1.8.
+- 65.7-68.9 closing shots ("When did you last check your old pockets?" / "Tell me below"): the shirt hanger's hook
+  sits over his mouth, so he looks like he is biting it. MUST. Fixed: ep17.js proud() holds the shirt 14 cm lower
+  (hook below the chin); 65.7-68.88 re-rendered and spliced (2142 frames). Re-checked: face clear. TP -1.8.
+- Captions: 200 words = script, in sync.
+- 2.8-4.6, 28.7-31.7: rooms and houses with no person (closet / "days pass"). minor (time-passing shots).
+- 22.7-24.8 the claims office shows two tiny figures. minor.
+- 68.85 the last frames before the cut are blurred (transition blur, in the original too). minor.
+- Hand gaps (qa_reach): none > 2 cm.
+Day 17: QA passed

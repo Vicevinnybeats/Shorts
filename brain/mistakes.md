@@ -173,3 +173,6 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 83. Day 3 opening captions: the aligner stretched the first two words to 1.07 s each, so the hook's captions ran up
     to 2 s behind the voice although the word count was right. Check the first 5 s of every words.json against the
     voice's pauses (silencedetect), not only the totals: the hook is where a late caption hurts most.
+84. Day 17 closing shots: a shirt held up by its hanger with the hook at chest + 0.32 m put the hook over his mouth
+    (he looked like he was biting it). Something held up in front of the body keeps its top below the chin
+    (chest + 0.18 m or lower); check the face in every "holds it up" shot.
