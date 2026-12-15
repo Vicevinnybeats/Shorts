@@ -176,3 +176,6 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 84. Day 17 closing shots: a shirt held up by its hanger with the hook at chest + 0.32 m put the hook over his mouth
     (he looked like he was biting it). Something held up in front of the body keeps its top below the chin
     (chest + 0.18 m or lower); check the face in every "holds it up" shot.
+85. Day 19 boat close-up: a standing man right behind a seated one shows nothing but his wide straw-hat brim above
+    the seated man's head, so it reads as a halo or a floating disc. Put a helper beside, not directly behind, the
+    subject of a close-up (or hide his hat), and check the top of the head in push-in shots.

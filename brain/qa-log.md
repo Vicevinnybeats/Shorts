@@ -193,3 +193,14 @@ Day 17: QA passed
 - 63.6-65.9 the fitter's right hand hovers above the window frame. minor.
 - Captions: 190 words = script, in sync. Hand gaps (qa_reach): none > 2 cm.
 Day 18: QA passed
+## Day 19 (82.5 s, 54 shots, swell 81 %, tail 0.56 s)
+- TP -1.0 dBTP, fx over the voice at 19.0 and 67.0 s. MUST. Fixed: qa_remix --duck 6 -> -14.1 LUFS, TP -1.8.
+- 65.24-67.7 on the fishing boat ("He's lost nine kilos. But he's alive."): the fisherman behind him is hidden except
+  his straw-hat brim, which floats over Poon's head like a halo. MUST. Fixed: ep19.js inBoat() puts the fisherman
+  further to the side (x +0.62, z -0.5, turned 0.75), his hand still on Poon's shoulder; re-rendered 65.24-67.68 and
+  spliced (2475 frames). Re-checked: no halo, TP -1.8.
+- Hand gaps (qa_reach), checked in the mp4, all minor: 24.0-24.7 swim strokes in open water; 46.6-47.7 reaching
+  for the seabird; 49.5-51.1 hand shading his eyes; 52.6-53.8 waving at the plane; 61.3-62.1 fisherman waving;
+  40.2-42.7 arms out in the rain (4 cm).
+- Captions: 248 words = script, in sync.
+Day 19: QA passed
