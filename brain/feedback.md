@@ -133,3 +133,6 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   ORDER: remake Days 1-9 (ink B, new bodies, Zelva camera presets, real sounds + music), replace on Drive, then build 10-14.
 - 2026-12-15 owner: "Correct them all and make from 1 to 14 again" -> all 14 days get the full remake (ink B, Zelva
   bodies, camera presets, real sounds + music, all shot rules) and go to Drive.
+- 2026-12-15 owner: "Make them al to 31 show them at the end before upload" -> build Days 15-31 in the same
+  remake look (ink B, Zelva bodies + camera presets, real sounds + music, all shot rules), render all 31, then SHOW
+  all videos to the owner before ANY Drive upload. No upload until the owner approves after seeing them.

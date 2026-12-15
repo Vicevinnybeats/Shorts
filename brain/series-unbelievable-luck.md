@@ -44,3 +44,27 @@ Episode list (status: ALL facts still to verify; [?] = weak sources, swap if not
 29 Swallowed by a humpback whale and spat out - Michael Packard, Cape Cod, 2021
 30 Both parachutes failed, a blackberry bush saved him - Michael Holmes, New Zealand, 2006
 31 The pilot sucked out of the cockpit window - British Airways 5390, 1990
+
+## Days 15-31 order (2026-12-15, owner: "make them all to 31, show them at the end before upload")
+Days 1-14 already done: Yamaguchi, Vesna, Violet, Roy, Harrison, Alkemade, Hodges, Buxton, Flight 1549, Apollo 13,
+Petrov, Chile miners, Pahlsson, Packard. Remaining stories, spread so sea/air/land/money alternate:
+15 Charles Joughin - the Titanic baker who lasted hours in the icy water (1912)
+16 Juliane Koepcke - fell from a plane into the Amazon, walked out after 11 days (1971)
+17 Jimmie Smith - a $24M lottery ticket forgotten in an old shirt (New Jersey, 2016)
+18 British Airways 5390 - the pilot sucked out of the cockpit window, held by his crew (1990)
+19 Poon Lim - 133 days alone on a raft (1942-43)
+20 Joan Murray - parachute failed, fell into fire ants that kept her heart going (1999)
+21 Saroo Brierley - found his home on Google Earth after 25 years (1986/2012)
+22 Mauro Prosperi - lost 9 days in the Sahara during a marathon (1994)
+23 Baby Jessica - 58 hours in a well (Texas, 1987)
+24 Michael Holmes - both parachutes failed, a blackberry bush saved him (NZ, 2006)
+25 Jose Salvador Alvarenga - 438 days adrift across the Pacific (2012-14)
+26 Joan Ginther - won the lottery 4 times (facts only; NEVER suggest cheating - she was never accused)
+27 Beck Weathers - left for dead on Everest, walked back into camp (1996; do not show or voice the dead)
+28 Steven Callahan - 76 days adrift in a rubber raft (1982)
+29 Alcides Moreno - fell 47 floors and lived (New York, 2007; his brother's death is NOT shown or voiced)
+30 Thai cave rescue - 12 boys + coach, 18 days (2018; Saman Kunan named with respect, never shown)
+31 Recap - "who was the luckiest?" all 30 heroes, viewers vote, series 2 tease
+Dropped: Mike the headless chicken (gore), Figlock + Bill Morgan (weak sources).
+Every fact in 2+ sources before the script (brain/epNN-<name>-facts.md). If one fails, swap in a verified story and
+log it here.
