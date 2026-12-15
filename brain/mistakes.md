@@ -167,3 +167,4 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     (0.15 s per word, then gaps of 3-4 s) although the voice itself was fine. Check words.json before building: if the
     times look uniform, rebuild it from the voice's own pauses (ffmpeg silencedetect n=-35dB d=0.25: one speech
     segment per sentence; words spread by letter count inside each segment). Day 21 matched 42 of 42 sentences.
+82. Day 21 map shots: a high camera over a finite map board saw its edge running into the dark, and a thin ring drawn at y 0.3 broke into dashes (depth fight at 900 m). Fix: lay a wider low-res land/sea plane under the board (depthWrite off, drawn first), set the light's clear/fog to a sky haze, and draw thin overlay lines (rings, traces) with depthTest off and a width that scales with camera height.
