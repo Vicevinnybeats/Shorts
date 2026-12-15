@@ -91,3 +91,10 @@ Day 1: QA passed
 Day 5: QA passed
 Day 6: QA passed
 Day 7: QA passed
+## Day 14 (78.8 s, swell 73 %)
+- TP -0.8 dBTP; fx over the voice at 19-20 s. MUST. Fixed: qa_remix --duck 6 -> I -14.1 LUFS, TP -2.7 dBTP.
+- 63.3-65.1 "no broken bones": stands in the ward with no contact shadow. minor.
+- 56.6-58.2 crewmate pulls him up: hands meet at the gunwale, ok. Swell 73 % (target 74-92). minor.
+- No picture must-fix.
+
+Day 14: QA passed
