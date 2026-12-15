@@ -131,3 +131,8 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     map 12 m away, the horizon) the camera flies through the ceiling or the floor and the end still is an empty
     colour field (Day 11: 3 shots). Give these presets zm.dist (1-2 m indoors, 6 m outside, 60 m over clouds).
 67. The default 'line' mouth reads as a SMILE. Tense or sad beats need mouth 'flat' (person.js, Day 11) or 'o'.
+68. Never add a `// comment` in the middle of a one-line shot(...) callback: it comments out the rest of the line
+    and the whole module fails to load ("Unexpected token )"), so every record.mjs process dies after 120 s (Day 12
+    ink render). Use `/* ... */` inside a line, and render one still after every edit before committing.
+69. A one-frame dip inside a flash envelope (lightning 1 -> 0.3 -> 0.85) is an A-B-A flicker spike when the dip is
+    shorter than two frames (0.06 s at 30 fps can land on one frame). Keep every step of a flash >= 0.07 s (Day 4).
