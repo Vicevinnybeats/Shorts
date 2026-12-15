@@ -394,3 +394,10 @@ Day 31: QA passed
   groups 0.22-0.38, Day 15 Charles/April/Then/Tell, Day 18 Frostbite, Day 29 "on Christmas Day" 0.25.
 - New check: scratchpad chunkcheck.py looks at EVERY caption chunk start (3 words or punctuation), not only words
   after a pause, against the v_n stem: all 31 days now show no chunk shown > 0.4 s before the voice.
+## Day 30 addendum - "Their coach once" (coordinator: lighting only)
+- The near-black shot is the torch close-up 27.88-29.4 ("Just their flashlights", the "Their coach once" caption
+  comes up over its last 2 frames). Fixed: a new 'torch' light preset for that shot only (shade 0.13 -> 0.3, fog
+  0.07 -> 0.03, warmer clear colour); the cave roof, rocks, water and his hand now read. Action and camera unchanged.
+  Re-rendered 27.88-29.41, spliced (2298 frames), frames copied into build/three/ep30x; -14.1 LUFS, TP -1.9.
+- Note: the coach and the boys are not in that frame (the camera looks past the torch at the water), so lighting
+  cannot show them there; the coach is lit and clear in the next shot from 29.4. Left as is (no action change).
