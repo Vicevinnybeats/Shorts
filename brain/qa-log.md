@@ -120,3 +120,12 @@ Day 10: QA passed
     Not touched by QA (builder's day, not rendered yet).
   - Day 20 26-36 s and 48-56 s match the voice weakly (no clear shift); check by eye when Day 20 renders.
 Day 2: QA passed
+- Day 3 opening captions: re-rendered 0-3.6 with the fixed words, spliced (2538 frames); re-checked in the mp4:
+  "She was on" / "the Titanic" + card / "And she survived" / "But that wasn't" now follow the voice. -14.1 LUFS, TP -1.1. Fixed.
+## Day 11 hand gaps (qa_reach): none > 2 cm.
+## Day 12 hand gaps (qa_reach)
+- 71.4-72.5 miner R misses 13 cm: miners seen from behind, hand not in view. minor.
+- 77.6-78.9 rescuer's hand 24 cm short of the miner's chest: from the camera it reads as a hand on his shoulder. minor.
+- 80.9-83.1 rescuer's hand 25 cm short of Urzua: the rescuer is hidden behind a miner. minor.
+Day 11: QA passed
+Day 12: QA passed
