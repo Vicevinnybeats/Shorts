@@ -12,6 +12,7 @@ for the "left for dead" morning), so the script says "May 1996" and "in the morn
 | The next day climbers found him half-buried in the snow and judged him too far gone to be saved; he was left for dead | All That's Interesting; HowStuffWorks; Wikipedia |
 | His wife (Peach) in Dallas was told by phone that he had died; hours later a second call: he was alive | People via AOL; All That's Interesting; D Magazine |
 | He woke up, saw his family in his mind (a vision of his family drove him), got up and walked alone, half blind, into the camp | Mail on Sunday (his own essay); Irish Times; Wikipedia (walked unassisted to Camp IV); D Magazine (stumbled into Camp Four) |
+| His family: his wife Peach and their two children (Meg and Bub); "the image of my wife and children" drove him to his feet (picture only: the wife and two teens on the sofa) | People via AOL; Irish Times; D Magazine |
 | Climbers helped him down the mountain (Breashears, Viesturs, Athans and others) | NOVA (PBS); Wikipedia |
 | His wife pushed for a helicopter rescue | All That's Interesting; Mail on Sunday / Ranker |
 | A Nepalese Army pilot (Lt Col Madan Khatri Chhetri) flew him off the mountain: the highest helicopter rescue made until then | NOVA (PBS); UPI; Wikipedia |
