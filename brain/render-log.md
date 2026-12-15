@@ -954,3 +954,11 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   music_check: no dropouts (min short-term -37.7 LUFS). No CC-BY. Run with OV_CACHE_ONLY=1 (the API is throttled).
 - Post text: episodes/luck-11-full/post.txt (copy in build/three/ep11/post.txt). Code commit 0b861d3. Nothing uploaded.
 - Day 11 built; stills pass
+
+## 2026-12-15 Ink remake renders (ink B, new bodies, Zelva camera v2, real-sound mix)
+Tools (code 35d89ee): `pipeline/three/ink_day.sh N [procs]` (frames build/three/epNx, real-sound mix via mix_real.py,
+x264 crf 23 maxrate 6M, aac 192k, faststart), `midstills.sh N` (one mid still per shot -> build/three/epNmid/sheet.jpg),
+`check_video.sh file sheet` (duration, LUFS, A-B-A YAVG flicker >12, contact sheet). Nothing uploaded.
+Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
+- Day 1: build/share/luck-01-day1-ink.mp4, 93.2 s, -14.0 LUFS, flicker none, sheet looked at. No fixes.
+- Day 2: build/share/luck-02-day2-ink.mp4, 102.4 s, -14.1 LUFS, flicker none (3072 frames), sheet looked at. No fixes.
