@@ -80,8 +80,12 @@ Title cards that repeat the caption are the Zelva style for this series (feedbac
 - TP -0.8 dBTP. MUST. Fixed: qa_remix --duck 6 -> I -14.2 LUFS, TP -1.9 dBTP.
 - Ring glint = a plain white square plane: 1.7-3.0 (saucer), 35.5-36.6 ("Or is it?"), 49.6-50.5 (a white square
   over her face on "Then she sees"), 65.5-67.1, 75.2-76.2 (her hand). MUST. Fixed: sets_ep13.js makeRing glint
-  gets a soft star texture (stills checked at 2.3/36.0/49.9/66.0/75.6); re-rendering those seconds, splice pending.
+  gets a soft star texture; those seconds re-rendered and spliced; re-checked in the mp4 at 2.3/36.0/49.9/50.05/66.0/
+  75.6: soft star glint, no square. Final mp4: -14.2 LUFS, TP -1.9.
 - 28.4 "they even rebuild": Ola half out of the right edge. minor.
+- Hand-gap check (qa_reach) runs after the open re-renders; any fault found is fixed by splice.
+
+Day 13: QA passed
 
 Day 1: QA passed
 Day 5: QA passed
