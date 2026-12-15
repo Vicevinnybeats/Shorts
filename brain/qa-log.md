@@ -24,3 +24,35 @@ Title cards that repeat the caption are the Zelva style for this series (feedbac
   he reads as floating ("fisher floats" leftover). minor.
 - 73.0-74.8 "2 burned hats": the hats read as brown slabs. minor.
 - No must-fix (hand-gap check pending).
+## Day 2 (102.4 s, -14.1 LUFS, swell 79 %)
+- TP -0.3 dBTP (AAC overshoot after the sample-peak limiter). MUST. Fix: qa_remix.py (true-peak limiter) - pending splice.
+- 76.4-78.8 shot 34 "She's paralysed": hospital blanket floats as a slab above her, hands and feet poke out under it.
+  MUST. Fixed: ep2.js lieBed blanket y 0.95 -> 0.84; shots 32-34 (71.4-78.85) re-rendered, splicing.
+- s9 subject small in frame. minor.
+- Hand gaps (qa_reach): none > 2 cm.
+## Day 3 (continued)
+- 35.0-36.75 shot 16 "it hits an iceberg": the iceberg is a cluster of ball-size lumps (makeIceberg scales its
+  lumps by 1, size only moves them), reads as pebbles against the liner; far bergs at 3.0-4.5 and 42.4-45.7 are
+  invisible specks. MUST (lead from builder A, mistake 70). Fixing: additive makeBigBerg in sets_ep3.js (the
+  makeBerg approach of sets_ep15.js), ep3.js swaps the bergs at the same places, near berg moved x 28 -> 36.
+## Day 5 (95.7 s)
+- TP -0.7 dBTP. MUST. Fixed: qa_remix.py -> I -14.4 LUFS, TP -2.9 dBTP.
+- 18.0-19.0 "when the boat flips over" + 20.0: crash fx -17.7 dB over the voice -21.4 dB. MUST. Fixed: fx ducked
+  6 dB under the voice (qa_remix --duck 6): 18 s voice -20.1 / fx -27.2, 19 s -23.7 / -27.4; the loud fx at 20.0-20.3
+  is in a voice gap (voice back at 20.4, fx -22 dB under it).
+- swell at 73 % (target 74-92). minor.
+## Day 6 (87.7 s, swell 83 %)
+- TP -0.2 dBTP + voice buried at 46.9 s (fx -23.7 vs voice -21.3). MUST. Fixed: qa_remix --duck 6 -> I -14.2 LUFS,
+  TP -1.7 dBTP.
+- 6.5-7.85 shot 4 "Nicholas Alkemade" (his name card): the camera sat OUTSIDE the turret dome, a dark frame rib
+  sweeps across and covers his face. MUST. Fixed: ep6.js camera moved inside the dome (offset 0.55/1.15 ->
+  0.32/0.85); stills checked, face clear; 6.5-7.85 re-rendered (41 frames), splicing.
+- 8 voice gaps of 1.2-1.7 s (15.7, 19.7, 28.1, 32.1, 41.1, 56.9, 73.1, 80.9) = dramatic beats filled by fx. minor.
+- 38.3-39.1 "Stars spinning": empty starry sky POV. minor.
+## Day 7 (77.6 s, swell 84 %)
+- TP -0.7 dBTP. MUST. Fixed: qa_remix --duck 6 -> I -14.2 LUFS, TP -1.6 dBTP.
+- 14.7-16.3 "under a blanket": no blanket visible in the close-up. minor.
+- Picture: no must-fix (handover at 70.7, magnifier at 47, rock at 33 checked zoomed).
+## Day 8 (82.1 s, -14.1 LUFS, TP -1.2, swell 90 %)
+- 62.4-63.9 grey rabbits sit in the foreground at knee height, little contact shadow. minor.
+- No must-fix (hand-gap check pending).
