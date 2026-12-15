@@ -73,3 +73,5 @@ Petrov, Chile miners, Pahlsson, Packard. Remaining stories, spread so sea/air/la
 Dropped: Mike the headless chicken (gore), Figlock + Bill Morgan (weak sources).
 Every fact in 2+ sources before the script (brain/epNN-<name>-facts.md). If one fails, swap in a verified story and
 log it here.
+- 2026-12-15 SWAP (builder B): Day 22 Mauro Prosperi -> Shackleton's Endurance (1914-16, all 28 men survived). Reason:
+  the Marathon des Sables founder calls Prosperi's account "a fabrication" (contested story). Facts: ep22-shackleton-facts.md.
