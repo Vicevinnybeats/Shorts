@@ -144,3 +144,11 @@ Day 4: QA passed
 - 57.3-57.6 treading water, his left hand breaks the surface apart from the sleeve for ~3 frames (reads as a loose hand). minor.
 - 64.2-67.6 the seated, freezing Joughin hugs himself; the forearms merge into one block. minor.
 - No picture must-fix (hand-gap check running).
+## Day 13 hand gaps (qa_reach), all checked in the mp4, minor
+- 33.5-34.4 Lena's hand 4 cm above the plate; 40.4-42.1 and 69.1-71.2 her free right hand gestures 12-14 cm short of
+  its mark (reads as a gesture); 57.9-59.2 her left hand 38 cm short, off screen (the shot is the pointing hand);
+  71.4-72.8 Dad's hands 3-8 cm off the ring tool (they read as gripping it); 73.0-76.1 Dad's left hand 25 cm short,
+  only his hand shows at the frame edge, gesturing. No must-fix.
+## Day 14 hand gaps (qa_reach): none > 2 cm.
+## Day 15 hand gaps (qa_reach): none > 2 cm.
+Day 15: QA passed
