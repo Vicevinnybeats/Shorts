@@ -34,3 +34,13 @@
 ## 2026-12-14 owner picked ink style B (strong)
 - "B strong is good". B is the default for every episode (record.mjs --ink B).
 - Next: hands, clothing, feet and legs in the Zelva way but with our own characters (zelva-characters.md).
+
+## 2026-12-15 Zelva body parts on our characters (person.js, code commit 333d4ed)
+- Hands: palm + 4 two-segment fingers + thumb, nails and a knuckle line, ~0.54 head long. Poses relax/open/flat/grip/
+  fist/point with set({ handR: 'point', handL: 'fist' }). Default: grip while reach() holds something or a briefcase
+  is carried, relax otherwise. Use 'point' with point(), 'open' for surprise, 'flat' on a table, 'fist' for anger/fear.
+- Limbs are tapered lathe shapes; ink crease lines at elbow, waist, knee and ankle; cuffs, trouser hems, shirt placket,
+  jacket opening, lapels and pocket flaps. Shoes are rounded uppers on flat dark soles; `boots: true` gives boots.
+- Faces, heads, hair, colours, presets and the skeleton are unchanged, so reach() and sitOn() work as before.
+- QA: `inktest.mjs <out> "handtest:0.5,3.5,5.5,6.5,7.5" --styles B` shows hand poses close up and every body.
+- Cost: about 1.03x per frame (A/B: 12.7 s vs 13.0 s for the same 7 style-B stills).

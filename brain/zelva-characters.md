@@ -40,7 +40,7 @@ session scratchpad only. Never upload, commit or feed these frames to a model. R
 - Poses are strong and simple: hands to the face, a finger raised, arms wide, fists raised.
 
 ## What we built from it (pipeline/three/src/person.js, 2026-12-14)
-- 5-finger hands (palm + 4 two-segment fingers + a thumb, nails, a knuckle line), ~0.47 head long, poses
+- 5-finger hands (palm + 4 two-segment fingers + a thumb, nails, a knuckle line), ~0.54 head long (scaled 1.15), poses
   relax/open/flat/grip/fist/point via set({ handR, handL }); reach() and holding a briefcase grip automatically.
 - Lathe-shaped tapered limbs, sleeve hems and folds, jacket cuffs, elbow creases, trouser knee/ankle creases + hem.
 - Shoes: rounded upper on a flat dark sole with a toe-cap line; boots: option `boots: true`.

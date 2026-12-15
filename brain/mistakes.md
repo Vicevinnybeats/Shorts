@@ -122,3 +122,8 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     (Day 7: Ann stood inside the coffee table in three shots).
 62. Owner (Day 7): do not always zoom in. About 1 in 3 moving shots pulls out (zm push -0.1 plus the dolly reversed, so
     the END frame is the old, already checked start frame); never more than 3 push-ins in a row; run zoomMix().
+63. A torus scaled only in x/y keeps its tube thickness on z: ink lines became 3 cm black bands. Scale all three axes.
+64. Limb pieces must overlap at the joints (thigh into shin, sleeve into forearm); a gap of even 1 cm shows as a dark
+    outline ring at the knee or the elbow. Bare legs need no ankle "sock" cylinder.
+65. Hands are now big (5 fingers): after changing a body part, re-run the contact check (record.mjs --times at the
+    start/middle/end of every shot) and grep for "misses by"; Days 5, 7 and 8 passed with zero misses (441 stills).
