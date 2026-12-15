@@ -163,3 +163,7 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 80. A camera that blends (lerp) from a far wide into the hook framing can fly THROUGH a big prop on the way
     (Day 14 end loop went through the whale). Start the wide on the same line as the end framing (pull back
     along it and up) and check a still in the middle of the blend, not only the start and the end.
+81. Day 21 voice: the CI aligner (faster-whisper) heard only 103 of 230 words, so words.json was mostly interpolated
+    (0.15 s per word, then gaps of 3-4 s) although the voice itself was fine. Check words.json before building: if the
+    times look uniform, rebuild it from the voice's own pauses (ffmpeg silencedetect n=-35dB d=0.25: one speech
+    segment per sentence; words spread by letter count inside each segment). Day 21 matched 42 of 42 sentences.
