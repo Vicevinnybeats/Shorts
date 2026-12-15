@@ -1,5 +1,10 @@
 # 31-day plan "Unbelievable Luck" (draft 2026-12-11, waiting for owner OK)
 
+> 2026-12-15: OLD DRAFT ORDER - the day numbers below are NOT the real ones. The real order (Day N = the Nth video,
+> same number in the file name, post.txt and Drive) is in series-unbelievable-luck.md: Days 1-14 as made, Days 15-31
+> under 'Days 15-31 order'.
+
+
 Every fact still to verify in 2+ sources before scripting. Titles: paradox + 1 emoji, He/She, no name, < 55 chars.
 Each video: start in the peak moment, 2-3 open loops, day/hour counters, last line answers the title with irony.
 

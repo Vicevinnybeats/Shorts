@@ -45,6 +45,11 @@ Episode list (status: ALL facts still to verify; [?] = weak sources, swap if not
 30 Both parachutes failed, a blackberry bush saved him - Michael Holmes, New Zealand, 2006
 31 The pilot sucked out of the cockpit window - British Airways 5390, 1990
 
+## REAL day numbers (Day N = Nth video = file luck-NN-dayN = Drive 'N - title'). The numbered list above is the old idea order.
+1 Yamaguchi, 2 Vesna Vulovic, 3 Violet Jessop, 4 Roy Sullivan, 5 Harrison Okene, 6 Nicholas Alkemade, 7 Ann Hodges,
+8 Laura Buxton, 9 Flight 1549, 10 Apollo 13, 11 Stanislav Petrov, 12 Chile miners, 13 Lena Pahlsson, 14 Michael Packard,
+15-31 as in 'Days 15-31 order' below.
+
 ## Days 15-31 order (2026-12-15, owner: "make them all to 31, show them at the end before upload")
 Days 1-14 already done: Yamaguchi, Vesna, Violet, Roy, Harrison, Alkemade, Hodges, Buxton, Flight 1549, Apollo 13,
 Petrov, Chile miners, Pahlsson, Packard. Remaining stories, spread so sea/air/land/money alternate:
