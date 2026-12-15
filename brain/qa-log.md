@@ -328,3 +328,18 @@ Day 27: QA passed
 - Hand gaps (qa_reach): 3 cm on the spear gun 44.2-45.7 minor; 13-24 cm at 53-54 (waving), 62-63 (pointing),
   75-79 (pointing) are free-air gestures, no object.
 Day 28: QA passed
+## Day 29 (68.7 s, 39 shots, swell 83 %, tail 0.60 s)
+- TP -0.8 dBTP. MUST. Fixed: qa_remix --duck 9 -> -14.1 LUFS, TP -1.8 (re-measured after the splice); every word
+  >= 7.8 dB over the fx (0.25 s RMS), "on" 42.66 sits in a pause (see below).
+- 35.0-35.9 "He's rushed to the hospital": a street extra stood 2 m in front of the lens and showed as a black pill
+  shape with a disc head in front of the van. MUST. Fixed: ep29.js hides the extras within 5 m of the camera in that
+  shot; re-rendered 34.3-35.92, spliced (2061 frames), fix frames copied into build/three/ep29x. Checked f1074.
+- Captions: all 36 phrase starts within 0.2 s of voice.wav. "on Christmas Day" shows 0.25 s before the voice
+  (a pause after "Then..."). minor, left (0.2-0.4 s band).
+- Coordinator leads: Upper East Side 9.6-11.4 is a look-up at the tower, no person - establishing shot. minor.
+  "Ropes" 19.0-19.7: his hat and a dark face at the lower left edge. minor. Twist shot 57.1-59.4: the board is clear,
+  a yellow rig post stays at the right edge as background. minor. "If it falls" 59.6-60.9 the instructor is in
+  frame; "lie down" 61.1-62.6 he stands at the top of the frame, head and helmet visible. fixed (builder 0e4f279).
+- 13.2-15.0 top-down on the platform: his head at the top edge. minor. 38.6 a doctor cut at the right edge. minor.
+- Hand gaps (qa_reach): none > 2 cm.
+Day 29: QA passed
