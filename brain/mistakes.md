@@ -160,3 +160,6 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     white square (Day 13 ring sparkle over her face). Give it a radial/star texture with transparent edges.
 79. ffmpeg overlay with enable='between(n,a,b)' to splice re-rendered frames silently kept the OLD frames.
     splice_fix.py now trims and concats the segments and checks the frame count; always look at a spliced frame.
+80. A camera that blends (lerp) from a far wide into the hook framing can fly THROUGH a big prop on the way
+    (Day 14 end loop went through the whale). Start the wide on the same line as the end framing (pull back
+    along it and up) and check a still in the middle of the blend, not only the start and the end.
