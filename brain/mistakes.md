@@ -127,3 +127,7 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     outline ring at the knee or the elbow. Bare legs need no ankle "sock" cylinder.
 65. Hands are now big (5 fingers): after changing a body part, re-run the contact check (record.mjs --times at the
     start/middle/end of every shot) and grep for "misses by"; Days 5, 7 and 8 passed with zero misses (441 stills).
+66. craneUp / craneDown move the camera by crane x D, and D defaults to the distance to c.look: with a far look (a wall
+    map 12 m away, the horizon) the camera flies through the ceiling or the floor and the end still is an empty
+    colour field (Day 11: 3 shots). Give these presets zm.dist (1-2 m indoors, 6 m outside, 60 m over clouds).
+67. The default 'line' mouth reads as a SMILE. Tense or sad beats need mouth 'flat' (person.js, Day 11) or 'o'.

@@ -934,3 +934,23 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   Openverse throttle: after ~6 searches the anonymous API asked for a 52,795 s wait; searches for ocean waves /
   helicopter / cardboard were skipped (earshot used). Batch searches early or reuse cached ones.
 - Post text: episodes/luck-10-full/post.txt (commit 05b1617, copy in build/three/ep10/post.txt). Nothing uploaded.
+
+## 2026-12-15 Day 11 (Stanislav Petrov, 1983) built in the 3D pipeline - waits for the full render
+- Voice: pauses trimmed with pipeline/voice/trim_pauses.py (--beats 23.54,47.02,50.5,61.89,73.12,78.93,93.01):
+  32 cuts, 99.68 -> 79.62 s (originals kept). Placed voice build/three/ep11/audio/voice.wav (+0.3 s, 80.4 s).
+  Words: episodes/luck-11-full/words.json (one alignment fix: "the" at 61.78). Commit 4a71b9b.
+- Picture: pipeline/three/src/sets_ep11.js + ep11.js, 50 shots (49 zm presets + the 'still' loop ending), 80.4 s,
+  mean shot 1.6 s. zoomMix 26 in / 16 out, max push run 3, ok; presetRuns ok (no preset 3 in a row). Cards: NEAR MOSCOW,
+  SEPTEMBER 1983, JUST AFTER MIDNIGHT, FIVE MISSILES, FALSE ALARM, SUNLIGHT ON CLOUDS, THE TWIST, NO MEDAL,
+  SECRET UNTIL 1998, HONOURED IN 2004; lower third STANISLAV PETROV / DUTY OFFICER.
+- Stills: start/mid/end of every shot (150) in build/three/ep11chk/all + fixes in fix1-fix3. Fixed: three crane shots
+  that ended in an empty ceiling (zm.dist), the alarm shot (now his face with the beacon behind), the FALSE ALARM
+  crane (he was hidden behind the desk front), the window shot (a sill for his hands), the sofa and log hands.
+  All reaches within the arm (0 "misses by" in the last runs). No flags, insignia, stars or logos; no faces in the sky.
+- Sound: pipeline/three/sfx_real_ep11.py -> build/three/ep11/audio_real/fx_real.wav (250 cues: 137 earshot, 113
+  Openverse) + music.wav. Openverse CC0: "Alarm 0" fd0e0225 (freesound), computer beeps a8d6c208, beep warning
+  e107a062, spaceship interior hum a4ba07bc, FM radio static 9882c390, indoor crowd murmur 9783c4b5. Music:
+  Thriller Ambient from 405 s (0-60.5) -> Free Cinematic Emotional Piano from 10 s (57.5-end), swell 69.4-75.5 +6 dB.
+  music_check: no dropouts (min short-term -37.7 LUFS). No CC-BY. Run with OV_CACHE_ONLY=1 (the API is throttled).
+- Post text: episodes/luck-11-full/post.txt (copy in build/three/ep11/post.txt). Code commit 0b861d3. Nothing uploaded.
+- Day 11 built; stills pass

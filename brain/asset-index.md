@@ -132,3 +132,18 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
 - People (ep10.js presets via Object.assign(PRESETS)): lovell/haise/swigert in plain white coveralls (jacket = suit,
   no tie, no insignia), mcLead/mcB with headsets, eng1-3 white shirt + tie. Sound: sfx_real_ep10.py, stems
   build/three/ep10/audio_real/.
+## Day 11 sets and rigs (2026-12-15) - LittleEpicShorts pipeline/three/src/sets_ep11.js
+- `makeBunker()` + `BK` (PLAT 0.7 platform, DESK_Y 1.48, SEAT z 0.95 / SEAT_Y 1.18, PHONE, CUP, LOG, RAIL_Z -1.15,
+  ROWS of operator consoles at z -8.2 / -5.0, SCOPE_SEAT + SCOPE for the ground-radar operator, MAP / BANNER / CLOCK on
+  the front wall z -11.8). userData: map (canvas, `drawWarMap(c, {n, ghost, what, alarm})`, generic world map, 1-5
+  missile arcs or a ghost "thousands" fan), banner (`drawBanner(c, on)`, the English word LAUNCH), 8 beacons (alarm
+  red), lamps, extras (seated, skip row 1 console 2), dscr (desk screen, `drawDeskScreen(c, mode)`), scope
+  (`drawEmptyScope(c, a)` sweep with nothing on it), clock, phone (handset + coiled cord rebuilt from world points).
+- `makeOutside()` + `OUT` (bunker mound, masts, the ground radar dish at RADAR (30, 0, 30), fence r 58, forest r 64+),
+  `makeSatellite()`, `makeCloudSea()` (sun glints), `makeFlat()` + `FL` (sofa, table, lamp, clock, rug, window with
+  a sill at SILL_Y 0.98 and night blocks), `makeHall()` + `HL` (stage, spot, guests, clap(tv, on)), `makeAward()`.
+- No flags, stars, insignia, hammer-and-sickle or logos anywhere; plain grey-green uniforms.
+- People (ep11.js): pet = greyOfficer (no cap, dark hair), petOld = old (grey hair, brown jacket), opA/opB/opC
+  operators. person.js mouth 'flat' (worried) added. Sound: sfx_real_ep11.py, stems build/three/ep11/audio_real/.
+- Voice tool: LittleEpicShorts pipeline/voice/trim_pauses.py <ep_dir> [--keep 0.5] [--beat 0.8] [--beats t,t,...]
+  shortens long pauses, keeps voice_orig.wav + words_untrimmed.json, writes voice.wav, words.json, pause_cuts.json.
