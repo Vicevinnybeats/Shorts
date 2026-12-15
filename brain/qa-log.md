@@ -58,7 +58,7 @@ Title cards that repeat the caption are the Zelva style for this series (feedbac
 - Picture: no must-fix (handover at 70.7, magnifier at 47, rock at 33 checked zoomed).
 ## Day 8 (82.1 s, -14.1 LUFS, TP -1.2, swell 90 %)
 - 62.4-63.9 grey rabbits sit in the foreground at knee height, little contact shadow. minor.
-- No must-fix (hand-gap check pending).
+- Hand gaps (qa_reach): none > 2 cm. No must-fix.
 ## Day 9 (86.1 s, -14.1 LUFS, TP -1.1, swell 86 %)
 - 77.4-80.8 shots 49-50 "Twice / nobody is left behind": Sully walks the aisle with both hands out to the seat
   backs, but the backs are out of reach: hands hover 5-11 cm off them (qa_reach). MUST. Fix: ep9.js sullyAisle - a
@@ -69,7 +69,7 @@ Title cards that repeat the caption are the Zelva style for this series (feedbac
 - 74.2-75.4 a red seat-belt light glows above his head. minor.
 - 63.6-65.9 deckhand pulls a passenger up the ferry ladder: reads as stacked people, but feet are on the rungs. minor.
 ## Day 10 (84.6 s, -14.1 LUFS, TP -1.0, voice gap 62.1-63.3 = radio silence beat, swell 83 %)
-- No must-fix in the sheets (hand-gap check pending).
+- No must-fix in the sheets; hand gaps (qa_reach): none > 2 cm.
 ## Day 11 (80.4 s, -14.0 LUFS, TP -1.2)
 - 0-6.6 + 18-32: red alarm light gives the same hard terminator band on Petrov's face. minor (style).
 - 66.1 "medal": push-in crops the top of his head. minor.
@@ -101,3 +101,6 @@ Day 7: QA passed
 Day 14: QA passed
 
 Day 9: QA passed
+
+Day 8: QA passed
+Day 10: QA passed
