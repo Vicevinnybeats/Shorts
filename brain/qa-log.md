@@ -204,3 +204,13 @@ Day 18: QA passed
   40.2-42.7 arms out in the rain (4 cm).
 - Captions: 248 words = script, in sync.
 Day 19: QA passed
+## Day 20 (84.9 s, 41 shots, swell 84 %, tail 0.62 s)
+- TP +0.8 dBTP, fx over the voice at 5.5, 9.5, 21.5, 22.5, 38.5 and 65.0 s. MUST. Fixed: qa_remix --duck 6 ->
+  -14.2 LUFS, TP -1.4.
+- 26.47-26.57 flicker: a speed wisp (cloud puff) flies through the close face camera, 3 white/grey frames. MUST.
+  Fixed: ep20.js shot 25.4 calls SU.rush(tv0, 40, false) (no wisps); re-rendered 25.70-26.69 and spliced (2547
+  frames). Re-checked: flicker none.
+- Voice gaps 14.15-16.05 (the plane flies past before "She jumps") and 21.65-23.4 (the free-fall beat before "She
+  pulls her main parachute") are designed beats filled with wind and engine sound. minor.
+- Captions: 180 words = script, in sync (see the caption check above). Hand gaps (qa_reach): none > 2 cm.
+Day 20: QA passed

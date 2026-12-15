@@ -179,3 +179,6 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 85. Day 19 boat close-up: a standing man right behind a seated one shows nothing but his wide straw-hat brim above
     the seated man's head, so it reads as a halo or a floating disc. Put a helper beside, not directly behind, the
     subject of a close-up (or hide his hat), and check the top of the head in push-in shots.
+86. Day 20 free-fall close-up: the looping speed wisps (small cloud puffs) flew straight through a camera 0.75 m
+    from her face, giving three white frames (a flash). Turn the wisps off (or keep them away from the lens) in
+    every close shot; check every sky close-up for flicker.
