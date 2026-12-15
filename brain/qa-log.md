@@ -183,3 +183,13 @@ Day 16: QA passed
 - 68.85 the last frames before the cut are blurred (transition blur, in the original too). minor.
 - Hand gaps (qa_reach): none > 2 cm.
 Day 17: QA passed
+## Day 18 (76.4 s, 34 shots, swell 82 %, tail 0.50 s)
+- TP -1.1 but fx over the voice at 20.0, 21.5, 39.0 and 61.0 s. MUST. Fixed: qa_remix --duck 6 -> -14.1 LUFS, TP -1.8.
+- 57.8-59.15 hospital "Broken bones. But alive": the captain's fingers poke up through the blanket and Ogden's hand
+  reaches into it. MUST. Fixed: ep18.js shot 57.5 lays both his hands on the blanket top (y 0.935), Ogden holds
+  them there; re-rendered 57.8-59.14 and spliced (2292 frames). Re-checked: hands on the blanket, TP -1.8.
+- Voice gaps 61.25-62.6 and 69.7-71.1 are the pauses before "And the twist?" and "Would you fly again?". minor.
+- 48.8-50.4 his grip on the captain's leg shows the thumb sticking up (reads a bit like a thumbs-up). minor.
+- 63.6-65.9 the fitter's right hand hovers above the window frame. minor.
+- Captions: 190 words = script, in sync. Hand gaps (qa_reach): none > 2 cm.
+Day 18: QA passed
