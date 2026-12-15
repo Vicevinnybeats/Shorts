@@ -964,3 +964,4 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - Day 2: build/share/luck-02-day2-ink.mp4, 102.4 s, -14.1 LUFS, flicker none (3072 frames), sheet looked at. No fixes.
 - Day 12 built; stills pass (ep12.js 88.8 s, 58 shots, zoomMix 26 in / 20 out, max run 3, no preset 3x; reach warnings 0 in the fixed shots; stems build/three/ep12/audio_real/ fx_real.wav + music.wav, placed voice build/three/ep12/audio/voice.wav; code f282e12).
 - Day 3: build/share/luck-03-day3-ink.mp4, 84.6 s, -14.1 LUFS, flicker none (2538 frames), sheet looked at. No fixes.
+- Day 13 built; stills pass (ep13.js 78.8 s, 58 shots, zoomMix 31 in / 19 out, max run 3, no preset 3x; stems build/three/ep13/audio_real/ fx_real.wav + music.wav, placed voice build/three/ep13/audio/voice.wav; code d3eb7d7)
