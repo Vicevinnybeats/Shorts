@@ -100,3 +100,18 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
   loop-rise; `music` lists the pieces with start offsets.
 - Per day stems: `build/three/epN/audio_real/` (fx_real.wav, music.wav, v_n, fx_n, mix) - reuse for the ink remake
   (cut times stay the same).
+
+## Day 9 sets and rigs (2026-12-15) - LittleEpicShorts pipeline/three/src/sets_ep9.js
+- `makeAirliner({cockpit})`: generic white twin-jet, plain grey stripe, no name/logo/registration. Nose to local -z,
+  right wing +x, R 2 (closed cylinder: door figures stand outside at x +-2.04). userData: engL/engR (spin, smoke),
+  doorL/doorR + overL/overR (hinged panels), raftL/raftR (yellow rings at x +-4, y -0.62), gear, wingPt(side, span, chord),
+  cockpit child (captain left x -0.55). `makeCockpit()` + `CP`: screens, warning lamps, thrust levers, side sticks, QRH binder.
+- `makeNY()` + `NY`: Hudson along z (north -z), Manhattan x>300 (taller midtown), NJ low-rise + Palisades x<-300,
+  generic suspension bridge at z -3400 (deck 64), piers, ice floes, tugs, winter ocean shader (seaY for floats).
+- `makeAirport()` + `AP`: snowy field, runway along x (top 3.22), taxiway, apron, terminal, 4 parked airliners, hangars,
+  tower; `makeTowerCab()` + `TC`: controller seat/desk, radar scope (`drawScope`, redraw per frame).
+- `makeFerry(seed)`: generic commuter ferry (bowPt, deckY 2.45, side ladder at (-4.7, 1, -12.2)); `makeFlock(n)` stylised
+  Canada geese in a V; `makePuff` feather puff (no gore); `makeWingCrowd(n)` standing passengers for wings/rafts.
+- People (ep9.js, person.js presets with overrides): Sully = officer (grey hair, moustache, watch, no cap/insignia),
+  Skiles = officer, attendant = vesna (cap:false), controller = clerk (shirt, glasses), passengers annCoat/tsutomu,
+  deckhand = honke (flat cap, yellow shirt). Sound: sfx_real_ep9.py, stems build/three/ep9/audio_real/.

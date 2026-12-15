@@ -875,3 +875,30 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
 - 2026-12-15 Day 2 camera v2 (5faef3a): presets on all 45 shots (drift 13, pullReveal 9, pushFace 5, groundLookUp 4, followFall/craneUp 3, ...), zoomMix 18 in / 12 out. Harbour close-ups ended inside a lamp post (black frame): Vesna now stands between the posts and walkers step round her (build/three/ep2cam*).
 - 2026-12-15 Day 3 camera v2 (e29c099 + ae30744): presets on all 43 shots (drift 10, pullReveal 8, pushFace 8, crashFace/craneUp 4, ...), zoomMix 19 in / 12 out. "Miss Unsinkable" hero angle was behind her head; now a low front angle. Far ships: dolly/crane 0.
 - 2026-12-15 Day 4 camera v2 (e29c099 + e59346c): the 32 inline zm values replaced by a 48-shot preset table (drift 12, pullReveal 10, crashFace 5, groundLookUp 4, ...), zoomMix 21 in / 13 out. Truck: hands on the wheel rim (reach) and bottom on the bench (sitOn); fisher no longer pushed up the bank. Rule: cab shots keep dolly 0 (windscreen).
+## 2026-12-15 Day 9 (Flight 1549, the Hudson) built in the 3D pipeline - frames wait for the ink re-render
+- Code (LittleEpicShorts, branch claude/dazzling-bohr-1cenfq): `pipeline/three/src/sets_ep9.js` (airliner + cockpit,
+  NY river world, airport + tower cab, geese, ferries, wing crowds) and `pipeline/three/src/ep9.js` (54 shots, 86.1 s,
+  CARDS + LOWER 'CHESLEY SULLENBERGER / CAPTAIN'); commits ebade35, 45e2407, 8600ba1. Voice placed at
+  build/three/ep9/audio/voice.wav (+0.3 s, 48 kHz, 86.1 s); words.json in build/three/ep9.
+- Camera v2 from the start: Zelva presets on 53 shots + the loop end 'still' (pullReveal 13, pushFace 10, drift 5,
+  slideFaces 5, craneUp 5, crashFace/groundLookUp/rushAtLens 3, orbitHero/craneDown 2, whipTo/followFall 1).
+  zoomMix 25 in / 18 out (42 % pull-outs, max push run 3): ok. presetRuns: no preset 3x in a row: ok.
+- Stills: start/mid/end of every shot (build/three/ep9chk/start|mid|end + fix1..fix5), contact sheets looked at.
+  Fixed: captain on the apron too far (camera now tracks him, plane + tower behind); empty runway (roll starts
+  at 180 m, believable speed); geese dots through the windscreen (flock closer); the rooftop shot was only sky
+  (plane lower, look kept near the horizon so the roof + water tank stay in frame); smoke blob on the glide;
+  pier shed in front of the lens; whipTo left Sully half out of frame (-> drift); S52 was a dark frame.
+  Rule learned: the airliner fuselage is a closed cylinder (R 2): anyone "in the doorway" must stand just
+  OUTSIDE the skin (local x +-2.04, feet y -0.9, in front of the dark door patch) or they vanish inside it.
+  Raft (y -0.62 at x +-4) hides a figure at the door: hide it for door close-ups.
+- Hands: pilots on the sticks/knobs (stick placed at the calibrated hand), controller on the desk, passenger hands
+  on the seat back in front (row r+1: passengers face -z), rescue: deckhand and passenger hands meet, passenger's
+  other hand on the ferry ladder (both < 0.12 m after the fix), Sully's hand on the door frame 0.04 m.
+  Left: Skiles holding the checklist binder 0.033 m (just over the 0.03 tolerance, reads as holding).
+- Sound: `pipeline/three/sfx_real_ep9.py` (commits 7ca4559, dc1f952) -> build/three/ep9/audio_real/fx_real.wav
+  (234 cues: 195 earshot, 39 Openverse; -23.9 LUFS) + music.wav (-33.5 LUFS, never under -37.3, one swell to
+  -28.3 at 76 s = 88 %). Openverse CC0: airliner cabin 4f938c61, jet engine 09af137c, jet engine powering down
+  be15070b, Canada geese honks ac2e9c97, river lapping 47f4ec5a, ferry horn 963bc0b5, autopilot-disconnect tone
+  920a9f87, radio static, crowd murmur. Music: Thriller Ambient from 405 s (0-70.5) -> Emotional Uplifting from
+  40 s (67.5-end), swell 70.0-76.5 +6 dB (plan added at runtime; music_plan.py not edited). No CC-BY credits.
+- Post text: episodes/luck-09-full/post.txt (copy in build/three/ep9/post.txt). Nothing uploaded.
