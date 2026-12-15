@@ -115,3 +115,20 @@ Files: `library/whatif/kit.tsx` (+ `figure.tsx`), rules `brain/style-whatif.md`,
 - People (ep9.js, person.js presets with overrides): Sully = officer (grey hair, moustache, watch, no cap/insignia),
   Skiles = officer, attendant = vesna (cap:false), controller = clerk (shirt, glasses), passengers annCoat/tsutomu,
   deckhand = honke (flat cap, yellow shirt). Sound: sfx_real_ep9.py, stems build/three/ep9/audio_real/.
+## Day 10 sets and rigs (2026-12-15) - LittleEpicShorts pipeline/three/src/sets_ep10.js
+- `makeStack()`: plain white CSM + gold-foil LM docked (no logos, flags, patches). Stack frame along z (CM apex z 0,
+  SM z 3.3..., LM z -5.45). userData: blow(k) (bay panel off at k >= 1.5, 14 debris), vent(tv, k) (48 O2 puffs from
+  bayC), flash, lmGlow/lmWin (DoubleSide triangles), cmWin. `makeEarth(R)`, `makeMoon(R)` (sun-lit shader + rim),
+  `makeStarfield` (moved to the camera each frame).
+- `makeCMCabin()` + `CM` (SEAT_Y, X, PANEL overhead, GRIP(i, side)): couches, overhead panel with canvas O2 gauge
+  (gaugeAt), warn(on) lamps, hand mic, windows. `makeLMCabin()` + `LMC` (BARS hand holds y 1.02, WIN, GAUGE y 1.55,
+  SOCKET, FIX, HATCH): triangle windows with drawWindow(view, side) Earth/Moon, frostAt, lampsOn, winAt, square
+  canister, bag-and-tape fix, hose. Crew stand at z -0.22 facing -z; the front wall is at -0.82 (cameras < 0.6 m).
+- `makeMissionControl()` + `MC` (ROWS, STEP, DESK, SEAT_Y): tiered consoles (shared screen textures, no names),
+  wall trajectory plot (wallAt), seated extras. `makeEngRoom()` + `ENG.TOP`: table with canister, socket box, bag,
+  cards, tape, hose; chalkboard sketches without words. `makeRocket()` (plain white/black bands, flame),
+  `makeLaunchPad()` (smokeAt), `makeCapsule()` (plasmaAt, collar), `makeChutes()` (open(k)), `makeShipDeck()`
+  (plain grey, no hull number, helicopter, sailors).
+- People (ep10.js presets via Object.assign(PRESETS)): lovell/haise/swigert in plain white coveralls (jacket = suit,
+  no tie, no insignia), mcLead/mcB with headsets, eng1-3 white shirt + tie. Sound: sfx_real_ep10.py, stems
+  build/three/ep10/audio_real/.

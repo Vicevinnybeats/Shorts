@@ -902,3 +902,35 @@ First a stills-only style test: episodes/luck-01-styletest (4 sheets + 5 stills)
   920a9f87, radio static, crowd murmur. Music: Thriller Ambient from 405 s (0-70.5) -> Emotional Uplifting from
   40 s (67.5-end), swell 70.0-76.5 +6 dB (plan added at runtime; music_plan.py not edited). No CC-BY credits.
 - Post text: episodes/luck-09-full/post.txt (copy in build/three/ep9/post.txt). Nothing uploaded.
+## 2026-12-15 Day 10 (Apollo 13) built in the 3D pipeline - frames wait for the ink re-render
+- Code (LittleEpicShorts, branch claude/dazzling-bohr-1cenfq): `pipeline/three/src/sets_ep10.js` (CSM + docked LM
+  stack with blowable bay panel, vent puffs, Earth/Moon planets, starfield, CM cabin, LM cabin, Mission Control,
+  engineers' room, rocket + pad, capsule + 3 chutes, recovery ship deck) and `pipeline/three/src/ep10.js` (54 shots,
+  84.6 s, 19 CARDS + LOWER JIM LOVELL / FRED HAISE / JACK SWIGERT); commits 9079d5e, bdaf9b4, 21531cb. Voice placed
+  at build/three/ep10/audio/voice.wav (+0.3 s, 48 kHz, 84.6 s); words.json in build/three/ep10.
+- Camera v2 from the start: presets on 53 shots + the loop end 'still' (pushFace 14, pullReveal 14, craneUp 5,
+  drift 4, craneDown/slideFaces/groundLookUp/orbitHero 3, whipTo 2, crashFace/rushAtLens 1).
+  zoomMix 27 in / 19 out (max run 3): ok. presetRuns: no preset 3x in a row: ok.
+- Stills: start/mid/end of every shot (build/three/ep10chk + ep10fx), contact sheets looked at; no reach misses left.
+  Fixed: MC close-ups were black (front() camera 0.9 m in front of a seated controller sits INSIDE the console top:
+  shoot from the side, 0.5 forward + 0.5 sideways, above the desk); MC wide shots black (craneDown on a far look point
+  sends the camera through the floor -> crane -0.15; pullReveal from the front wall -> dolly 0); LM "built for two"
+  empty (two faces 1 m apart need >= 0.9 m distance in 9:16 -> front corner camera); LM cameras behind the front wall
+  (front(p, d) with d > 0.6 from people at z -0.22 passes the wall at -0.82); CO2 gauge buried in the console (gauge
+  up to y 1.55, console lowered); LM window glow invisible (mirrored triangles need DoubleSide); breath puffs as big
+  blobs in front of faces (now 1-3 cm, drifting up/sideways); frost bubbles (now flat flakes); earthrise Moon dark
+  (horizon normal toward the sun + camera up = normal); far-from-Earth shot showed no ship (camera behind the ship,
+  Earth beyond); CM couch backrest leaned over the crew (sign).
+  Rules learned: reach() also MISSES when the target is too CLOSE to the shoulder (< ~0.3 m) or across the body:
+  keep targets 0.3-0.5 m out on the hand's own side; when an object must be held, put the object at the hand
+  (mic, bag, tape) instead of the hand at the object.
+- Sound: `pipeline/three/sfx_real_ep10.py` (commit 5e6a111) -> build/three/ep10/audio_real/fx_real.wav (227 cues:
+  154 earshot, 73 Openverse; -27.8 LUFS) + music.wav (-33.6 LUFS, never under -37.6, one swell to -28.1 at 70 s =
+  83 %). Openverse CC0: spaceship interior room tone 3336bf9d + a4ba07bc, gas leak hiss e0ca5e41 + 675399b3, rocket
+  launch rumble (felix.blume) ea5c6774, beep warning e107a062, computer beeps a8d6c208, walkie-talkie roger beep
+  982ea2d5, plastic bags rustling 45575d25, radio static. Music: Thriller Ambient from 405 s (0-69) -> Emotional
+  Uplifting from 40 s (66-end), swell 67.2-73.6 +6 dB (plan added at runtime; music_plan.py not edited). No CC-BY.
+  In space: only the story's vent hiss + a low hum (no "space explosions" roar outside).
+  Openverse throttle: after ~6 searches the anonymous API asked for a 52,795 s wait; searches for ocean waves /
+  helicopter / cardboard were skipped (earshot used). Batch searches early or reuse cached ones.
+- Post text: episodes/luck-10-full/post.txt (commit 05b1617, copy in build/three/ep10/post.txt). Nothing uploaded.
