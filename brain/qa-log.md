@@ -34,7 +34,9 @@ Title cards that repeat the caption are the Zelva style for this series (feedbac
 - 35.0-36.75 shot 16 "it hits an iceberg": the iceberg is a cluster of ball-size lumps (makeIceberg scales its
   lumps by 1, size only moves them), reads as pebbles against the liner; far bergs at 3.0-4.5 and 42.4-45.7 are
   invisible specks. MUST (lead from builder A, mistake 70). Fixing: additive makeBigBerg in sets_ep3.js (the
-  makeBerg approach of sets_ep15.js), ep3.js swaps the bergs at the same places, near berg moved x 28 -> 36.
+  makeBerg approach of sets_ep15.js), ep3.js swaps the bergs at the same places; in the iceberg shot the bergs
+  group was hidden (only the splash spheres showed) - now shown, berg at the bow beside the splash, ice chunks
+  smaller. Re-rendered 3.0-4.53, 34.9-36.8, 42.4-45.8 and spliced; re-checked in the mp4 (real berg at the hull).
 ## Day 5 (95.7 s)
 - TP -0.7 dBTP. MUST. Fixed: qa_remix.py -> I -14.4 LUFS, TP -2.9 dBTP.
 - 18.0-19.0 "when the boat flips over" + 20.0: crash fx -17.7 dB over the voice -21.4 dB. MUST. Fixed: fx ducked
@@ -74,3 +76,14 @@ Title cards that repeat the caption are the Zelva style for this series (feedbac
 ## Day 12 (88.8 s, -14.1 LUFS, TP -1.1, swell 78 %)
 - 64.5-65.0 "the drill": camera drifts until half his face leaves the right edge (last 0.4 s of the shot). minor.
 - No must-fix (hand-gap check pending).
+## Day 13 (78.8 s, -14.1 LUFS, swell 76 %)
+- TP -0.8 dBTP. MUST. Fixed: qa_remix --duck 6 -> I -14.2 LUFS, TP -1.9 dBTP.
+- Ring glint = a plain white square plane: 1.7-3.0 (saucer), 35.5-36.6 ("Or is it?"), 49.6-50.5 (a white square
+  over her face on "Then she sees"), 65.5-67.1, 75.2-76.2 (her hand). MUST. Fixed: sets_ep13.js makeRing glint
+  gets a soft star texture (stills checked at 2.3/36.0/49.9/66.0/75.6); re-rendering those seconds, splice pending.
+- 28.4 "they even rebuild": Ola half out of the right edge. minor.
+
+Day 1: QA passed
+Day 5: QA passed
+Day 6: QA passed
+Day 7: QA passed

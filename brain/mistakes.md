@@ -139,3 +139,24 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 70. sets_ep3 makeIceberg() leaves its ice pieces at unit size (scale 1) over a huge flat base disk, so at sea scale
     an iceberg reads as pebbles on a pale blue slab. Independent per-vertex jitter on a non-indexed Icosahedron also
     cracks it into glass shards. Use makeBerg() from sets_ep15.js (position-hashed jitter, no disk) (Day 15).
+71. A hard toon key light on a round face draws a sharp orange/hatched terminator band across it in close-ups;
+    it reads as a "smear" but is not a broken mesh (checked by hiding meshes). Soften or move the key for face
+    close-ups if it bothers; do not hunt for a stray mesh (QA Days 1/3/11).
+72. A hospital blanket made as a thin rigid slab floats above a lying body: from a low camera you see hands and
+    feet under it. Make it a block from the mattress top to just over the toes (Day 2 lieBed: y 0.82, scale y 2.6),
+    and reset its scale in the per-frame reset (QA Day 2).
+73. person.reach() toward a target out of arm's reach (seat backs while walking the aisle) leaves the hand
+    hovering 5-11 cm off. Call reach(..., { quiet: true }) and, if it returns > 0.03, set the arm back to relaxed
+    (QA Day 9 sullyAisle).
+74. mix_real.py's sample-peak alimiter (0.84) lets AAC overshoot to -0.2..-0.7 dBTP. Check true peak on the
+    final mp4 (ebur128 peak=true) and fix with pipeline/audio/qa_remix.py (true-peak limiter, TP <= -1) (QA 2/5/6/7/13).
+75. Crash/impact fx at full level on top of the narration masks words (Day 5 "when the boat flips over").
+    Duck fx at least 6 dB under the voice wherever the voice is on (qa_remix.py --duck 6).
+76. A camera placed outside a glass dome/cage (Day 6 turret) puts its frame ribs between lens and face; on the
+    hero's name card a rib covered his face. Keep the lens inside the cage, or check the face stays clear all shot.
+77. makeIceberg's parent group (sea.bergs) was hidden in the iceberg shot, so only the splash spheres showed
+    ("pebbles"). After a set swap, check the group AND the child are visible in that shot (QA Day 3).
+78. A glint made from a plain PlaneGeometry with an additive MeshBasicMaterial and no texture renders as a
+    white square (Day 13 ring sparkle over her face). Give it a radial/star texture with transparent edges.
+79. ffmpeg overlay with enable='between(n,a,b)' to splice re-rendered frames silently kept the OLD frames.
+    splice_fix.py now trims and concats the segments and checks the frame count; always look at a spliced frame.
