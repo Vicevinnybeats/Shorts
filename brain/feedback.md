@@ -131,3 +131,5 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   but with my characters look at the hands clothing feet legs" -> zelva-characters.md + person.js body restyle.
 - 2026-12-14 owner: "just remake from 1 to 9 and then start making the other ones till 14".
   ORDER: remake Days 1-9 (ink B, new bodies, Zelva camera presets, real sounds + music), replace on Drive, then build 10-14.
+- 2026-12-15 owner: "Correct them all and make from 1 to 14 again" -> all 14 days get the full remake (ink B, Zelva
+  bodies, camera presets, real sounds + music, all shot rules) and go to Drive.
