@@ -1,0 +1,26 @@
+# After all 31 videos are done (owner, 2026-12-15)
+Owner: "After everything is done i have to find another name to change my channel to goes together with those shorts
+and also find a way to automate from zapier to upload all videos at a good time and also anaylze where people stop
+watching and all those things together"
+Order: only AFTER the owner has seen and approved the 31 videos. Every upload / schedule needs the owner's explicit OK.
+
+## 1. Channel name (ideas, owner picks; check that the name and @handle are free on YouTube, TikTok, Instagram)
+Odds Defied / The Lucky Ones / One in a Million Stories / Against All Odds Daily / Still Here Stories /
+Survived Somehow / Inked Odds / Luck Ink / Born Lucky Stories / Unbelievable Luck
+(keep "Unbelievable Luck" as the series and playlist name, whatever the channel is called)
+
+## 2. Upload automation (free)
+- Zapier free plan = 100 tasks/month, which is enough for 1 upload a day plus a weekly report.
+- Flow idea: the video mp4 + post txt in the Drive folder -> Zap uploads it to YouTube as PRIVATE with a scheduled
+  publish time (or a Zapier schedule trigger once a day) -> title/description/tags from the post txt.
+- First post time: a test window of 1-3 pm and 7-9 pm viewer time (US East as default) for 2 weeks,
+  then switch to the best hour from our own analytics.
+- Check which fields Zapier's YouTube upload action supports (privacy, publishAt, tags, made-for-kids = no,
+  altered/synthetic content). If publishAt is missing, upload private and publish with a second scheduled step.
+
+## 3. Analytics loop (where people stop watching)
+- YouTube Analytics API audience retention per video (elapsedVideoTimeRatio -> audienceWatchRatio,
+  relativeRetentionPerformance) + views, "viewed vs swiped away", average view %, subs gained.
+- Weekly Zap (or a GitHub Actions cron) -> a Google Sheet -> I read it and write the lessons into
+  brain/feedback.md + performance.md: the second where viewers drop, which hooks hold, best post hour, best topics.
+- Use the lessons in the next scripts (hook, first 3 s, length, pacing).
