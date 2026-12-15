@@ -168,3 +168,7 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
   is back. Current Drive ids: 1 1fCOoEnIjAioe3_qrnN8aaDek8QIGxTnV, 2 1juSzJdVlC0mztUbu9J2PHGgx_aQcOgsT,
   3 1NLIYCP40ut3JjpN31bHvOxhrlzTSY_bg, 4 1woJwCqczbaMTeEsaTWVtAZM91XBhU7wl, 5 1bP8pODwyCHZUYcYunzQiNia0BRyo2wyY,
   6 1Ns6aOJA8iXfJDykBkHExu4qooIzF8Uki (folder 1YEB0M-8xNapliuDjuRkxJrXCiY1bOWiw, staging 1Jt8dk9P8FMI9Q_R5WIdbOYrrOvdQKl_X).
+- 2026-12-15 09:15 owner: "Make them al to 31 show them at the end before upload". Days 1-12 ink mp4 done, 13-14 rendering.
+  Days 15-31: builder A (15,18,21,24,27,30), builder B (16,19,22,25,28,31 recap), builder C (17,20,23,26,29); story list
+  in series-unbelievable-luck.md. Render manager v2 renders up to Day 31 and deletes each day's frames once it passes.
+  At the end: send all 31 videos to the owner, and upload NOTHING until they approve.
