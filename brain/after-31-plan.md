@@ -256,3 +256,7 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   YouTube 6b230c91b91c34589b03449d (Short), Instagram 6b230caedd2b8e3ed703d735 (Reel), TikTok 6b230cba5c6d92854f0b4a15.
   BUT every channel reports buffer_count 8 (was 7 after the Day 2 add) -> the counter suggests old Day 2 / old Day 3 may still
   be queued (or Buffer's counter lags). Asked the owner to check each channel for exactly one Day 2 (1:50) and one Day 3 (1:30).
+- 17 Dec (owner): "So we do it day per day instead of bulk upload and always improve the video per day and make better then
+  upload so now we wait for day 2 tommorow and see what it gives" -> CONFIRMED way of working: one video per day, each one
+  remade with the newest lesson before it is queued; no bulk uploads. Next: Day 2 posts 17 Dec 20:00 Brussels; the daily task
+  (20:43) reads Day 1 data (24 h), writes lesson 2, starts the Day 4 remake. Owner sends the TikTok screenshot for Day 2 on 18 Dec.
