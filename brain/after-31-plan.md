@@ -86,3 +86,9 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - Zapier for all 3? NO for TikTok, even with all settings right: Zapier has no TikTok posting action (checked).
   YouTube is connected; Instagram is possible once connected. Buffer has a Zapier app (3 write actions); check
   whether it can queue a TikTok video before relying on that route. Owner is now trying the connect steps.
+- 2026-12-16 Buffer connected to Zapier (connection 02edc953..., org "My Organization" 64774eb6a3ca1109be2f529b).
+  Checked "Add to Queue": TikTok channel supports a VIDEO with method "schedule", scheduling_type "direct"
+  (auto post) or "reminder", and scheduled_at. So TikTok via Zapier -> Buffer works.
+  BUT Buffer only has OLD channels: "globalwhisperer TikTok Account" and "GlobalWhisperer YouTube Channel".
+  Owner must connect the Survived Anyway TikTok, Instagram and YouTube in Buffer (and remove the old ones if the
+  free plan's channel limit is hit). Nothing posted.
