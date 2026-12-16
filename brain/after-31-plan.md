@@ -146,3 +146,13 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   Wired into: Day 1 check task (19:20 UTC tonight) + daily analytics task step 0 (20:43 Brussels). Each set once.
   Status per day (update when done): D1 - | D2 - | D3 - | D4 - | D5 - | D6 - | D7 -
   Blocker to watch: channel must be phone-verified (youtube.com/verify).
+
+## GROWTH + MONEY PLAN (16 Dec, owner asked)
+- After each post: pinned question comment, reply to early comments, IG Story share, auto-share Reels to Facebook,
+  YouTube playlist + "Related video" link pointing to a long video later.
+- Money: Shorts RPM is low; long-form compilations, sponsors (~10k+), affiliate books, and a Gumroad guide.
+- Watch YouTube "inauthentic/mass-produced" policy: keep each video clearly different.
+- Owner: "Do both but dont make them now make them like 3 days later remember me for this and maybe i could add
+  a gumroad link with a guide or prompt how i make those videos".
+  Reminder task trig_01PVu24VUfCTqLYD68JbDFrn fires Sat 19 Dec 13:00 Brussels: pinned comments Days 1-7,
+  draft 7-story long video (no upload), Gumroad guide outline (no Zelva material, no secrets; owner publishes).
