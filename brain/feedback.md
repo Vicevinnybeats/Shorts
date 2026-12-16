@@ -155,3 +155,8 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   re-compresses again, so detail smears.
 - Fix for new renders: PNG or JPEG 0.98 frames, x264 CRF 16-17, preset slow, maxrate ~16M (files ~2x bigger, fine for Buffer/Drive).
 - Drive and Buffer previews stream a lower-res copy; judge quality on the real file or the live post after processing.
+- Owner (16 Dec): "on instagram only tik tok looks good for now and youtube to but instagram not".
+  So the problem is Instagram's own re-compression (it hits fine grain/ink texture hardest), worse with our 6 Mbps source.
+  Instagram also gives better encoding to videos once they get more views (said by Instagram's head, Adam Mosseri, 2024).
+  Plan: keep Days 1-7 as they are; the remakes get the high-bitrate export, and test a version with a bit less paper grain
+  for Instagram only. Owner tip: Instagram app > Settings > Data usage and media quality > turn OFF Data saver.
