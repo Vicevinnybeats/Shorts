@@ -112,3 +112,15 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - Zapier tasks used: 3. Owner's time zone is Europe/Brussels.
 - Next: after it posts, check all 3 went live; then decide the daily routine (one Zap workflow per day, or weekly batches).
 - Check scheduled for 19:20 UTC (20:20 Brussels), scheduled task trig_01MX2oc68HsqXQDAkbYzcBeG; read only, no reposting.
+
+## WEEK 1 SCHEDULED (owner 2026-12-16: "plan this whole week already to schedule")
+- Days 1-7 on YouTube + Instagram (Reel) + TikTok, every day 20:00 Brussels (19:00 UTC), via Zapier -> Buffer, direct.
+  Day1 Wed 16 Atomic Bombs | Day2 Thu 17 Fell 10 km | Day3 Fri 18 Titanic sisters | Day4 Sat 19 Lightning 7x |
+  Day5 Sun 20 Bottom of the sea | Day6 Mon 21 Burning bomber | Day7 Tue 22 Rock from space.
+- Captions from local episodes/luck-0N-full/post.txt (same text as Drive, real emojis). YouTube: post_type "short"
+  confirmed by Buffer for every post (vertical 1080x1920, 78-102 s, #shorts in title).
+- Days 1-7 mp4s on Drive set to "anyone with the link". Buffer queue = 7/10 per channel (free limit 10).
+- Zapier tasks used today: 21 (3 + 18).
+- Daily analytics scheduled task trig_01DAKCNa7MD8BfxuNWAu6srm, 20:43 Brussels, read only: stats for posts >= 24 h old,
+  results to brain/performance.md + feedback.md. YouTube via Zapier Get Report; IG/TikTok stats may need screenshots.
+- Next: schedule Days 8-14 around Tue 22 Dec (Buffer limit).
