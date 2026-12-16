@@ -142,3 +142,7 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
     channel page/search/suggested. NOT applied yet - waiting for owner's OK.
   - Instagram: owner can change the Reel cover in the app after posting (Edit > Edit cover), uploading the jpg.
   - TikTok: cover can't be changed after posting; only choosable in the TikTok app before posting.
+- OWNER APPROVED (16 Dec, "Set YouTube thumbnails"): set each Week 1 YouTube thumbnail automatically once the Short is live.
+  Wired into: Day 1 check task (19:20 UTC tonight) + daily analytics task step 0 (20:43 Brussels). Each set once.
+  Status per day (update when done): D1 - | D2 - | D3 - | D4 - | D5 - | D6 - | D7 -
+  Blocker to watch: channel must be phone-verified (youtube.com/verify).
