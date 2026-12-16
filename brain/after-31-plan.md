@@ -164,3 +164,12 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - 16 Dec, owner: "just park them so remake it later". Days 8-14 (and later) are PARKED: do NOT schedule or post the old
   versions. After the 23 Dec week 1 review: rewrite with true re-hooks, re-render, show owner, schedule only on explicit OK.
   Supersedes "Next: schedule Days 8-14 around Tue 22 Dec". Expect a posting gap after Day 7 (22 Dec) until remakes are ready.
+
+## DAY 1 CHECK (16 Dec 19:20 UTC, scheduled task)
+- YouTube: LIVE. https://youtube.com/shorts/mOYTwTCtKaM published 19:01:27 UTC, public, processed, HD, 1:34,
+  28 views / 2 likes after 19 min. "#shorts" in title; vertical 1080x1920, under 3 min -> Short.
+- Thumbnail: FAILED "The authenticated user doesn't have permissions to upload and set custom video thumbnails."
+  = channel not eligible yet (phone verification at youtube.com/verify, may also need intermediate features).
+  Owner told; daily task retries next run (once per run, no loop). Status D1 failed-not-verified.
+- Instagram + TikTok: no Buffer read action in Zapier and no IG/TikTok API here, so can't confirm by API.
+  Asked the owner to check the apps / Buffer "Sent" tab.
