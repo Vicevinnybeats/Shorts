@@ -160,3 +160,9 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   Instagram also gives better encoding to videos once they get more views (said by Instagram's head, Adam Mosseri, 2024).
   Plan: keep Days 1-7 as they are; the remakes get the high-bitrate export, and test a version with a bit less paper grain
   for Instagram only. Owner tip: Instagram app > Settings > Data usage and media quality > turn OFF Data saver.
+- Test 16 Dec (ep8 t20-22, then re-compressed at 3 Mbps like Instagram): higher source bitrate alone barely helps
+  (SSIM 0.945 -> 0.947); GRAIN=0.5 helps clearly (0.974). Grain is the real lever for Instagram.
+  Pipeline now: record.mjs --grain / --q (0.98 default), ink_day.sh GRAIN= SUFFIX= FR=, export CRF 17 / max 16 Mbps.
+  Render speed: ~2 s/frame per process, 4 cores -> a 90 s day takes ~35-45 min with 3 processes.
+- Limits (16 Dec): Buffer free = max 10 QUEUED posts per channel at a time (not monthly); deleting a queued post frees
+  a slot. Zapier = Pro trial until 12 Jan 2027 (1000 tasks/month, 24 used), then Free 100/month.
