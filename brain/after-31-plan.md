@@ -225,3 +225,7 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - 16 Dec 21:01 UTC: posting copy ready in Drive main folder: "2 - She Fell 10 km Without a Parachute (re-hook, post).mp4"
   id 1i6nRFe_Oie-QJ5F6MA_mYiEWWdXNE2te (99.9 MB, 7.2 Mbps, shared by link). Use THIS id for the Buffer retry, only for the
   channels the owner says have no new Day 2 post. Staging copy trashed.
+- 16 Dec ~21:07 UTC: owner "No new Day 2 posts" -> NEW Day 2 queued with the 100 MB file (1i6nRFe_...) for 17 Dec 19:00 UTC:
+  YouTube 6b23006a74a7724bb3050bbc (Short), Instagram 6b23007d9324dabc7f0918fc (Reel), TikTok 6b23008da49d73d4cd08ef3d.
+  Each channel reports buffer_count 7 (Days 2-7 = 6 + new) -> the OLD Day 2 posts (6b22b907..., 6b22b912..., 6b22b91c...)
+  are probably still queued. Owner must delete them before 17 Dec 20:00 Brussels, or Day 2 posts twice.
