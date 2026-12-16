@@ -92,3 +92,11 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   BUT Buffer only has OLD channels: "globalwhisperer TikTok Account" and "GlobalWhisperer YouTube Channel".
   Owner must connect the Survived Anyway TikTok, Instagram and YouTube in Buffer (and remove the old ones if the
   free plan's channel limit is hit). Nothing posted.
+- 2026-12-16 Buffer channels now (checked via Zapier, read only):
+  TikTok "surivedanyway" 6b22b753b77058c040e853ac | Instagram "livedanyway" 6b22b5b2b77058c040e80a18 |
+  YouTube "Survived Anyway" 6b22b3b2b77058c040e7e9e4. Old GlobalWhisperer channels are gone.
+  Video posts: method "schedule", scheduling_type "direct", scheduled_at; IG needs ig_post_type "reels";
+  YT needs yt_title, yt_category (1 Film & Animation), yt_visibility, yt_license, made_for_kids false.
+  Open: handle spellings (TikTok missing "v", IG is "livedanyway"); start date/time/time zone; Buffer needs a
+  download link per video (Drive files are private -> "anyone with link" needs owner OK); Buffer free plan
+  holds ~10 scheduled posts per channel -> batches of 7; Zapier free 100 tasks/month vs 3 posts a day = ~90.
