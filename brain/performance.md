@@ -10,3 +10,6 @@
   render-final, render-stills, bench-render); 3D episodes set "gl": "swangle" in episode.json (ant-kitchen).
 - Chunk default 6 -> 3: per-job setup (~1 min + whole-minute rounding) dominates once frames are fast.
   Expected per video: ~25-35 runner minutes (was ~110-120), ~12-15 min waiting (was ~30).
+
+## Day 1 - He Survived BOTH Atomic Bombs (posted 16 Dec 19:01 UTC)
+- YouTube mOYTwTCtKaM: 28 views / 2 likes at +19 min; 55 views / 3 likes / 0 comments at +51 min.

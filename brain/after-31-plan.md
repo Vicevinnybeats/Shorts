@@ -189,3 +189,13 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - Tool: pipeline/three/edl.py (js / voice / words) + ep2r.js wraps renderAt with n2o; sfx_real_ep2r.py maps events o2n.
   Reusable for Days 3+: write edl.json, voice the new lines with voice.yml, add insert shots at vs 300+.
 - Swap plan: render -> checks -> Drive -> owner approves -> owner deletes the 3 old Day 2 posts in Buffer -> I add the new ones.
+
+## 16 Dec 19:44 UTC daily analytics run (first run)
+- Thumbnail retry Day 1: same error (no permission for custom thumbnails = channel not verified). Retry next run.
+- Nothing 24 h old yet. Day 1 YouTube at 19:52 UTC: 55 views, 3 likes, 0 comments (51 min after posting).
+## Pinned comments (owner, 16 Dec: "can you also post the pin comments for day 1 on 3 platforms?")
+- YouTube Day 1: POSTED from the channel via the YouTube API (commentThreads.insert): comment Ugzym1Xpk4FZ86Ja6VV4AaABAg
+  "He forgot a tiny name stamp... and it put him under TWO atomic bombs 🤯 Luckiest man alive, or the unluckiest? 👇"
+  The API has no pin call: owner pins it in the YouTube app (comment ... > Pin).
+- Instagram + TikTok: no API connection here, owner posts + pins the same text in the apps.
+- The 19 Dec task's pinned comments: Day 1 YouTube already done.
