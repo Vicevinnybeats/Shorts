@@ -79,3 +79,7 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - TikTok Content Posting API: hardest; unaudited apps can only post PRIVATE; audit has strict UI rules.
   Draft upload to the TikTok inbox (finish in the app) is the realistic start.
 - Status: explained only, NOT started.
+- Owner asked about a login bot (browser automation) instead of APIs: advised AGAINST. It breaks the YouTube,
+  Instagram and TikTok terms, triggers login checks, and can get a new channel limited or banned. It also breaks when
+  the sites change. OAuth API = log in once and click Allow, then automatic. Safe manual option: each platform's own
+  scheduler, about 10 min a week.
