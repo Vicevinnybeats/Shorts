@@ -44,3 +44,13 @@ Sent: Lucklore @lucklore / Fluke Files @flukefiles / Survivink @survivink / Odds
 Oddslore @oddslore / The Fluke Club @theflukeclub / Lived Anyway @livedanyway / Saved by Fluke @savedbyfluke /
 Inklucky @inklucky / Lucky Ledger @luckyledger. Fallback if one is taken somewhere: same name + .tv or .stories on ALL 3 apps.
 Deep research can't tell if a handle is free (only the app can); owner checks in the Instagram app and reports back.
+
+## NEW NAME (owner 2026-12-16): "Survived Anyway", Instagram handle changed (owner typed "surivedanyway" - check spelling)
+Instagram name field (max 30): Survived Anyway | True Stories
+Instagram bio (130/150):
+They should not have survived... but they did.
+🎨 True stories, painted in ink
+📅 A new story every day
+👇 Which one is the luckiest?
+TikTok bio (77/80): They should not have survived. They did. 🎨 True stories, a new one every day.
+YouTube description: see the owner reply of 2026-12-16 (same text, longer version with the series + "every story checked in 2+ sources").
