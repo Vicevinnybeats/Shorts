@@ -62,3 +62,10 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - Lesson: video frames have captions burned in; render clean frames with record.mjs + empty words file (`[]`).
 - Title at 138px Poppins Black fits the 1546 px safe width; 178px was too wide.
 - Owner picked profile A (airman, hands up) on 2026-12-16. The owner sets the art on the channels themselves; nothing was uploaded by us.
+
+## Connecting the platforms (checked 2026-12-16)
+- YouTube: already connected in Zapier ("Upload Video" action available). Not used yet; owner approval needed.
+- Instagram: Zapier app "Instagram for Business" exists but is NOT connected. Needs an Instagram Professional
+  (Business) account linked to a Facebook Page, then connect it in Zapier. Check that its video action can post Reels.
+- TikTok: Zapier has NO TikTok posting action (only ads/leads apps). Free options: TikTok's own scheduler
+  (TikTok Studio on the web), or a free scheduler such as Buffer that covers TikTok + Instagram + YouTube.
