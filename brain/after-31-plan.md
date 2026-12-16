@@ -252,3 +252,7 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   WAITING: owner deletes the OLD Day 3 posts in Buffer (18 Dec 20:00 Brussels, 3 channels), then I queue the new file with the
   same texts (scratchpad day3_buffer.json; YT text starts "She was on the Titanic. And that wasn't even her only shipwreck.",
   IG/TT "Titanic, Olympic AND Britannic... she survived all three").
+- 16 Dec 22:12 UTC: owner "Old Day 3 deleted" -> NEW Day 3 queued for 18 Dec 19:00 UTC (Drive 1nSk91ch9nlJTRDjEbs_E5nVdlcveeWMM):
+  YouTube 6b230c91b91c34589b03449d (Short), Instagram 6b230caedd2b8e3ed703d735 (Reel), TikTok 6b230cba5c6d92854f0b4a15.
+  BUT every channel reports buffer_count 8 (was 7 after the Day 2 add) -> the counter suggests old Day 2 / old Day 3 may still
+  be queued (or Buffer's counter lags). Asked the owner to check each channel for exactly one Day 2 (1:50) and one Day 3 (1:30).
