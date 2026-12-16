@@ -213,3 +213,8 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   reaches camp the night Simon and Richard plan to leave. Target ~10-12 min. Facts need 2+ sources first (book + interviews).
   Careful: the 2003 film/book are copyrighted - tell it in our own words and pictures, no clips or film look.
 - Reminder set for 17 Dec to bring this up again. Nothing built yet.
+- 16 Dec 20:30 UTC: Day 2 re-hook DONE + checked: 110.391 s, 1080x1920, 16.1 Mbps video, -14.1 LUFS, cut at 16.58 clean,
+  inserts A (plane + "A tiny mix-up"), B (cabin + "Only one of them will survive"), D (hospital worried face + "the hardest part")
+  all in sync. Drive main folder: "2 - She Fell 10 km Without a Parachute (re-hook).mp4" id 1BHLCtp_f5liEVDfhfR697OXZcDqn5QDD
+  (shared by link, size matches). Staging copy trashed. WAITING for owner approval of the Buffer swap (owner deletes the 3 old
+  Day 2 Buffer posts, then I queue the new file for 17 Dec 19:00 UTC with the same captions).
