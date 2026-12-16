@@ -30,3 +30,10 @@ Rules: letters, numbers, . and _ only, max 30 chars, no space, can't start or en
 Ideas: unbelievable.luck / unbelievableluck.daily / oddsdefied / odds.defied / the.lucky.ones / theluckyones.daily /
 survivedsomehow / still.here.stories / inked.odds / bornlucky.stories / oneinamillion.stories / dailyluckstories
 Availability not checked yet (instagram.com is outside this container's network). The owner types the name into the app.
+
+## Channel name round 2 (owner 2026-12-16: now "The Little Epic" on YouTube, Instagram, TikTok; wants a new name FIRST)
+One handle for all 3 apps: letters/numbers/_/. only, max 24 chars (TikTok limit), no spaces.
+Shortlist sent: Epic Odds @epicodds (keeps "Epic" for current followers) / Odds Defied @oddsdefied /
+Million to One @milliontoone / Survived Somehow @survivedsomehow / Close Call Stories @closecallstories /
+Inked Odds @inkedodds / Fate Flipped @fateflipped / True Odds @trueodds / Still Here Stories @stillherestories.
+Recommended: Epic Odds, then Odds Defied. Availability NOT checked (the 3 apps are outside this container's network).
