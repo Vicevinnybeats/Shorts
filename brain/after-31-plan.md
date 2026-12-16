@@ -203,3 +203,13 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   it but dont use it now just remember this to me after a week". Parked in the 23 Dec review task (trig_01HsMMr28dHhbkLRkgGTsiMg).
   Candidates: vyralcontent/content-skills (short-form hooks/scripts), Ootto-AI/claude-content-skills, artemnovitckii/content-skills.
   Confirm which with the owner, then add read-only.
+
+## LONG-FORM 16:9 (PARKED, owner 16 Dec: "For tommorow park also to make long form stories ... dont start making it yet")
+- Plan: 2-3 long videos a week, 16:9, true survival stories, same ink style. Reusable rules: PLAYBOOK-story-videos.md.
+- Length: 8-14 min (8:00+ unlocks mid-roll ads; long-form RPM far above Shorts; long watch hours count for YPP).
+- ONE idea (not started): Joe Simpson, Siula Grande, Peru 1985 ("Touching the Void"). Not in topics.md yet.
+  Natural true re-hooks: summit reached -> leg breaks -> lowering in the storm -> partner Simon cuts the rope ->
+  falls into a crevasse -> crawls out the wrong way, down into the dark -> 3-4 days crawling over the glacier with no food ->
+  reaches camp the night Simon and Richard plan to leave. Target ~10-12 min. Facts need 2+ sources first (book + interviews).
+  Careful: the 2003 film/book are copyrighted - tell it in our own words and pictures, no clips or film look.
+- Reminder set for 17 Dec to bring this up again. Nothing built yet.
