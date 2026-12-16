@@ -100,3 +100,14 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   Open: handle spellings (TikTok missing "v", IG is "livedanyway"); start date/time/time zone; Buffer needs a
   download link per video (Drive files are private -> "anyone with link" needs owner OK); Buffer free plan
   holds ~10 scheduled posts per channel -> batches of 7; Zapier free 100 tasks/month vs 3 posts a day = ~90.
+
+## FIRST POST (owner 2026-12-16: "Start video for today including description for all 3 platforms and use the best post time")
+- Day 1 "He Survived BOTH Atomic Bombs" scheduled via Zapier -> Buffer, direct posting, 2026-12-16 19:00 UTC
+  = 20:00 Brussels (owner's Buffer time zone) = 14:00 US East (US afternoon + Europe evening).
+  Buffer posts: YouTube 6b22b82c73752968b50e157a (Short, public, Education, not for kids),
+  Instagram 6b22b84101e412298b0ede1b (Reel, shared to feed), TikTok 6b22b84bca0eed78d60bf589.
+- Captions: IG/TikTok = the Drive post.txt CAPTION word for word (owner: "captions are into the drive already made").
+  YouTube = Drive TITLE + DESCRIPTION + one channel line + hashtags.
+- Video link: Day 1 mp4 on Drive set to "anyone with the link" (reader); Buffer copied it to its own storage.
+- Zapier tasks used: 3. Owner's time zone is Europe/Brussels.
+- Next: after it posts, check all 3 went live; then decide the daily routine (one Zap workflow per day, or weekly batches).
