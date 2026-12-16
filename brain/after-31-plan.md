@@ -83,3 +83,6 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   Instagram and TikTok terms, triggers login checks, and can get a new channel limited or banned. It also breaks when
   the sites change. OAuth API = log in once and click Allow, then automatic. Safe manual option: each platform's own
   scheduler, about 10 min a week.
+- Zapier for all 3? NO for TikTok, even with all settings right: Zapier has no TikTok posting action (checked).
+  YouTube is connected; Instagram is possible once connected. Buffer has a Zapier app (3 write actions); check
+  whether it can queue a TikTok video before relying on that route. Owner is now trying the connect steps.
