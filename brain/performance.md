@@ -17,3 +17,7 @@
   YouTube Analytics API (youtubeanalytics.googleapis.com/v2/reports via Zapier youtube_make_api_get_request) IS reachable,
   but returns no rows yet (lag 24-48 h). Retention query that will work then:
   ids=channel==MINE, metrics=audienceWatchRatio,relativeRetentionPerformance, dimensions=elapsedVideoTimeRatio, filters=video==ID.
+- TikTok Day 1 (owner screenshot, ~4 h after posting): headline counter 0 views, but the real-time graph shows ~10 plays
+  (total play time 2:01, average watch time 12.2 s of 94 s = 13 %, watched full 0 %, 0 likes/follows). The view counter lags.
+  12 s = the end of the flat setup line "August 1945. Tsutomu Yamaguchi, 29. He designs ships in Nagasaki." -> viewers
+  leave right at the setup, exactly the weak spot from the story-loop check.

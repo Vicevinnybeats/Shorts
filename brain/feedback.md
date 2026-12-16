@@ -174,3 +174,8 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - Cut a flat line at its shot boundary too, or a 1-frame flash of the cut shot stays.
 - Back-of-head framing reads badly for an emotional re-hook: use front(person, d, side, up) to see the face.
 - Posting files for Buffer via Zapier: keep under ~100 MB (CRF 18, max 7 Mbps); 225 MB made Zapier time out.
+
+## Lesson 1 (17 Dec, TikTok Day 1 data): viewers leave at ~12 s = the first flat setup line
+- Day 1 TikTok average watch 12.2 s; that second is "August 1945. Tsutomu Yamaguchi, 29. He designs ships in Nagasaki."
+- Rule for every remake: no date/name/age/job line before the first re-hook; put a fresh open question (true) by ~8-10 s.
+  Days 2 and 3 remakes already cut their setup line; keep doing it, and check the 8-12 s window first in every script.
