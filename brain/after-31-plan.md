@@ -61,4 +61,4 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   - profile options A (airman hands up), B (smiling Petrov), C (shocked diver), 800x800, butter ring.
 - Lesson: video frames have captions burned in; render clean frames with record.mjs + empty words file (`[]`).
 - Title at 138px Poppins Black fits the 1546 px safe width; 178px was too wide.
-- Waiting: owner picks profile A/B/C. Not uploaded anywhere.
+- Owner picked profile A (airman, hands up) on 2026-12-16. The owner sets the art on the channels themselves; nothing was uploaded by us.
