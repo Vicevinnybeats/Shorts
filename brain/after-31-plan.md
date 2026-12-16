@@ -156,3 +156,6 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   a gumroad link with a guide or prompt how i make those videos".
   Reminder task trig_01PVu24VUfCTqLYD68JbDFrn fires Sat 19 Dec 13:00 Brussels: pinned comments Days 1-7,
   draft 7-story long video (no upload), Gumroad guide outline (no Zelva material, no secrets; owner publishes).
+- 16 Dec update: owner said "park the gumroad part for the end after a week when i get better results".
+  19 Dec task now = pinned comments + long video only. Gumroad check: trig_01HsMMr28dHhbkLRkgGTsiMg, Wed 23 Dec 13:00 Brussels
+  (summarize week 1 results, ask before starting).

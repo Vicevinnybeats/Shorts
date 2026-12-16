@@ -138,3 +138,13 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   all videos to the owner before ANY Drive upload. No upload until the owner approves after seeing them.
 - 2026-12-15 owner: "Make them all and check the errors or fauls per video when it's rendered" -> QA agent reviews every
   rendered ink mp4 (technical + picture + sound), logs faults in qa-log.md, fixes the must-fix ones before showing.
+
+## Story loop check (16 Dec, owner shared an IG post on the "dopamine loop": stakes, big question, head fake, re-hook)
+- Our scripts already do: stakes (named person + clear danger in line 1), big question (hook = "how did they live?"),
+  head fakes (Day 1 "Home... is Nagasaki", Day 7 landlady sues), loop ending ("Because this is the true story of...").
+- Weak spots to fix in NEW scripts:
+  1. Seconds 3-10 are often flat setup (year, age, job). Cut to one line or move it after the first re-hook.
+  2. Middles run as plain chronology with no open question (e.g. Day 1 "He spends the night in a shelter").
+     Add a re-hook roughly every 12-15 s: "But that was only the first bomb." / "And then it got worse."
+  3. Each re-hook must be TRUE (no fake cliffhangers; true-story rules still apply).
+- Measure: compare swipe-away seconds in the analytics against where the re-hooks are.
