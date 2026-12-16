@@ -178,3 +178,14 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   scheduled post never published, so it doesn't count; it frees the queue slot. Re-adding costs 1 Zapier task each.
   Zapier has no Buffer delete action -> owner deletes old posts in the Buffer app. Advice: don't cancel now; swap each day
   only when its remake is ready + approved (no posting gap). Waiting for owner's go to start with Day 2.
+
+## DAY 2 RE-HOOK REMAKE (16 Dec, owner: "Start with Day 2")
+- Edit list episodes/luck-02-full/edl.json (LittleEpicShorts): cut "She dreams of seeing the world." (old 16.58-19.10);
+  inserts (same Gemini voice Rasalgethi via voice.yml run voice-luck-02-rehook-37, +2.6 dB to match):
+  A after the mix-up (old 25.30): "A tiny mix-up. And it puts her on a plane that will never land." (DC-9 on the apron)
+  B after "Twenty-eight people on board." (35.90): "Only one of them will survive." (cabin, passengers, Vesna at the end)
+  D after "She remembers nothing of the fall." (76.40): "And the hardest part... is still ahead." (she lies, worried)
+  New length 110.4 s (was 102.4). Facts all true (plane never landed; 1 of 28 survived; paralysis + recovery ahead).
+- Tool: pipeline/three/edl.py (js / voice / words) + ep2r.js wraps renderAt with n2o; sfx_real_ep2r.py maps events o2n.
+  Reusable for Days 3+: write edl.json, voice the new lines with voice.yml, add insert shots at vs 300+.
+- Swap plan: render -> checks -> Drive -> owner approves -> owner deletes the 3 old Day 2 posts in Buffer -> I add the new ones.
