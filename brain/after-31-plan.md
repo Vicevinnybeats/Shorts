@@ -246,3 +246,9 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   true: Britannic lifeboats were drawn into the propellers). 84.6 s -> 89.94 s. Files: episodes/luck-03-full/edl.json,
   src/ep3r.js, sfx_real_ep3r.py, build/three/ep3r/.
 - 16 Dec 21:35 UTC: daily task trig_01DAKCNa7MD8BfxuNWAu6srm rewritten (owner granted) to 'Survived Anyway daily analytics + improve': thumbnails, analytics incl. retention API, one lesson/day, one re-hook remake per run, Buffer rules (3-7 ask owner to delete old first; 8+ queue directly).
+- 16 Dec 22:05 UTC: Day 3 re-hook DONE + checked: 89.93 s, -14.2 LUFS, posting copy 81.6 MB (7.3 Mbps). Drive main folder:
+  "3 - She Survived the Titanic AND Its Sister Ships (re-hook).mp4" id 1nSk91ch9nlJTRDjEbs_E5nVdlcveeWMM (shared by link).
+  Master (16 Mbps) local only: build/share/luck-03-day3-rehook.mp4. Old Day 3 Drive mp4 1nW-oNd5SeGHRm0gaOe3eevfbucSksI0C.
+  WAITING: owner deletes the OLD Day 3 posts in Buffer (18 Dec 20:00 Brussels, 3 channels), then I queue the new file with the
+  same texts (scratchpad day3_buffer.json; YT text starts "She was on the Titanic. And that wasn't even her only shipwreck.",
+  IG/TT "Titanic, Olympic AND Britannic... she survived all three").
