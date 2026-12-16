@@ -69,3 +69,8 @@ How a finished video gets into Drive (no rclone secrets needed):
 | 2026-12-14 | luck-06 Nicholas Alkemade -> Unbelievable Luck - Shorts (Drive only) | 6 - He Jumped From a Burning Bomber With No Parachute.mp4 (45.4 MB, id 1umy6ylpgEtJmRmHx-RW73ckoDfI5trNA) + post.txt (1cyt5SIDesOByyN3hng6iwasju5JmbHGY) |
 | 2026-12-14 | luck-05 FIXED (owner approved replace) -> Unbelievable Luck - Shorts | 5 - Trapped at the Bottom of the Sea for 3 Days.mp4 (43.1 MB, id 1bP8pODwyCHZUYcYunzQiNia0BRyo2wyY; staging 1ETZNvl_1_Tzox_T7iLrAFR_5uXuQ9Xou). Old 1qjtdTF9UpLg9FV37mjJQf_KebU8GymQ5 trashed. Post txt unchanged. |
 | 2026-12-14 | luck-06 FIXED (owner approved replace) -> Unbelievable Luck - Shorts | 6 - He Jumped From a Burning Bomber With No Parachute.mp4 (44.4 MB, id 1Ns6aOJA8iXfJDykBkHExu4qooIzF8Uki; staging 1IZzhsjvg7EWiYMA2P0guhawOscAMvAZQ). Old 1umy6ylpgEtJmRmHx-RW73ckoDfI5trNA trashed. Post txt unchanged. |
+| 2026-12-16 | ALL 31 final ink videos -> Unbelievable Luck - Shorts (Drive ONLY, owner: "Upload all 31" / "I said on drive only for now") | 31 mp4 named "N - <short title>.mp4" + 31 "N - <short title> - post.txt". Every Drive size matches the local file byte for byte. Old Day 1-6 mp4s + old Day 1-6 txts (12 files) moved to Drive trash. Staging copies (31) are still in the staging folder 1Jt8dk9P8FMI9Q_R5WIdbOYrrOvdQKl_X. No YouTube / Instagram / TikTok. |
+
+Fast bulk flow that worked (2026-12-16): open all resumable sessions with Zapier first (10 calls in parallel), then one bash loop PUTs the files
+(scratchpad put.sh: curl PUT, 3 tries each, writes "N id"), then copy_file x10 in parallel, then create_file post txt with sha256 file refs.
+31 videos + 31 txts took about 10 minutes.
