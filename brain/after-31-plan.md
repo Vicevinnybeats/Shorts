@@ -218,3 +218,7 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   all in sync. Drive main folder: "2 - She Fell 10 km Without a Parachute (re-hook).mp4" id 1BHLCtp_f5liEVDfhfR697OXZcDqn5QDD
   (shared by link, size matches). Staging copy trashed. WAITING for owner approval of the Buffer swap (owner deletes the 3 old
   Day 2 Buffer posts, then I queue the new file for 17 Dec 19:00 UTC with the same captions).
+- 16 Dec ~20:40 UTC: owner said "Swap Day 2". Buffer add x3 with the 225 MB file (Drive 1BHLCtp_...): Zapier gave
+  "Process exited" (YouTube, Instagram) and a 60 s timeout (TikTok). Outcome UNKNOWN (no Buffer read action).
+  Asked the owner to look in Buffer. Backup: smaller posting copy (CRF 18, max 7 Mbps) build/share/luck-02-day2-rehook-post.mp4.
+  Lesson: keep Buffer/Zapier posting files under ~100 MB (80 MB worked); Buffer limit for IG Reels is 300 MB.
