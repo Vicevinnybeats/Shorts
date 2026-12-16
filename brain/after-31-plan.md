@@ -229,3 +229,19 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   YouTube 6b23006a74a7724bb3050bbc (Short), Instagram 6b23007d9324dabc7f0918fc (Reel), TikTok 6b23008da49d73d4cd08ef3d.
   Each channel reports buffer_count 7 (Days 2-7 = 6 + new) -> the OLD Day 2 posts (6b22b907..., 6b22b912..., 6b22b91c...)
   are probably still queued. Owner must delete them before 17 Dec 20:00 Brussels, or Day 2 posts twice.
+
+## DAILY IMPROVE LOOP (owner 16 Dec: "do the same for all the next videos after day 2 is posted and take already a look at
+## day 1 about the analytics ... always try to improve it day by day videos and save everything to mybrain too")
+- Every video from Day 3 on gets the re-hook remake (edl.py: cut flat setup lines, 2-3 TRUE re-hook lines with own shots),
+  plus the newest lessons from the analytics (performance.md / feedback.md).
+- Days 3-7 are already in Buffer: remake -> checks -> Drive -> ask owner to delete the OLD post -> after the OK, queue the new
+  file at 19:00 UTC on its day (same captions from the Drive post.txt). Days 8+ (not in Buffer yet): remake and queue directly
+  (owner approved "do the same for all the next videos"); keep <= 10 queued per channel (Buffer free).
+- Posting file: CRF 18, max 7 Mbps (~100 MB for 110 s). 225 MB timed out in Zapier.
+- Daily task (20:43 Brussels) runs analytics -> lessons -> next remake.
+- Day 3 remake started 16 Dec 21:30 UTC: cut "Born in Argentina, to Irish parents." Inserts (voice run voice-luck-03-rehook-38,
+  -1.1 dB): A after "Violet isn't hurt": "But that was the lucky ship." (Olympic sails on; true, served until 1935);
+  B after the baby is taken: "But the sea isn't done with her." (Violet alone at the rail at dawn);
+  D after "sinks in under an hour": "And this time... even the lifeboat isn't safe." (stern + propellers, lifeboats drift in;
+  true: Britannic lifeboats were drawn into the propellers). 84.6 s -> 89.94 s. Files: episodes/luck-03-full/edl.json,
+  src/ep3r.js, sfx_real_ep3r.py, build/three/ep3r/.

@@ -166,3 +166,11 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   Render speed: ~2 s/frame per process, 4 cores -> a 90 s day takes ~35-45 min with 3 processes.
 - Limits (16 Dec): Buffer free = max 10 QUEUED posts per channel at a time (not monthly); deleting a queued post frees
   a slot. Zapier = Pro trial until 12 Jan 2027 (1000 tasks/month, 24 used), then Free 100/month.
+
+## Re-hook remakes: lessons (16 Dec)
+- edl.py: old times like 49.3 + 0.3 = 49.5999.. fell BEFORE an insert at 49.6, so the "WORLD WAR I" card showed inside the
+  insert. Fixed with an epsilon (1e-6) in o2n (Python + generated JS). Always check stills inside each insert for stray cards.
+- Put inserts exactly on old shot boundaries (clean picture cut), lead 0.05 s when the pause before is already long.
+- Cut a flat line at its shot boundary too, or a 1-frame flash of the cut shot stays.
+- Back-of-head framing reads badly for an emotional re-hook: use front(person, d, side, up) to see the face.
+- Posting files for Buffer via Zapier: keep under ~100 MB (CRF 18, max 7 Mbps); 225 MB made Zapier time out.
