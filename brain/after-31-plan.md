@@ -222,3 +222,6 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   "Process exited" (YouTube, Instagram) and a 60 s timeout (TikTok). Outcome UNKNOWN (no Buffer read action).
   Asked the owner to look in Buffer. Backup: smaller posting copy (CRF 18, max 7 Mbps) build/share/luck-02-day2-rehook-post.mp4.
   Lesson: keep Buffer/Zapier posting files under ~100 MB (80 MB worked); Buffer limit for IG Reels is 300 MB.
+- 16 Dec 21:01 UTC: posting copy ready in Drive main folder: "2 - She Fell 10 km Without a Parachute (re-hook, post).mp4"
+  id 1i6nRFe_Oie-QJ5F6MA_mYiEWWdXNE2te (99.9 MB, 7.2 Mbps, shared by link). Use THIS id for the Buffer retry, only for the
+  channels the owner says have no new Day 2 post. Staging copy trashed.
