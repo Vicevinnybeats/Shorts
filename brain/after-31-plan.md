@@ -245,3 +245,4 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   D after "sinks in under an hour": "And this time... even the lifeboat isn't safe." (stern + propellers, lifeboats drift in;
   true: Britannic lifeboats were drawn into the propellers). 84.6 s -> 89.94 s. Files: episodes/luck-03-full/edl.json,
   src/ep3r.js, sfx_real_ep3r.py, build/three/ep3r/.
+- 16 Dec 21:35 UTC: daily task trig_01DAKCNa7MD8BfxuNWAu6srm rewritten (owner granted) to 'Survived Anyway daily analytics + improve': thumbnails, analytics incl. retention API, one lesson/day, one re-hook remake per run, Buffer rules (3-7 ask owner to delete old first; 8+ queue directly).
