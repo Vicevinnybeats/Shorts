@@ -159,3 +159,5 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - 16 Dec update: owner said "park the gumroad part for the end after a week when i get better results".
   19 Dec task now = pinned comments + long video only. Gumroad check: trig_01HsMMr28dHhbkLRkgGTsiMg, Wed 23 Dec 13:00 Brussels
   (summarize week 1 results, ask before starting).
+- 16 Dec: owner chose "Wait for week 1 data" for re-hook rewrites. Days 8-14 post as already made;
+  fixes go into Days 15+ after the week 1 review (trig_01HsMMr28dHhbkLRkgGTsiMg, renamed "Week 1 review: re-hooks + Gumroad", 23 Dec).
