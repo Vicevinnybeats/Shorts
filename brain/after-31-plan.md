@@ -161,3 +161,6 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   (summarize week 1 results, ask before starting).
 - 16 Dec: owner chose "Wait for week 1 data" for re-hook rewrites. Days 8-14 post as already made;
   fixes go into Days 15+ after the week 1 review (trig_01HsMMr28dHhbkLRkgGTsiMg, renamed "Week 1 review: re-hooks + Gumroad", 23 Dec).
+- 16 Dec, owner: "just park them so remake it later". Days 8-14 (and later) are PARKED: do NOT schedule or post the old
+  versions. After the 23 Dec week 1 review: rewrite with true re-hooks, re-render, show owner, schedule only on explicit OK.
+  Supersedes "Next: schedule Days 8-14 around Tue 22 Dec". Expect a posting gap after Day 7 (22 Dec) until remakes are ready.
