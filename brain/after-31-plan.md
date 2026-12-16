@@ -69,3 +69,13 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   (Business) account linked to a Facebook Page, then connect it in Zapier. Check that its video action can post Reels.
 - TikTok: Zapier has NO TikTok posting action (only ads/leads apps). Free options: TikTok's own scheduler
   (TikTok Studio on the web), or a free scheduler such as Buffer that covers TikTok + Instagram + YouTube.
+
+## Own upload app? (owner asked 2026-12-16, "dont start making it")
+- Possible and free: a script in the code repo + a GitHub Actions daily cron, keys in GitHub Secrets (never committed).
+- YouTube Data API: easy; ~6 uploads/day on the free quota; supports scheduled publish. Unaudited Google projects
+  upload as PRIVATE only until a free API audit passes.
+- Instagram Graph API: Reels publishing works for our own Business account with a Meta developer app; the video must
+  sit at a public URL for Meta to fetch; no scheduling in the API, so the cron posts at the right time.
+- TikTok Content Posting API: hardest; unaudited apps can only post PRIVATE; audit has strict UI rules.
+  Draft upload to the TikTok inbox (finish in the app) is the realistic start.
+- Status: explained only, NOT started.
