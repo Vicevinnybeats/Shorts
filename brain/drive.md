@@ -74,3 +74,4 @@ How a finished video gets into Drive (no rclone secrets needed):
 Fast bulk flow that worked (2026-12-16): open all resumable sessions with Zapier first (10 calls in parallel), then one bash loop PUTs the files
 (scratchpad put.sh: curl PUT, 3 tries each, writes "N id"), then copy_file x10 in parallel, then create_file post txt with sha256 file refs.
 31 videos + 31 txts took about 10 minutes.
+| 2026-12-16 | 31 staging copies trashed (owner: "Trash staging copies") | Drive connector can't trash them (owner is the Zapier account, canTrash=false), so done via Zapier mutating request: PATCH https://www.googleapis.com/drive/v3/files/<id> body {"trashed": true}. Staging folder has no live files from today; main folder still has 31 mp4 + 31 txt. |

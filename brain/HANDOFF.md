@@ -2,7 +2,7 @@
 Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on this branch). Repo is PUBLIC.
 
 ## NOW (open items, in order)
->>> 2026-12-16: ALL 31 Unbelievable Luck videos + post txts are on Drive (folder 'Unbelievable Luck - Shorts'), old Day 1-6 files trashed. Drive ONLY. NEXT (only on owner's go): after-31-plan.md (channel name, Zapier scheduled uploads, retention analytics). 31 staging copies can be trashed if owner wants the space back.
+>>> 2026-12-16: ALL 31 Unbelievable Luck videos + post txts are on Drive (folder 'Unbelievable Luck - Shorts'), old Day 1-6 files trashed. Drive ONLY. NEXT (only on owner's go): after-31-plan.md (channel name, Zapier scheduled uploads, retention analytics). Staging copies trashed (owner asked).
 >>> NEW (2026-11-30, branch claude/dazzling-bohr-1cenfq): owner wants a new FORMAT: Zelva-style true-story shorts
 >>> about famous people (style breakdown: Vicevinnybeats/LittleEpicShorts docs/zelva-style-breakdown.md). Episode 1 =
 >>> episodes/le-ronald-wayne ("He Sold 10% of Apple for $800"): script + RESEARCH (fact-checked) + STORYBOARD written.
