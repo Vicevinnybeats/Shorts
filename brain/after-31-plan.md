@@ -124,3 +124,21 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - Daily analytics scheduled task trig_01DAKCNa7MD8BfxuNWAu6srm, 20:43 Brussels, read only: stats for posts >= 24 h old,
   results to brain/performance.md + feedback.md. YouTube via Zapier Get Report; IG/TikTok stats may need screenshots.
 - Next: schedule Days 8-14 around Tue 22 Dec (Buffer limit).
+
+## THUMBNAILS (16 Dec)
+- Made 7 thumbnails (1080x1920 JPEG, 250-380 KB): clean render frame (no captions/labels) + dark petrol gradient,
+  2-line hook text (cream + butter, Poppins Black, ink stroke), butter chip "SURVIVED ANYWAY · DAY N".
+- Rules learned: no text over mouths/faces (shift bg up with translateY), never use frames with top label banners,
+  check contact sheets carefully (xstack columns = times, not days).
+- Local: LittleEpicShorts/build/share/thumbs/dayN-thumb.jpg (gitignored). Recipe html: build/three/brand/thumbN.html.
+- Drive (main folder, shared anyone-with-link, reader):
+  1 1Ifkx_EZ2LoZSrpDnlZ7YFcggxnAdaXXJ | 2 1fvpm_yfZNdoknPIoOnqPF4r_7lZZjXmq | 3 1nYgPI0mOcs7yiH9WV9w_PhNpgkNrW5Tt
+  4 1kHS6eRPLvy0y_h2Fa5w04-3ao1GQVZeC | 5 1F2DTcZi4J0p1_zqUaPFksEiOF6zC28Os | 6 15Q73fCN2A0enVxIF7hQnUQES5mVLq6vR
+  7 1yI0aXIIzTY6f8IJVG3SlsKpKmY-rDUV0
+- Per platform:
+  - Buffer's Zapier action has NO thumbnail/cover field.
+  - YouTube: Zapier YouTubeV4CLIAPI `youtube_update_video_thumbnail` (video_id + jpg <=2MB) after the Short is live.
+    Needs phone-verified channel (youtube.com/verify). Shorts feed mostly shows a frame, the custom thumb shows on
+    channel page/search/suggested. NOT applied yet - waiting for owner's OK.
+  - Instagram: owner can change the Reel cover in the app after posting (Edit > Edit cover), uploading the jpg.
+  - TikTok: cover can't be changed after posting; only choosable in the TikTok app before posting.
