@@ -111,3 +111,4 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - Video link: Day 1 mp4 on Drive set to "anyone with the link" (reader); Buffer copied it to its own storage.
 - Zapier tasks used: 3. Owner's time zone is Europe/Brussels.
 - Next: after it posts, check all 3 went live; then decide the daily routine (one Zap workflow per day, or weekly batches).
+- Check scheduled for 19:20 UTC (20:20 Brussels), scheduled task trig_01MX2oc68HsqXQDAkbYzcBeG; read only, no reposting.
