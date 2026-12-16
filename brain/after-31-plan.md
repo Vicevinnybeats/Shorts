@@ -37,3 +37,10 @@ Shortlist sent: Epic Odds @epicodds (keeps "Epic" for current followers) / Odds 
 Million to One @milliontoone / Survived Somehow @survivedsomehow / Close Call Stories @closecallstories /
 Inked Odds @inkedodds / Fate Flipped @fateflipped / True Odds @trueodds / Still Here Stories @stillherestories.
 Recommended: Epic Odds, then Odds Defied. Availability NOT checked (the 3 apps are outside this container's network).
+
+## Channel name round 3 (owner 2026-12-16: "those all exist on instagram")
+Lesson: plain English phrases are always taken on Instagram -> use made-up / blended words.
+Sent: Lucklore @lucklore / Fluke Files @flukefiles / Survivink @survivink / Odds & Ink @oddsandink /
+Oddslore @oddslore / The Fluke Club @theflukeclub / Lived Anyway @livedanyway / Saved by Fluke @savedbyfluke /
+Inklucky @inklucky / Lucky Ledger @luckyledger. Fallback if one is taken somewhere: same name + .tv or .stories on ALL 3 apps.
+Deep research can't tell if a handle is free (only the app can); owner checks in the Instagram app and reports back.
