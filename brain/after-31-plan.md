@@ -199,3 +199,7 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   The API has no pin call: owner pins it in the YouTube app (comment ... > Pin).
 - Instagram + TikTok: no API connection here, owner posts + pins the same text in the apps.
 - The 19 Dec task's pinned comments: Day 1 YouTube already done.
+- 16 Dec, owner: "can you add the content-skills repo to check the rentention and upgrade afterwards on the videos based on
+  it but dont use it now just remember this to me after a week". Parked in the 23 Dec review task (trig_01HsMMr28dHhbkLRkgGTsiMg).
+  Candidates: vyralcontent/content-skills (short-form hooks/scripts), Ootto-AI/claude-content-skills, artemnovitckii/content-skills.
+  Confirm which with the owner, then add read-only.
