@@ -173,3 +173,8 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   Owner told; daily task retries next run (once per run, no loop). Status D1 failed-not-verified.
 - Instagram + TikTok: no Buffer read action in Zapier and no IG/TikTok API here, so can't confirm by API.
   Asked the owner to check the apps / Buffer "Sent" tab.
+- 16 Dec, owner: Instagram softness was just Instagram still processing, "everything is right". Days 2-7 Instagram swap: NOT needed.
+- Owner asks to remake Days 2-31 with re-hooks and whether cancelling Buffer posts counts. Answered: a cancelled/deleted
+  scheduled post never published, so it doesn't count; it frees the queue slot. Re-adding costs 1 Zapier task each.
+  Zapier has no Buffer delete action -> owner deletes old posts in the Buffer app. Advice: don't cancel now; swap each day
+  only when its remake is ready + approved (no posting gap). Waiting for owner's go to start with Day 2.
