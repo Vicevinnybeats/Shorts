@@ -54,3 +54,11 @@ They should not have survived... but they did.
 👇 Which one is the luckiest?
 TikTok bio (77/80): They should not have survived. They did. 🎨 True stories, a new one every day.
 YouTube description: see the owner reply of 2026-12-16 (same text, longer version with the series + "every story checked in 2+ sources").
+
+## Channel art (2026-12-16)
+- Made in code repo pipeline/brand (README there). Outputs: LittleEpicShorts/build/share/brand/
+  - survived-anyway-youtube-banner-2560x1440.png (petrol bg, butter title with ink stroke, 4 photo cards, dim character grid for TV view)
+  - profile options A (airman hands up), B (smiling Petrov), C (shocked diver), 800x800, butter ring.
+- Lesson: video frames have captions burned in; render clean frames with record.mjs + empty words file (`[]`).
+- Title at 138px Poppins Black fits the 1546 px safe width; 178px was too wide.
+- Waiting: owner picks profile A/B/C. Not uploaded anywhere.
