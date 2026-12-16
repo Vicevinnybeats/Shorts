@@ -148,3 +148,10 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
      Add a re-hook roughly every 12-15 s: "But that was only the first bomb." / "And then it got worse."
   3. Each re-hook must be TRUE (no fake cliffhangers; true-story rules still apply).
 - Measure: compare swipe-away seconds in the analytics against where the re-hooks are.
+
+## Video quality (16 Dec, owner: "Why is the quality lower than on claude")
+- Frames are true 1080x1920, but our final encode is weak: pipeline/three/mix.sh uses x264 CRF 23 capped at 6 Mbps
+  (Day 1 file = 5.6 Mbps), and frames are JPEG 0.93 first. Ink lines + paper grain need more bits, and every platform
+  re-compresses again, so detail smears.
+- Fix for new renders: PNG or JPEG 0.98 frames, x264 CRF 16-17, preset slow, maxrate ~16M (files ~2x bigger, fine for Buffer/Drive).
+- Drive and Buffer previews stream a lower-res copy; judge quality on the real file or the live post after processing.
