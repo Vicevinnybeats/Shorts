@@ -315,3 +315,8 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - Schedule shift: Day 4 now posts no earlier than 19 Dec 19:00 UTC (if the analysis + fixes are done in time), else 20 Dec.
 - Every post: verify YouTube ~10 min after 19:00 UTC (forMine search). If missing: tell owner, re-queue YouTube only after OK.
 - Scheduled: daily task trig_01DAKCNa7MD8BfxuNWAu6srm rewritten for the new rule (YouTube live check, lesson/day, one day ahead max); one-shot trig_014xaMSykGeucGZGrC24sQpU at 18 Dec 22:15 UTC = Days 1-3 analysis + Day 4 improve.
+- 17 Dec ~19:40 UTC: owner cancelled the Day 3 posts in Buffer ("i canceled drafts on day 3 so remake day 3 again") and wants
+  every video shown to them before queueing. Day 3 v3 = ep3r3.js (copy of ep3r2 + grip/motion fixes, same voice/words/sfx
+  from build/three/ep3r2). Render build/three/ep3r3x started 19:55 UTC. After it: encode with ep3r2 audio -> check_motion,
+  check_text_fit, QA sheet -> send to owner -> on OK: Drive + queue 18 Dec 19:00 UTC (texts build/three/ep3r2/buffer_texts.json).
+- Day 2 (live) has 12 captions running out of frame (owner: keep it as it is now).

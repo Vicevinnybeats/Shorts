@@ -237,3 +237,16 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     scenes are NOT scaled to fit (only captions and title cards are), and the subtitle line never is. Run
     pipeline/three/check_text_fit.py on every scene before rendering; keep every box inside x 40..1040 and name cards
     clear of the Shorts buttons on the right (x < ~940 at 60-90 % height).
+103. Frozen shots (owner 17 Dec, Day 2 "SAME AIRLINE" screenshot: "here its not animated"): a person held one pose for
+    the whole shot (only a slow camera push), e.g. Day 2 the clerk/Vesna at the desk, Day 3 Violet standing on deck,
+    the nurse, the lifeboat crew sitting still while "another lifeboat pulls her out". RULE for every video from Day 3 on:
+    every shot with a person has visible body motion, not just the camera: a gesture, head turn, walk, lean, wave,
+    breath/nod, or an action that matches the line ("pulls her out" = people actually pulling). CHECK: per shot, first /
+    middle / last frame side by side (sheet) - the pose must change; plus pipeline/three/check_motion.py for frozen
+    pictures. Day 3 v3 fixed: baby held with IK + rocking, woman's hands on the bundle when she grabs it, nurse stops and
+    clasps her hands, two sailors (real rigs) lean over the side and grip her wrists, smile/turn close-up, wave, proud
+    stance, lean-in at "Tell me below".
+104. Day 2 captions ran out of the frame (12 lines, e.g. "High over Czechoslovakia" 1455 px): ep2r2.js had no 980 px
+    fit for captions. pipeline/three/check_text_fit.py now finds this; Days 3-10 scenes pass. Run it on every scene.
+105. Owner wants to SEE each video before it is queued ("Make from now day by day from day 3 so i can correct on time").
+    Send the finished posting file to the owner first, queue only after their OK.
