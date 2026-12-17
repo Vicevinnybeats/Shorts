@@ -260,3 +260,6 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   upload so now we wait for day 2 tommorow and see what it gives" -> CONFIRMED way of working: one video per day, each one
   remade with the newest lesson before it is queued; no bulk uploads. Next: Day 2 posts 17 Dec 20:00 Brussels; the daily task
   (20:43) reads Day 1 data (24 h), writes lesson 2, starts the Day 4 remake. Owner sends the TikTok screenshot for Day 2 on 18 Dec.
+- 17 Dec (owner): "Wait for the next videos after 8pm today when its posted to analyze again the videos and see whats wrong
+  or where they stop scroll again" -> 20:43 daily run (Day 1 at 24 h + retention) and an extra one-shot check at 23:07
+  Brussels (Day 2 at 3 h: YouTube stats, retention if available, ask owner for TikTok/IG screenshots, compare Day 1 vs Day 2).
