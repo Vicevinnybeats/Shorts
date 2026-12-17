@@ -189,3 +189,9 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   starts can be 0.1-0.2 s late, so the first syllable of the name ("Jim", "Laura", "Ches-") stayed in. Check the voice
   energy around the cut edges (below -45 dB) before rendering.
 - Buffer->YouTube can silently not post (Day 2, 17 Dec) while IG/TikTok work. Always verify YouTube with forMine search ~10 min after post time.
+
+## 17 Dec: day-by-day improvement (owner, latest rule)
+- "stop after day 3" then "After the analysis from day 1 to day 3 start improving always day by day thats better and save
+  the mistakes and what you can improve into mybrain". Loop per day: data (3 h + 24 h) -> lesson -> change list -> apply to
+  the next video only -> check -> post -> verify on all 3 -> repeat. Mistakes go in mistakes.md, lessons here,
+  numbers in performance.md.

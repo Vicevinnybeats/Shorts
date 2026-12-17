@@ -208,3 +208,19 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 93. Caption sync check only looked at words after a pause in the word times. Where the aligner runs the words on
     without a gap ("number... and", "below. And") but the voice pauses, the caption came up 0.45-0.65 s before the
     voice and no check saw it. Check every caption chunk start (3 words or punctuation) against the voice stem.
+
+## Re-hook remakes + posting (17 Dec) - read before every remake/post
+94. Re-hook cut started at Whisper's word start: the first syllable of the cut line ("Jim", "Laura", "Ches-") stayed in
+    (Days 4, 8, 9, 10) and the caption showed a stray word. Put cut a/b inside the real pause (10 ms RMS < -45 dB) and move
+    the shot boundary with it so no 1-3 frame flash of the cut shot remains.
+95. Name card (LOWER) ran into the next shot (Day 5 capsize). Its end must be <= the end of the shot that shows the person.
+96. Insert shots framed blindly: camera inside the hull (Day 5 D), moon behind the figure (Day 6 A), object too small /
+    chair in the way (Day 7 A), washed-out view (Day 9 A). Still the FIRST, MIDDLE and LAST frame of every insert.
+97. remap_sfx.py assumed one file layout; Day 9 had another import, bed loop and beds() signature -> generated sfx was
+    wrong until fixed. Always diff the generated sfx_real_epNr.py, end beds with Ve(...), drop events inside cuts.
+98. Gemini TTS sometimes returns no audio (finishReason) for long style prompts with quoted lines; keep voice_style
+    simple, retry is now built in (gemini_tts.py).
+99. Buffer -> YouTube silently did not post Day 2 (IG + TikTok did). Found only because the owner looked. Verify YouTube
+    ~10 min after every post; re-queue YouTube only, after owner OK, and have the owner delete the stuck post (duplicate risk).
+100. Rendered and queued many days ahead before seeing data (Days 3-10). Owner wants day-by-day: analyse, improve, then
+    make the next one. Don't build more than 1 day ahead of the newest analysis.

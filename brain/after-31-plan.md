@@ -301,3 +301,16 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - 19:11 UTC: owner OK -> Day 2 re-queued on YouTube only for 19:15 UTC (Buffer 6b2433f718ee77a8de019a83). Old stuck YouTube post still in queue (count 3): owner must delete it to avoid a duplicate.
 - 19:15:50 UTC: Day 2 LIVE on YouTube: https://youtube.com/shorts/h3127B4Ri-M (public, processed, HD, 1:44). Lesson: check YouTube ~10 min after each 19:00 post; if missing, re-queue YouTube only (Drive link + same texts) after owner OK, and have owner delete the stuck post in Buffer.
 - 17 Dec ~19:25 UTC: OWNER: "stop after day 3". Day 3 stays queued (18 Dec). Day 4: render done, local encode allowed to finish (kept in build/share), NOT uploaded/queued. Days 5-10 NOT rendered. Wait for owner before continuing.
+
+## NEW RULE 17 Dec ~19:30 UTC (owner): "stop after day 3" + "After the analysis from day 1 to day 3 start improving always
+## day by day thats better and save the mistakes and what you can improve into mybrain"
+- PAUSE: nothing new is queued after Day 3 (18 Dec) until the Day 1-3 analysis is done.
+- ANALYSIS GATE (earliest 18 Dec ~22:15 UTC = Day 3 + 3 h): YouTube stats + Analytics retention for Day 1 (48 h+), Day 2
+  (24 h+), Day 3 (3 h); owner screenshots for TikTok/Instagram (avg watch time, watched full %, retention graph).
+  Map every drop to the second + script line. Write: performance.md (numbers), feedback.md (lessons), mistakes.md (what
+  went wrong), and a "DAY N PLAN" list of concrete changes for the next video.
+- THEN ONE DAY AT A TIME: Day 4 (render done, master build/share/luck-04-day4-v2.mp4, NOT uploaded) gets the Day 1-3
+  lessons applied (re-render if the picture/script changes, else remix/recut), checks, Drive, queue for its new day.
+  Day N+1 is only built after Day N's 3 h data is read and its lesson is written down. Never batch-queue again.
+- Schedule shift: Day 4 now posts no earlier than 19 Dec 19:00 UTC (if the analysis + fixes are done in time), else 20 Dec.
+- Every post: verify YouTube ~10 min after 19:00 UTC (forMine search). If missing: tell owner, re-queue YouTube only after OK.
