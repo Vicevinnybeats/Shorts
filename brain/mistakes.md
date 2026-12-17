@@ -224,3 +224,16 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     ~10 min after every post; re-queue YouTube only, after owner OK, and have the owner delete the stuck post (duplicate risk).
 100. Rendered and queued many days ahead before seeing data (Days 3-10). Owner wants day-by-day: analyse, improve, then
     make the next one. Don't build more than 1 day ahead of the newest analysis.
+101. Day 2 (posted 17 Dec, owner screenshot, "SHE WALKS" at ~1:20): at the physio parallel bars Vesna's arms were set
+    with fixed angles (armR/armL 0.5, crossR/L -0.35) so her hands floated beside/above the bars instead of holding them
+    (src/ep2r2.js shots at 78.5 and 79.9). Owner: "she should take the bars like a real human, dont make that again".
+    RULE: whenever someone holds/leans on/pulls something (bars, rails, ropes, railings, wheel, ladder, door, hand of
+    another person), drive the hand with IK onto the object: vesB.set({ ikR: <world point ON the bar, at shoulder width,
+    moving with her as she walks>, ikL: ..., handR: 'grip', handL: 'grip' }) - person.js already supports ikR/ikL + grip.
+    Palm on top of the bar, fingers wrapped under, elbows slightly bent, shoulders over the hands. CHECK: still the first,
+    middle and last frame of every shot where a hand touches something, from the camera AND from the side; no gap, no
+    hand through the object. Same family as #87 (hand floating above the deck) - this is now a hard check before render.
+102. On-screen text going out of the frame (owner 17 Dec: "sometimes its out of the window"): name cards (LOWER) in most
+    scenes are NOT scaled to fit (only captions and title cards are), and the subtitle line never is. Run
+    pipeline/three/check_text_fit.py on every scene before rendering; keep every box inside x 40..1040 and name cards
+    clear of the Shorts buttons on the right (x < ~940 at 60-90 % height).
