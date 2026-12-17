@@ -144,7 +144,8 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   - TikTok: cover can't be changed after posting; only choosable in the TikTok app before posting.
 - OWNER APPROVED (16 Dec, "Set YouTube thumbnails"): set each Week 1 YouTube thumbnail automatically once the Short is live.
   Wired into: Day 1 check task (19:20 UTC tonight) + daily analytics task step 0 (20:43 Brussels). Each set once.
-  Status per day (update when done): D1 failed again 17 Dec (channel not verified) | D2 - (skipped, same block) | D3 - | D4 - | D5 - | D6 - | D7 -
+  Status per day (update when done): D1 + D2 set BY THE OWNER by hand (17 Dec) | D3 - | D4 - | D5 - | D6 - | D7 -
+  Owner verifies the channel at youtube.com/verify on 18 Dec (reminder set 10:00 Brussels). Until then the owner sets thumbnails by hand.
   Blocker to watch: channel must be phone-verified (youtube.com/verify).
 
 ## GROWTH + MONEY PLAN (16 Dec, owner asked)
