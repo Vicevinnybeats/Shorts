@@ -188,3 +188,4 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - Lesson (re-hook cuts): a cut must start inside the real pause before the cut line, not at Whisper's word start: Whisper
   starts can be 0.1-0.2 s late, so the first syllable of the name ("Jim", "Laura", "Ches-") stayed in. Check the voice
   energy around the cut edges (below -45 dB) before rendering.
+- Buffer->YouTube can silently not post (Day 2, 17 Dec) while IG/TikTok work. Always verify YouTube with forMine search ~10 min after post time.

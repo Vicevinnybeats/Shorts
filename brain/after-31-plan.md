@@ -299,3 +299,4 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 
 - 17 Dec 19:10 UTC: Day 2 live on Instagram + TikTok (owner saw it). NOT on YouTube: forMine search (incl. private/processing) shows only Day 1. Buffer YouTube post for Day 2 seems stuck/failed. Owner to check Buffer YouTube channel for the error; re-queue only after owner OK (avoid duplicate).
 - 19:11 UTC: owner OK -> Day 2 re-queued on YouTube only for 19:15 UTC (Buffer 6b2433f718ee77a8de019a83). Old stuck YouTube post still in queue (count 3): owner must delete it to avoid a duplicate.
+- 19:15:50 UTC: Day 2 LIVE on YouTube: https://youtube.com/shorts/h3127B4Ri-M (public, processed, HD, 1:44). Lesson: check YouTube ~10 min after each 19:00 post; if missing, re-queue YouTube only (Drive link + same texts) after owner OK, and have owner delete the stuck post in Buffer.
