@@ -28,3 +28,5 @@
 - YouTube Analytics API: still 0 rows for 15-17 Dec, even for Day 1 at +48 h. New channel: expect up to 72 h lag.
   Retention per second (the most useful number) is not available yet; re-check in the 18 Dec 22:15 UTC analysis.
 - TikTok / Instagram Day 2: asked the owner for insight screenshots.
+- 17 Dec ~19:46 UTC: first real viewer comment on Day 2 (Vesna), @tjms721: "Definitely a miracle... it wasn't her time. The Lord saves!!!"
+  Owner replies by hand. Signal: the "miracle / wasn't her time" angle makes people comment; end-card question can lean on it.
