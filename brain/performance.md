@@ -30,3 +30,13 @@
 - TikTok / Instagram Day 2: asked the owner for insight screenshots.
 - 17 Dec ~19:46 UTC: first real viewer comment on Day 2 (Vesna), @tjms721: "Definitely a miracle... it wasn't her time. The Lord saves!!!"
   Owner replies by hand. Signal: the "miracle / wasn't her time" angle makes people comment; end-card question can lean on it.
+
+## Day 2 (Vesna) at +1 h, owner screenshots 17 Dec 20:00 UTC
+- TikTok: 0 counted views (counter lags), ~3 plays, total play 16 s, average watch 5.5 s (5 %), full 0 %,
+  "most viewers stopped at 0:02". Tiny sample.
+- Instagram Reel: retention 100 % -> ~50 % by ~5 s -> ~20 % by ~10 s -> ~12 % flat until 1:43 (those who pass ~15 s stay
+  to the end). Sources: Reels tab 82.5 %, Explore 13.8 %, Profile 3.7 %.
+- Mapped to the script: 0-1.1 "She fell ten kilometres" (pale sky, tumbling plane parts, NO person, no card on frame 0),
+  then 1.4 s silence, "No parachute", 1.3 s silence, "And she lived" (first face at ~5 s), 1.3 s silence,
+  "wasn't even supposed to be on that plane", 1.5 s silence, airline mix-up at 9-12 s.
+  -> the drop happens exactly in the slow, gap-filled hook. Once the story question is set (mix-up, ~12 s), people stay.
