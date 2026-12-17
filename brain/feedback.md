@@ -202,3 +202,10 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - Rule: in every daily check, log views + likes at a fixed age (+30 min, +3 h, +48 h) so episodes compare fairly;
   judge the hook by the +3 h like rate until retention data shows up.
 - Next video change (Day 3 v3, already in render): every person moves, hands grip with IK, all text fits in frame.
+
+## 17 Dec: auto-reply to YouTube comments (owner asked)
+- Owner: "auto comment on what people say with short answers that are natural and no emojis between phrases and no periods".
+- Scheduled task trig_01HKVKr3eNYnZCSoVmpL7dF7, every 2 h (:01), replies via Zapier YouTube comments.insert (parentId).
+- Rules: 4-16 words, no periods, no emoji mid-sentence (max one at the end, usually none), commenter's language,
+  only true facts, never twice per thread, skip spam/hate/politics/criticism (flag criticism to owner).
+- Instagram + TikTok comments: no API route here (Buffer/Zapier can't reply) -> owner replies there by hand.
