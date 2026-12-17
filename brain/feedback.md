@@ -212,9 +212,11 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 
 ## Lesson 3 (17 Dec, Day 2 IG/TikTok retention): the hook is too slow, with dead air and no face at frame 0
 - IG: half the viewers gone by 5 s, 80 % by 10 s; then the curve is flat to the end (the body works, the first 10 s don't).
-- Day 2 hook = 4 short lines with ~1.3-1.5 s silence after each; first person on screen only at ~5 s; frame 0 is a pale sky.
+- Day 2 hook = 4 short lines with 0.6-1.1 s silence after each (word end -> next start); first person on screen only at ~5 s; frame 0 is a pale sky.
 - Rules from now on:
   1. Pauses in the first 10 s max ~0.4 s (cut the silence, keep the music running).
   2. The survivor's face (or the person in danger) on screen at frame 0, plus a card on frame 0, high contrast, not pale.
   3. The story question (the twist) must be said by ~6 s, not ~12 s.
-- Day 3 v3: face at frame 0 already OK, but the hook has the same ~1.1-1.4 s gaps -> tighten them before sending.
+- Day 3 v3 check: face at frame 0 OK, twist ("not the only disaster") said by 5 s OK, gaps 0.5-0.9 s (shorter than Day 2).
+  No shot cut falls inside those gaps, so trimming would make jump cuts -> Day 3 stays; rule 1 is applied at the
+  voice step from Day 4 on (tighter pauses in the TTS/word timing before rendering).

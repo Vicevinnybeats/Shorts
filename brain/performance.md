@@ -37,6 +37,6 @@
 - Instagram Reel: retention 100 % -> ~50 % by ~5 s -> ~20 % by ~10 s -> ~12 % flat until 1:43 (those who pass ~15 s stay
   to the end). Sources: Reels tab 82.5 %, Explore 13.8 %, Profile 3.7 %.
 - Mapped to the script: 0-1.1 "She fell ten kilometres" (pale sky, tumbling plane parts, NO person, no card on frame 0),
-  then 1.4 s silence, "No parachute", 1.3 s silence, "And she lived" (first face at ~5 s), 1.3 s silence,
-  "wasn't even supposed to be on that plane", 1.5 s silence, airline mix-up at 9-12 s.
+  then 0.7 s silence, "No parachute", 0.6 s silence, "And she lived" (first face at ~5 s), 0.9 s silence,
+  "wasn't even supposed to be on that plane", 1.1 s silence, airline mix-up at 9-12 s (gaps = word end to next start).
   -> the drop happens exactly in the slow, gap-filled hook. Once the story question is set (mix-up, ~12 s), people stay.
