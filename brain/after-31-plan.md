@@ -275,3 +275,12 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   vignette 0.84, rim 0.34, gloss 0.16, shadows lifted 14% to warm white, key x1.04. Apply to every remake from now on.
 - "Higher quality objects" (more detailed models) = bigger job, planned from Day 4 on, not done for Day 2.
 - Timing truth: a re-hook remake takes ~1-1.5 h (render ~25-30 min), not 3 h. Don't overestimate again.
+- 17 Dec 18:06 UTC: Day 2 v2 DONE. build/share/luck-02-day2-v2.mp4 (master 211 MB) + -post.mp4 (93.8 MB, 7.2 Mbps, 103.7 s, -14.1 LUFS).
+  Drive (main folder): 1Elpv3GNCe_DhDo_IZewNmUI0JHJYrhim "2 - She Fell 10 km Without a Parachute (v2).mp4" (staging trashed).
+  Buffer queued 17 Dec 19:00 UTC: YouTube 6b24248d82997ce3250be67b, Instagram 6b24249a6e6a83cc8007f492, TikTok 6b2424a61bf16ff0290446d4.
+  buffer_count 1 on each channel: owner DELETED EVERY scheduled post (Days 2-7 old versions) to avoid confusion.
+  => NEW RULE (owner 17 Dec: "upload day 2 for today and remake all the videos from day 3 to 31"): remake each day
+  (4-step scorecard + look v2), check, Drive, then queue directly at 19:00 UTC on its day. No old posts left to delete.
+  Day 3 posts 18 Dec: if the v2 remake isn't ready, the Day 3 re-hook v1 on Drive (1nSk91ch9nlJTRDjEbs_E5nVdlcveeWMM) is the backup.
+- Disk: ran out of space at the posting-copy encode; deleted build/three/ep2rx + ep3rx (old frames, videos on Drive).
+  Delete each day's frame folder once its video is on Drive.
