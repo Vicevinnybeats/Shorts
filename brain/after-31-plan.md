@@ -296,3 +296,5 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - At 19:04 UTC the YouTube queue still held 2 posts (Day 2 + Day 3) while Instagram/TikTok held 1: Day 2 YouTube was
   probably still publishing. Check at the 20:43 analytics run that Day 2 is live on YouTube.
 - Owner 17 Dec: stop after Day 10. Days 4-10 remakes are built; each renders in turn and is queued for its own day (19-25 Dec).
+
+- 17 Dec 19:10 UTC: Day 2 live on Instagram + TikTok (owner saw it). NOT on YouTube: forMine search (incl. private/processing) shows only Day 1. Buffer YouTube post for Day 2 seems stuck/failed. Owner to check Buffer YouTube channel for the error; re-queue only after owner OK (avoid duplicate).
