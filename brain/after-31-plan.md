@@ -314,3 +314,4 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   Day N+1 is only built after Day N's 3 h data is read and its lesson is written down. Never batch-queue again.
 - Schedule shift: Day 4 now posts no earlier than 19 Dec 19:00 UTC (if the analysis + fixes are done in time), else 20 Dec.
 - Every post: verify YouTube ~10 min after 19:00 UTC (forMine search). If missing: tell owner, re-queue YouTube only after OK.
+- Scheduled: daily task trig_01DAKCNa7MD8BfxuNWAu6srm rewritten for the new rule (YouTube live check, lesson/day, one day ahead max); one-shot trig_014xaMSykGeucGZGrC24sQpU at 18 Dec 22:15 UTC = Days 1-3 analysis + Day 4 improve.
