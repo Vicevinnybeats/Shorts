@@ -284,3 +284,9 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   Day 3 posts 18 Dec: if the v2 remake isn't ready, the Day 3 re-hook v1 on Drive (1nSk91ch9nlJTRDjEbs_E5nVdlcveeWMM) is the backup.
 - Disk: ran out of space at the posting-copy encode; deleted build/three/ep2rx + ep3rx (old frames, videos on Drive).
   Delete each day's frame folder once its video is on Drive.
+
+## Remake progress (17 Dec, evening)
+- Day 3 v2: rendering (ep3r2), queue 18 Dec 19:00 UTC once checked.
+- Day 4 remake (ep4r): code + voice + sound + stills done, renders after Day 3. Queue 19 Dec.
+- Day 5 remake (ep5r): cut "Harrison Okene. A cook on a tugboat, off the coast of Nigeria." (name card moved onto the bathroom shot, place kept in its subtitle); inserts B "And nobody up there knows he's alive." (empty night sea) and D "But just bringing him up could kill him." (from the wreck up the line to the light). New duration 96.49 s. Stills checked. Queue 20 Dec.
+- Tooling: pipeline/three/split_inserts.py now cuts a re-hook voice run into insert clips (was done by hand). gemini_tts.py now retries when Gemini answers with no audio (happened twice on Day 5; a simpler voice style + retry fixed it).

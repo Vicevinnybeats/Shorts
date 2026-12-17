@@ -14,3 +14,6 @@ Sources: ABC News, PBS NewsHour, Fox News, Gulf News, Explorersweb, All That's I
 - Brought up with a diving helmet; about 60 hours (2.5 days) in a decompression chamber after.
 - 2015: became a certified commercial diver.
 - Left out: the Coca-Cola bottle detail (conflicting reports), exact cabin name.
+- Re-hook facts (17 Dec): divers came to recover bodies, so nobody up there knew he was alive (ABC/Today/Gizmodo);
+  surfacing straight away would likely have killed him, hence the decompression chamber (Washington Times AP, Today,
+  National Geographic science piece).
