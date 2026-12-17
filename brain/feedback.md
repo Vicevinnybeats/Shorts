@@ -179,3 +179,6 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - Day 1 TikTok average watch 12.2 s; that second is "August 1945. Tsutomu Yamaguchi, 29. He designs ships in Nagasaki."
 - Rule for every remake: no date/name/age/job line before the first re-hook; put a fresh open question (true) by ~8-10 s.
   Days 2 and 3 remakes already cut their setup line; keep doing it, and check the 8-12 s window first in every script.
+- 17 Dec owner: "add lighting and good colors and lighter spots and higher quality in objects from day 2" -> look v2 knobs
+  (brighter, richer colour, soft highlight spots, stronger rim) on every remake; model detail upgrade from Day 4.
+- 17 Dec owner: a Short remake never took 3 h -> estimate from the render log (Day 3 remake: ~35 min script-to-file).

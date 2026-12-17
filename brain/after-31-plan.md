@@ -263,3 +263,15 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - 17 Dec (owner): "Wait for the next videos after 8pm today when its posted to analyze again the videos and see whats wrong
   or where they stop scroll again" -> 20:43 daily run (Day 1 at 24 h + retention) and an extra one-shot check at 23:07
   Brussels (Day 2 at 3 h: YouTube stats, retention if available, ask owner for TikTok/IG screenshots, compare Day 1 vs Day 2).
+
+## DAY 2 v2 (17 Dec, owner: remake with the 4 steps + better lighting/colours/light spots, post today 20:00)
+- Scorecard fixes: cut "January 1972. Vesna Vulovic, 22. A flight attendant from Belgrade. She dreams of seeing the world."
+  (name card moved onto the mix-up line; "26 JAN 1972" card keeps the year), cut "Copenhagen / thrilled / never seen Denmark".
+- New head-fake insert C after "Pinned inside by a food cart.": "It sounds like a trap. But investigators think that cart is
+  what saved her." (Guinness news 2022 + Wikipedia: investigators credited the trolley). Voice run voice-luck-02-rehook2.
+  Shot: top view, she is wedged by the cart (front/side views were blocked by the cart; camera max 1.45 m above face = no ceiling).
+- edl2.json (episodes/luck-02-full), ep2r2.js, sfx_real_ep2r2.py, build/three/ep2r2. New length 103.7 s (was 110.4).
+- LOOK v2 knobs (toon.js uRimAmt/uGloss, post.js uExpo/uSat/uVig; defaults = old look): Day 2 uses expo 1.07, sat 1.15,
+  vignette 0.84, rim 0.34, gloss 0.16, shadows lifted 14% to warm white, key x1.04. Apply to every remake from now on.
+- "Higher quality objects" (more detailed models) = bigger job, planned from Day 4 on, not done for Day 2.
+- Timing truth: a re-hook remake takes ~1-1.5 h (render ~25-30 min), not 3 h. Don't overestimate again.
