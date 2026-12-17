@@ -21,3 +21,10 @@
   (total play time 2:01, average watch time 12.2 s of 94 s = 13 %, watched full 0 %, 0 likes/follows). The view counter lags.
   12 s = the end of the flat setup line "August 1945. Tsutomu Yamaguchi, 29. He designs ships in Nagasaki." -> viewers
   leave right at the setup, exactly the weak spot from the story-loop check.
+
+## 17 Dec 19:46 UTC daily check
+- Day 1 mOYTwTCtKaM (+48 h 45 min): 896 views, 24 likes (2.7 %), 1 comment (ours). No custom thumbnail.
+- Day 2 h3127B4Ri-M (re-queued, live since ~19:15 UTC, +31 min): 91 views, 13 likes (14 %), 1 comment. Public, HD, 1:44.
+- YouTube Analytics API: still 0 rows for 15-17 Dec, even for Day 1 at +48 h. New channel: expect up to 72 h lag.
+  Retention per second (the most useful number) is not available yet; re-check in the 18 Dec 22:15 UTC analysis.
+- TikTok / Instagram Day 2: asked the owner for insight screenshots.

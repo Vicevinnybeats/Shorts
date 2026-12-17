@@ -195,3 +195,10 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   the mistakes and what you can improve into mybrain". Loop per day: data (3 h + 24 h) -> lesson -> change list -> apply to
   the next video only -> check -> post -> verify on all 3 -> repeat. Mistakes go in mistakes.md, lessons here,
   numbers in performance.md.
+
+## Lesson 2 (17 Dec daily check): early like rate is the first signal we get, use it until retention arrives
+- Day 2 got 13 likes on 91 views in its first 31 min (14 %); Day 1 sits at 2.7 % after 2 days (11 likes / 295 views at +2 h 45 min = 3.7 %).
+- YouTube Analytics retention still has no rows after 48 h on this new channel, so we can't map drops yet.
+- Rule: in every daily check, log views + likes at a fixed age (+30 min, +3 h, +48 h) so episodes compare fairly;
+  judge the hook by the +3 h like rate until retention data shows up.
+- Next video change (Day 3 v3, already in render): every person moves, hands grip with IK, all text fits in frame.
