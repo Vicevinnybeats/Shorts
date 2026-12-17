@@ -233,3 +233,8 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   Tension drones only as a short layer under danger, never the whole bed.
 ## Day 3 v4 (17 Dec): v3 + hook pauses ramped to <= 0.45 s (edl.py new "ramp" edit: smooth speed-up, no jump cut),
   -1.47 s (83.27 s), + emotional music (spirit -> uplift, +5 dB, -29 LUFS). Sent to owner; NOT queued.
+
+## Lesson 4 (17 Dec, Day 2 vs Day 1 at +3 h): the re-hook remake is clearly better, keep the format
+- Day 2 v2 (setup cut, re-hooks, look v2) at +3 h: 477 views / 7.3 % likes / 5 comments vs Day 1 295 / 3.7 % / 0.
+- The "miracle / wasn't her time" angle pulls comments (and arguments: more comments = more reach, but never take sides).
+- Keep: re-hooks every ~20 s, look v2, a question at the end. Add: lesson 3 (tight hook, face at frame 0).

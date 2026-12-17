@@ -40,3 +40,11 @@
   then 0.7 s silence, "No parachute", 0.6 s silence, "And she lived" (first face at ~5 s), 0.9 s silence,
   "wasn't even supposed to be on that plane", 1.1 s silence, airline mix-up at 9-12 s (gaps = word end to next start).
   -> the drop happens exactly in the slow, gap-filled hook. Once the story question is set (mix-up, ~12 s), people stay.
+
+## 17 Dec 22:12 UTC: Day 2 three-hour check
+- Day 2 h3127B4Ri-M (+2 h 57 min since the 19:15 re-queue): 477 views, 35 likes (7.3 %), 5 comments.
+- Day 1 at the same age (+2 h 45 min): 295 views, 11 likes (3.7 %). Day 2 = +62 % views, 2x like rate, 5x comments.
+- Day 1 now (+51 h): 911 views, 26 likes (2.9 %). Retention rows still empty for both (Analytics lag > 48 h).
+- Comment run 22:01: no new top-level comments to answer. A religion argument started under @tjms721's comment
+  ("The Lord isn't real", "So your god was happy for the other 27 to die?"); owner replied once by hand. Auto-replies stay
+  out of religion debates (rule 3: politics/religion arguments skipped).
