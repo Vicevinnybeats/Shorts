@@ -290,3 +290,9 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - Day 4 remake (ep4r): code + voice + sound + stills done, renders after Day 3. Queue 19 Dec.
 - Day 5 remake (ep5r): cut "Harrison Okene. A cook on a tugboat, off the coast of Nigeria." (name card moved onto the bathroom shot, place kept in its subtitle); inserts B "And nobody up there knows he's alive." (empty night sea) and D "But just bringing him up could kill him." (from the wreck up the line to the light). New duration 96.49 s. Stills checked. Queue 20 Dec.
 - Tooling: pipeline/three/split_inserts.py now cuts a re-hook voice run into insert clips (was done by hand). gemini_tts.py now retries when Gemini answers with no audio (happened twice on Day 5; a simpler voice style + retry fixed it).
+- DAY 3 v2 DONE (17 Dec 19:04 UTC): 2542 frames, QA sheet clean, 84.7 s. Drive main 1bZsBo0X6L5605yoZMTsDYyB3uFFNpV5q
+  (anyone with link; staging 1OFk4lBx0274XCODA8bcL9oAQsXVy6PNp trashed). Queued 18 Dec 19:00 UTC: YouTube 6b24323515a7a15c5c0e922a,
+  Instagram 6b24323f6318798eea0e7ba9, TikTok 6b24324be7f42b9e3700f339. Frames deleted.
+- At 19:04 UTC the YouTube queue still held 2 posts (Day 2 + Day 3) while Instagram/TikTok held 1: Day 2 YouTube was
+  probably still publishing. Check at the 20:43 analytics run that Day 2 is live on YouTube.
+- Owner 17 Dec: stop after Day 10. Days 4-10 remakes are built; each renders in turn and is queued for its own day (19-25 Dec).
