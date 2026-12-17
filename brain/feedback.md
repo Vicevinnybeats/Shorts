@@ -183,7 +183,7 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   (brighter, richer colour, soft highlight spots, stronger rim) on every remake; model detail upgrade from Day 4.
 - 17 Dec owner: a Short remake never took 3 h -> estimate from the render log (Day 3 remake: ~35 min script-to-file).
 
-## 17 Dec: stop after Day 10 (owner)
+## 17 Dec: stop after Day 10 (owner) (UPDATED 17 Dec: now stop after Day 3)
 - Owner: "stop after 10". Remake + queue Days 3-10 only. Don't start Day 11+ until the owner says so.
 - Lesson (re-hook cuts): a cut must start inside the real pause before the cut line, not at Whisper's word start: Whisper
   starts can be 0.1-0.2 s late, so the first syllable of the name ("Jim", "Laura", "Ches-") stayed in. Check the voice
