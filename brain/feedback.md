@@ -229,7 +229,7 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   but nothing goes to Buffer/Drive until the owner says OK.
 - "use emotional tracks in the background not too loud to keep people engaging too from the github repos":
   music = emotional pieces (Openverse CC0 via WordPress/openverse: 'spirit', 'uplift', 'piano' in music_plan.Q),
-  bed about -29/-28 LUFS (13-14 dB under the voice at -15; was -33 = too quiet on phones), one swell at the payoff.
+  bed about -26 LUFS (11 dB under the voice at -15; -33 and -29 were both too quiet, owner 18 Dec), one swell at the payoff.
   Tension drones only as a short layer under danger, never the whole bed.
 ## Day 3 v4 (17 Dec): v3 + hook pauses ramped to <= 0.45 s (edl.py new "ramp" edit: smooth speed-up, no jump cut),
   -1.47 s (83.27 s), + emotional music (spirit -> uplift, +5 dB, -29 LUFS). Sent to owner; NOT queued.

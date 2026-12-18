@@ -250,3 +250,16 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
     fit for captions. pipeline/three/check_text_fit.py now finds this; Days 3-10 scenes pass. Run it on every scene.
 105. Owner wants to SEE each video before it is queued ("Make from now day by day from day 3 so i can correct on time").
     Send the finished posting file to the owner first, queue only after their OK.
+
+## 106. Main character placed on a boat seat that an extra already uses (Day 3 v4, owner 18 Dec "bugs with the boats")
+- inBoat(vioN, b, 2, 1) put Violet exactly on extra #1 of sea.boats[0] (extras sit at x = +-beam*0.22, seats 1-3): two bodies inside each other.
+- Fix: clearAround(b, person, r) hides extras within r (and on her side for the jump), restored + rotation reset in renderAt.
+- Rule: every time a main person goes into a boat/bench/row with extras, render a TOP-DOWN debug still once and check overlaps.
+
+## 107. Jump/dive offsets in WORLD space on a rotated boat (Day 3 v4, owner: "when she jumps off it's also bugging")
+- She started on the far side (local -x) and flew by a world offset (-2.4, -1.4) straight through the hull, then lay on the rail.
+- Fix: whole move in boat-local space: seat -> stand on the near gunwale -> arc out over the side -> under the surface; forward dive
+  pitch is POSITIVE rx with place() (negative = falls backward). Check 4 stills across the move before rendering.
+
+## 108. Music bed still too quiet (owner 18 Dec "music can be a bit louder")
+- v4 at -29 LUFS (14 dB under the voice) was still too soft on a phone. Now -26 LUFS (11 dB under). Keep 10-12 dB under the voice.
