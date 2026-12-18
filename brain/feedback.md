@@ -247,3 +247,10 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - Day 2: 870 views by +5.5 h, 1128 by +24.5 h (77 % in the first 5.5 h). Day 1: +55 views on its third day.
 - So the post must be live ON TIME and the first hours decide the video: check at 19:10 UTC every day that the post is
   live, and fix it right away (a late post loses the evening window).
+
+## Owner 18 Dec ~22:15 UTC: "Can you use this for the next days stories" (after hearing the LF1 Joe Simpson voice)
+- Rule from Day 4 on: same voice approach as the long-form. Fenrir, emotional storyteller, "lively but never rushed:
+  about 2.6 words per second ... a real dramatic pause before each twist" (Shorts stay a bit brisker than LF1's 2.3).
+- Every voice run: pause_cap 0.7 s for Shorts (0.9 for long-form), then voice_qa.txt in the release: dropped/changed
+  words, wpm (140-165 right, 175+ rushed), long silences. Read it before rendering; fix captions to what was said.
+- Day 4 was rendered with the old brisk voice (build/share/luck-04-day4-v2.mp4): re-voice it with the new style first.
