@@ -286,3 +286,4 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 - Helmets/hats built as near-half spheres cover the eyes at the head's scale. Keep the shell above the brow and tilt it back.
 - Close-ups of gloved hands look wrong in this style (glove + bare fingers). Use medium shots for hand actions.
 - Long-form timing: never key shots on a fraction of a script line; key on the exact sentence.
+- Headwear in person-based rigs: attach at the head CENTRE (head pivot + 0.17), not the neck/head pivot. Checked by a contact sheet, never by guessing offsets.
