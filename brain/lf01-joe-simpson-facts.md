@@ -74,3 +74,4 @@ storm descent, ice cliff, crevasse inside (blue light), glacier + moraine at nig
   'moon' light; several faces hidden behind the other climber's head -> side/over-shoulder angles; shots keyed on a
   fraction of a line now key on their own sentence (He hops / He falls / He gets up again / Simon knows it / 30 MIN / 1 HOUR).
 - Review round 2 (18 Dec): helmets were anchored at the neck pivot (0.17 below the head centre), so they sat on the face. Fixed by anchoring headwear at the head centre (y 0.17). Faces now read in every close-up. Moraine night shots use the 'moon' light.
+- Review round 3 (18 Dec): seat shots frame Simon face+waist (seatCam), wall shots frame one climber each, crawling Joe filmed from low in front (camera below face height), summit two-shot from the side (camFace side -2.3), Simon kneels 0.35 m further from Joe. Owner got all 8 sheets.

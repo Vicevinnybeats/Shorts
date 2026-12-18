@@ -287,3 +287,4 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 - Close-ups of gloved hands look wrong in this style (glove + bare fingers). Use medium shots for hand actions.
 - Long-form timing: never key shots on a fraction of a script line; key on the exact sentence.
 - Headwear in person-based rigs: attach at the head CENTRE (head pivot + 0.17), not the neck/head pivot. Checked by a contact sheet, never by guessing offsets.
+- Two-shot of a sitting + kneeling pair: the faces are almost on one vertical line, so a 'perpendicular to the faces' camera is unreliable. Use the sitting person's side (camFace side offset) and check both sides with a 1-frame test (--times).
