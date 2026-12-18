@@ -235,3 +235,9 @@ hidden detail to rewatch for; pinned comment with two sides; optional Part 2 tea
 - Start with a hook line (the whole story in one shocking sentence) + the most striking image.
 - Loop ending: the last line runs straight into the first line, and the last shot repeats the first shot's framing.
 - Question at the end for comments, also shown as a big card (shots.json "cards").
+
+## NARRATOR (owner 18 Dec: "Use voice 4 ... also for the long form all the other videos too")
+- Voice for EVERY video (Shorts Day 3 on + all long-form): Gemini TTS **Fenrir** with the emotional storyteller style
+  (template: LittleEpicShorts episodes/luck-03-v6c/shots.json; Days 4-31 shots.json already switched; voice.yml default Fenrir).
+- Style = feelings per story beat + "vary pace and pitch, never monotone" + brisk ~2.8 w/s, short breaths. Never "calm/steady".
+- After TTS: revoice.py prep (hook pauses <= 0.4 s, rest <= 0.7 s). Rasalgethi / Algieba are retired for this channel.

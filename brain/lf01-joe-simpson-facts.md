@@ -52,5 +52,5 @@ results that quote those pages. Each line lists its sources. Re-check anything m
    clothes at camp. Re-hook: "And they're packing to leave."
 7. The last night (-10:40): Joe shouting in the dark; they find him. Ending: six operations, he climbed again, he defends Simon.
    Outro: "Would you have cut the rope?"
-Characters: Joe, Simon, Richard (all adults, plain climbing clothes, no logos). Sets: base camp tent, west face, summit ridge,
+Narrator: Fenrir, emotional style (owner 18 Dec). Characters: Joe, Simon, Richard (all adults, plain climbing clothes, no logos). Sets: base camp tent, west face, summit ridge,
 storm descent, ice cliff, crevasse inside (blue light), glacier + moraine at night/day, base camp night.
