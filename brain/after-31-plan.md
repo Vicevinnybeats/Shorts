@@ -335,3 +335,7 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   Unused candidates (facts still need 2+ sources each): Joe Simpson (Siula Grande 1985), Douglas Mawson (Antarctica 1912-13),
   Louis Zamperini (47 days on a raft, then POW camp), Ada Blackjack (Wrangel Island 1921-23), Yossi Ghinsberg (Bolivian jungle
   1981), Mauro Prosperi (lost in the Sahara 1994), Lincoln Hall (Everest 2006). Waiting for the owner's pick.
+- 18 Dec 17:03 UTC: owner "push day 3 to buffer" (v6 = voice 4 Fenrir, emotional) -> Drive main folder
+  "3 - She Survived the Titanic AND Its Sister Ships (v6).mp4" id 1dBJXajBysazpzWHhwGwidVhGkbEXwKXf (74.6 MB, shared by link,
+  staging 15VCDl6u... trashed). Buffer 18 Dec 19:00 UTC: YouTube 6b25677bb4c14fc2520f30f8, Instagram 6b256787e39d08e4d800b175,
+  TikTok 6b2567913cdcb2c765041ef8; buffer_count 1 each (owner had removed the v5 posts). 82.25 s, -14.1 LUFS, 0 still shots, text OK.

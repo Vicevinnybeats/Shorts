@@ -1017,3 +1017,5 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - 18 Dec: Day 3 v5 (ep3r4, edl3, 83.26 s, 2498 frames): boat seating fix (clearAround), boat-local jump with a forward dive, music -26 LUFS
   (db +8), all lifeboats move along their own axis. Checks: 0 still shots, text OK, mix -14.2 LUFS. File build/share/luck-03-day3-v5-post.mp4
   (75.6 MB), sent to the owner; NOT in Buffer until the owner's OK. Frames deleted.
+- 18 Dec: Day 3 v6 (ep3r6 = ep3r4 scene + revoice time map, voice Fenrir emotional, pauses tightened): 82.25 s, 2468 frames,
+  -14.1 LUFS, 0 still shots, text OK, contact sheet: every card matches its caption. Queued in Buffer for 18 Dec 19:00 UTC. Frames deleted.
