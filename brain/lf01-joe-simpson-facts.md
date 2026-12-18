@@ -94,3 +94,15 @@ Shots: 14 new (159 total) + '20 MIN' card. Props: snow cave with growing hole, b
 glacier footprints that sink when it snows (GU.snowed). Framing lessons: close-ups from above hide the face under the
 helmet -> camera at or below eye level (up -0.3) and further back (d 1.6); a watch needs the forearm across the chest
 (IK reach), not the hand raised to the face (reads as a phone call); a "digging" action needs the thing being dug in frame.
+
+## Round 2 of true moments (18 Dec ~22:00 UTC): real voice v53 was 9:26 (< 10 min), so 7 more lines (1563 words)
+- Tibia driven up into the knee joint: Wikipedia (book), h2g2, Red Bull interview. Script: "The bone below his knee has been
+  driven up into the joint." (no gore on screen: hands on the knee, face).
+- Tried to climb the hanging rope with Prusik loops; frozen fingers, dropped one loop: Wikipedia (book), h2g2.
+- Lost about a third of his body weight: Sports Illustrated 2004 + search summaries (Red Bull / NPR context).
+- Mule for two days, then a pickup truck, hospital on the fourth day (Simpson's own account): SI vault + supersummary.
+- Doctors said he would never climb again: Wikipedia (Joe Simpson), Red Bull, supersummary. (Surgery count varies 5-6.)
+- Book won the Boardman Tasker Prize (1988 or 1989 - year differs, so no year on screen): Wikipedia + BFI note.
+- Film won the BAFTA Alexander Korda Award for Best British Film (2004 ceremony): Wikipedia film + bafta.org.
+- 2002 both returned to Siula Grande for the film; Joe found it emotionally hard: Wikipedia film + SI vault.
+Voice: chunk 3 reused from run 53 (resume), chunks 1, 2, 4 regenerated in run 54.
