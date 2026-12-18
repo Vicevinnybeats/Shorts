@@ -61,3 +61,15 @@ storm descent, ice cliff, crevasse inside (blue light), glacier + moraine at nig
 - Scorecard: stakes + clock (back in 5 days / they're packing up) strong; question strong; head fake (go DOWN to get out) strong;
   open-next-question after each answer strong. Working title "His Partner Cut the Rope... and He Survived Anyway".
 - WAITING for the owner's OK on the script before the voice step.
+
+## Scene build (18 Dec, phase 2 — voice comes 19 Dec ~08:10 UTC)
+- Code: LittleEpicShorts pipeline/three/src/lf01.js (cast, 145 shots, cards, lower thirds) + sets_lf01.js (camp, west face,
+  summit ridge, descent slope + ice cliff, crevasse, glacier, moraine, study). 16:9 1920x1080, luck_base WIDE mode.
+- Timing is voice-independent: every shot keys on an exact sentence of script.txt (word-sequence match, 'text@2' = 2nd time),
+  so the real words.json drops straight in. Test render used words_est.json (estimated, 9.2 min).
+- record.mjs --shots 0.5 renders one still per shot (contact-sheet QA, ~6 min for 145 stills).
+- Review round 1 fixes: helmets/beanie sat over the eyes (shallower shell, tilted back); hand close-ups looked odd
+  (glove + bare fingers) -> medium shots; summit fall landed inside the east cornices -> west side; descent rocks blocked
+  the cold-open cameras -> rocks only at |x|>16; Siula rock cones read as dark smoke -> off; moraine night too dark ->
+  'moon' light; several faces hidden behind the other climber's head -> side/over-shoulder angles; shots keyed on a
+  fraction of a line now key on their own sentence (He hops / He falls / He gets up again / Simon knows it / 30 MIN / 1 HOUR).

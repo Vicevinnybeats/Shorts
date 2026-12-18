@@ -279,3 +279,10 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 - Make 2-3 takes (different voices) in one go, tighten pauses with pipeline/three/revoice.py prep (hook <= 0.4 s, rest <= 0.7 s)
   and send the owner a short A/B clip. A finished video can be re-voiced WITHOUT re-cutting: revoice.py map writes a time
   map from the old to the new word list (scene ep3r6.js + sound sfx_real_ep3r6.py use it).
+
+## LF1 scene build (18 Dec)
+- A camera placed "in front of" a face in a two-person shot often sits right behind the other person's head. For two-shots
+  put the camera off the line between the two faces (side or 3/4), never on it.
+- Helmets/hats built as near-half spheres cover the eyes at the head's scale. Keep the shell above the brow and tilt it back.
+- Close-ups of gloved hands look wrong in this style (glove + bare fingers). Use medium shots for hand actions.
+- Long-form timing: never key shots on a fraction of a script line; key on the exact sentence.
