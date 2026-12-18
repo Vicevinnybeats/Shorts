@@ -270,3 +270,12 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 - Fix: move every boat along its own axis: pos += (sin ry, cos ry) * dist (or set ry from the direction it travels).
   Rowed boats go bow-first; a boat being pulled can drift stern-first. Check: any shot where a boat or ship moves, compare
   the move direction with the heading before rendering.
+
+## 110. Narration too dry (owner 18 Dec: "remake day 3 with a voice that has more life and more emotion because it's dry")
+- The Gemini style prompt asked for a "calm, slightly rough storyteller ... steady, brisk pace". Calm = flat.
+- Fix (every video from now on): emotional storyteller style prompt that names the feeling per story beat (wonder, rising
+  tension, hushed shock, relief, warm admiration), "vary pace and pitch like a real person telling a friend, never monotone",
+  brisk ~2.8 words/s, short breaths, quick beat before twists. Template: LittleEpicShorts episodes/luck-03-v6a/shots.json.
+- Make 2-3 takes (different voices) in one go, tighten pauses with pipeline/three/revoice.py prep (hook <= 0.4 s, rest <= 0.7 s)
+  and send the owner a short A/B clip. A finished video can be re-voiced WITHOUT re-cutting: revoice.py map writes a time
+  map from the old to the new word list (scene ep3r6.js + sound sfx_real_ep3r6.py use it).
