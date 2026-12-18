@@ -52,3 +52,11 @@
 - 18 Dec 00:47 reply in the religion thread (Day 2), owner asked to answer it: "Everyone sees it their own way and that's okay, what matters is she made it and never gave up"
 - 18 Dec 00:46 stats: Day 2 870 views / 49 likes / 8 comments (+5.5 h); Day 1 911 / 26 / 1.
 - 18 Dec 18:13 comment run: nothing new. Note: our 00:47 reply in the religion thread does not show in the API (5 replies listed, ours missing), likely held by YouTube; not reposted.
+
+## 18 Dec 19:44 UTC daily run
+- Day 3 v6 (Buffer, 18 Dec 19:00 UTC) is NOT on YouTube at +44 min (search + uploads playlist: only Day 1 and Day 2).
+  Buffer has no read action in Zapier, so the cause is unknown. Asked the owner.
+- Day 2 h3127B4Ri-M (+24.5 h): 1128 views, 49 likes (4.3 %), 9 comments. 870 of them came in the first 5.5 h.
+- Day 1 mOYTwTCtKaM (+72.5 h): 966 views, 27 likes (2.8 %), 1 comment. +55 views in the last day.
+- YouTube Analytics rows (views/retention) still empty for 15-18 Dec (lag). Retention mapping waits for the next run.
+- Custom thumbnail retry (Day 1) was blocked by the permission check this run; the owner sets thumbnails by hand.

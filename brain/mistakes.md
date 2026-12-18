@@ -289,3 +289,5 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 - Headwear in person-based rigs: attach at the head CENTRE (head pivot + 0.17), not the neck/head pivot. Checked by a contact sheet, never by guessing offsets.
 - Two-shot of a sitting + kneeling pair: the faces are almost on one vertical line, so a 'perpendicular to the faces' camera is unreliable. Use the sitting person's side (camFace side offset) and check both sides with a 1-frame test (--times).
 - A still review only shows the middle frame, so a frozen person passes it. Run the pose check (pipeline/three/pose_sheets.py: start | middle | end per shot) before every full render. LF1 had ~25 near-frozen person shots (seat, hanging, ledge, knot, two-shots). Fixed with a life layer in person.js (breathing + head drift, on by default in luck_base episodes) and a real action per line (strain, swing, climb-and-slip, walk, gesture).
+- Buffer -> YouTube failed or stalled twice (Day 2 needed a re-queue at 19:15; Day 3 v6 missing at 19:44 on 18 Dec). Check
+  that the Short is live at ~19:10 UTC every posting day, not only at the 20:43 Brussels analytics run.

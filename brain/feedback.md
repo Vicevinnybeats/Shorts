@@ -242,3 +242,8 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 ## 18 Dec: owner "make a double look and answer the comments"
 - Auto-replies now also answer replies INSIDE threads (after our last reply), one reply per thread per round, and
   double-check the whole list. Religion arguments: answer neutrally, never take a side, bring it back to the survivor.
+
+## Lesson 5 (18 Dec): a Short gets most of its views in its first ~5 hours
+- Day 2: 870 views by +5.5 h, 1128 by +24.5 h (77 % in the first 5.5 h). Day 1: +55 views on its third day.
+- So the post must be live ON TIME and the first hours decide the video: check at 19:10 UTC every day that the post is
+  live, and fix it right away (a late post loses the evening window).
