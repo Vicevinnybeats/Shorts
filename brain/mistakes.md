@@ -263,3 +263,10 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 
 ## 108. Music bed still too quiet (owner 18 Dec "music can be a bit louder")
 - v4 at -29 LUFS (14 dB under the voice) was still too soft on a phone. Now -26 LUFS (11 dB under). Keep 10-12 dB under the voice.
+
+## 109. Lifeboats slid sideways (owner 18 Dec "the lifeboat was also going sideways somewhere at the end")
+- Three shots (Carpathia rescue, drift toward the propellers, the D re-hook) moved boats in x/z with a fixed heading, so they
+  slid 26-95 degrees off their own length. Boat forward axis is local z: bow = -(sin ry, cos ry), stern = +(sin ry, cos ry).
+- Fix: move every boat along its own axis: pos += (sin ry, cos ry) * dist (or set ry from the direction it travels).
+  Rowed boats go bow-first; a boat being pulled can drift stern-first. Check: any shot where a boat or ship moves, compare
+  the move direction with the heading before rendering.
