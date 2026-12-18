@@ -80,3 +80,17 @@ storm descent, ice cliff, crevasse inside (blue light), glacier + moraine at nig
   jolts in the seat, Joe swings and pulls on the hanging rope, two climb-and-slip attempts on the crevasse wall, knot hands
   work, Simon walks past the crevasse, both wall climbers swing axes, heads drop on "Joe/Simon knows it", Joe gestures while
   talking, Simon sinks on "Back home". Re-checked with a second pose pass.
+
+## True moments added 18 Dec (owner: "add true moments if its under 10 min", estimate was ~9:10)
+Script 1294 -> 1437 words, estimate ~10:13 (words_est.json; the real Gemini voice decides). Each fact in 2+ sources:
+- Simon digs a snow cave that night and waits out the storm alone: Wikipedia (Touching the Void book) + search results.
+- Joe follows Simon's footprints across the crevassed glacier until fresh snow covers them: supersummary + Wikipedia book page.
+- 20-minute goals with his watch (pick a rock, reach it in 20 min, furious if he fails): Red Bull first-person interview,
+  travel site, watch-company blog, supersummary.
+- "The voice" in his head, calm and cold, telling him what to do: supersummary + Wikipedia book page.
+- A pop song he hated stuck in his head, "I'm going to die listening to this": Wikipedia film page, index.hu, Irish Times
+  (Boney M, "Brown Girl in the Ring"; the song is NOT named in the script).
+Shots: 14 new (159 total) + '20 MIN' card. Props: snow cave with growing hole, boulder, wrist watch on Joe's left forearm,
+glacier footprints that sink when it snows (GU.snowed). Framing lessons: close-ups from above hide the face under the
+helmet -> camera at or below eye level (up -0.3) and further back (d 1.6); a watch needs the forearm across the chest
+(IK reach), not the hand raised to the face (reads as a phone call); a "digging" action needs the thing being dug in frame.

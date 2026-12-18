@@ -1019,3 +1019,7 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
   (75.6 MB), sent to the owner; NOT in Buffer until the owner's OK. Frames deleted.
 - 18 Dec: Day 3 v6 (ep3r6 = ep3r4 scene + revoice time map, voice Fenrir emotional, pauses tightened): 82.25 s, 2468 frames,
   -14.1 LUFS, 0 still shots, text OK, contact sheet: every card matches its caption. Queued in Buffer for 18 Dec 19:00 UTC. Frames deleted.
+
+- 18 Dec ~21:00 UTC lf01: added 12 true lines / 14 shots (now 159). Test stills of every new shot (newshots, newshots2/3, ns4):
+  fixed Frozen (helmet hid face), watch (looked like a phone call), rock over-shoulder, boulder blocking Joe, fist pound,
+  pop-song close-up, dig shot (added the snow cave). Code commit 03aa272. Full render waits for the real voice (19 Dec).
