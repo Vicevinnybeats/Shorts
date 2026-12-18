@@ -48,3 +48,4 @@
 - Comment run 22:01: no new top-level comments to answer. A religion argument started under @tjms721's comment
   ("The Lord isn't real", "So your god was happy for the other 27 to die?"); owner replied once by hand. Auto-replies stay
   out of religion debates (rule 3: politics/religion arguments skipped).
+- 18 Dec 00:01 auto-reply (Day 2): "would you go back to the same job?" -> "She actually did go back to the airline, but at a desk job instead of flying" (fact: ep02-vesna-facts.md)
