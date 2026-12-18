@@ -321,3 +321,10 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   from build/three/ep3r2). Render build/three/ep3r3x started 19:55 UTC. After it: encode with ep3r2 audio -> check_motion,
   check_text_fit, QA sheet -> send to owner -> on OK: Drive + queue 18 Dec 19:00 UTC (texts build/three/ep3r2/buffer_texts.json).
 - Day 2 (live) has 12 captions running out of frame (owner: keep it as it is now).
+- 18 Dec 15:15 UTC: owner "Queue day 3 v5 for 19:00" -> Day 3 v5 (boat fixes, jump fix, music -26 LUFS) in Drive main folder:
+  "3 - She Survived the Titanic AND Its Sister Ships (v5).mp4" id 1XLdezkcJ7jEg8HXu_xZ4c1mx005b3V0X (75.6 MB, size matches,
+  shared by link); staging copy 1HJUeLBz... trashed. Buffer 18 Dec 19:00 UTC: YouTube 6b254df938fbc0edd605fa06,
+  Instagram 6b254e076a95a719400efa16, TikTok 6b254e1292dd488de80b4f73. buffer_count 1 on each channel (no old copies left).
+- 18 Dec: owner asked for the long-form 16:9 ideas. Shortlist given: Joe Simpson (Siula Grande), Shackleton/Endurance,
+  Juliane Koepcke, Thai cave rescue, Alvarenga 438 days, Apollo 13, plus a "5 survivors" compilation built from our shorts.
+  Our scenes are code, so 16:9 = new camera framing + re-render, not new art. Waiting for the owner to pick one.
