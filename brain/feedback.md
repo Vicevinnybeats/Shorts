@@ -238,3 +238,7 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - Day 2 v2 (setup cut, re-hooks, look v2) at +3 h: 477 views / 7.3 % likes / 5 comments vs Day 1 295 / 3.7 % / 0.
 - The "miracle / wasn't her time" angle pulls comments (and arguments: more comments = more reach, but never take sides).
 - Keep: re-hooks every ~20 s, look v2, a question at the end. Add: lesson 3 (tight hook, face at frame 0).
+
+## 18 Dec: owner "make a double look and answer the comments"
+- Auto-replies now also answer replies INSIDE threads (after our last reply), one reply per thread per round, and
+  double-check the whole list. Religion arguments: answer neutrally, never take a side, bring it back to the survivor.

@@ -49,3 +49,5 @@
   ("The Lord isn't real", "So your god was happy for the other 27 to die?"); owner replied once by hand. Auto-replies stay
   out of religion debates (rule 3: politics/religion arguments skipped).
 - 18 Dec 00:01 auto-reply (Day 2): "would you go back to the same job?" -> "She actually did go back to the airline, but at a desk job instead of flying" (fact: ep02-vesna-facts.md)
+- 18 Dec 00:47 reply in the religion thread (Day 2), owner asked to answer it: "Everyone sees it their own way and that's okay, what matters is she made it and never gave up"
+- 18 Dec 00:46 stats: Day 2 870 views / 49 likes / 8 comments (+5.5 h); Day 1 911 / 26 / 1.
