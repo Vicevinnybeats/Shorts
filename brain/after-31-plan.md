@@ -342,3 +342,4 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - 18 Dec 19:56 UTC: Day 3 v6 missing on YouTube at 19:44. Owner: "REqueue for all platforms". Re-queued Drive v6
   (1dBJXajBysazpzWHhwGwidVhGkbEXwKXf) for 20:07 UTC, same texts: YouTube 6b258fc72c3e427728014645, Instagram
   6b258fd29acbd4cc3b01d592, TikTok 6b258fde86dfc9780c065798. buffer_count 1 each (the 19:00 posts were no longer queued).
+- 18 Dec 20:07:37 UTC: Day 3 v6 LIVE on YouTube: https://youtube.com/shorts/DG5k1r5Rjxs (public, processed, 1:23). IG/TikTok: owner to confirm.
