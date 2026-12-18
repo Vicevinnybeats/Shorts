@@ -1,0 +1,56 @@
+# Long-form 1: Joe Simpson, Siula Grande, Peru 1985 (16:9, target 10-12 min)
+
+Owner 18 Dec: "Joe Simpson first" (long-form topics = stories NOT used as shorts). Phase 1 = facts + outline, then STOP.
+Research note: Wikipedia / Red Bull / SI / MEF pages are blocked by this session's network; facts below come from web search
+results that quote those pages. Each line lists its sources. Re-check anything marked (1 source) before the script is final.
+
+## Facts (2+ sources unless marked)
+- Joe Simpson (25) and Simon Yates (21), British climbers. Ages: Red Bull interview (1 source; ages fit both birth years on Wikipedia).
+- June 1985: first ascent of the WEST FACE of Siula Grande, Cordillera Huayhuash, Peruvian Andes. Wikipedia (Simpson, book), Red Bull, SI.
+- Height: 6,344 m on most sources; the Mount Everest Foundation expedition report says 6,356 m. -> say "almost 6,400 metres" or "over 6,300 m".
+- A friend who was not a climber, Richard Hawking, waited at base camp; they told him they'd be back within about five days.
+  supersummary + h2g2 + Wikipedia book page (search summary).
+- They reached the summit; clouds/storm came in on the way down (north ridge). Red Bull, Wikipedia.
+- On the descent Joe fell and broke his RIGHT leg. Wikipedia (Simpson), Red Bull, Business Insider, SI.
+- Simon chose to lower him: two 150-ft ropes tied into one 300-ft (about 90 m) rope, Simon sitting in a seat dug in the snow,
+  no fixed anchor; lowering again and again down the mountain. Wikipedia (book), supersummary.
+- In the dark/storm Joe was lowered over an ice cliff (overhang) and left hanging in the air, unable to climb up or signal.
+  Wikipedia (book), Red Bull, IMDb plot.
+- Simon held him for more than an hour (Red Bull) / an hour and a half (Slovak Spectator, Sunday Post). Say "more than an hour".
+- Simon was being pulled off the mountain and cut the rope. Wikipedia (book), Red Bull, Sunday Post, Courier.
+- Joe fell into a deep crevasse and landed on a snow bridge (ledge) inside it. h2g2, supersummary, Wikipedia (book).
+- He could not climb back up (overhanging ice + broken leg), so he lowered himself DEEPER into the crevasse and found a slope
+  of snow leading up to daylight. Wikipedia (book), h2g2, supersummary. About 12 hours in the crevasse (h2g2, 1-2 sources).
+- Next day Simon passed the crevasse, believed Joe dead, and went down alone. Wikipedia (Simpson), Business Insider, SI.
+- Joe crawled and hopped about 5-6 miles (8-10 km) over the glacier and rocks back toward camp, about 3-4 days, no food and
+  almost no water. Wikipedia (book), supersummary, h2g2, Red Bull ("four days"). -> say "for days" / "nearly four days".
+- At base camp Simon (frostbitten) told Richard that Joe was dead; they burned Joe's clothes as a farewell. SI, h2g2.
+- Joe reached camp at night, shouting Simon's name, a few hours before / the night before they planned to leave.
+  Wikipedia (book), supersummary, publisher description, IMDb plot. Joe: "they heard me but thought I was a dog" (Red Bull, 1 source).
+- Afterwards: six operations on his leg (Wikipedia, Red Bull). Joe climbed again. Book "Touching the Void" 1988; film 2003.
+  Simon was criticised for cutting the rope; Joe always defended him, both say it was the right decision. Wikipedia (film), supersummary.
+
+## Careful
+- Book/film are copyrighted: our own words + our own ink pictures; never the film's look, music or title as our title.
+- No gore: the broken leg is shown by the fall + his face + the leg dragging, never the bone.
+- Simon is NOT a villain. The rope cut is the hardest choice of his life; Joe says it saved him too.
+
+## Outline v1 (16:9, ~11 min, every chapter ends on a TRUE re-hook)
+0. Cold open (0:00-0:40): a man sits in the snow in a storm, a rope pulling at his waist, a knife in his hand. "He had two choices:
+   hold on and die with his friend, or cut the rope." Title card. "This is the story of the man on the other end of that rope."
+1. The face nobody had climbed (-1:40): Peru 1985, Joe 25 + Simon 21, the unclimbed west face, Richard waiting at base camp
+   ("back in five days"). They reach the summit. Re-hook: "Getting to the top was the easy part."
+2. The fall (-3:00): clouds on the way down, Joe falls, right leg broken, far from any help. Re-hook: "Simon could leave him...
+   but he doesn't."
+3. The lowering (-4:30): 300 ft of rope, the snow seat, lowering again and again into the storm and the dark.
+   Re-hook: "Then the rope goes tight. And stays tight."
+4. The knife (-5:40): Joe hanging over an ice cliff in the dark; Simon slipping for more than an hour; the cut.
+   Re-hook: "Joe falls into the dark."
+5. The crevasse (-7:00): the snow bridge, can't climb up, chooses to go DOWN; the slope to the light. Re-hook: "He's out...
+   but camp is miles away, and he can't walk."
+6. The crawl (-9:20): days across the glacier and the rocks, no food, almost no water; Simon passes, thinks him dead, burns his
+   clothes at camp. Re-hook: "And they're packing to leave."
+7. The last night (-10:40): Joe shouting in the dark; they find him. Ending: six operations, he climbed again, he defends Simon.
+   Outro: "Would you have cut the rope?"
+Characters: Joe, Simon, Richard (all adults, plain climbing clothes, no logos). Sets: base camp tent, west face, summit ridge,
+storm descent, ice cliff, crevasse inside (blue light), glacier + moraine at night/day, base camp night.
