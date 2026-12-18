@@ -1023,3 +1023,8 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - 18 Dec ~21:00 UTC lf01: added 12 true lines / 14 shots (now 159). Test stills of every new shot (newshots, newshots2/3, ns4):
   fixed Frozen (helmet hid face), watch (looked like a phone call), rock over-shoulder, boulder blocking Joe, fist pound,
   pop-song close-up, dig shot (added the snow cave). Code commit 03aa272. Full render waits for the real voice (19 Dec).
+- 18 Dec ~22:10 UTC lf01 VOICE FINAL: Gemini Fenrir, 4 chunks = release voice-lf01-joe-simpson-56 (chunks 2-3 from run 54,
+  chunks 1 and 4 with the "unhurried 2.3 w/s" style). Raw 11:42 (part 4 had 90 s of silence) -> cap_pauses.py --cap 0.9
+  (121 pauses) -> 10:50 (649.6 s), 131-154 wpm per part. asr.yml diff: no dropped lines; one TTS change ("alone and save
+  himself" for "alone. He could save himself") -> words.json caption patched to "And save himself." Files:
+  build/three/lf01/voice.wav + words.json (1562 words), 169 shots. Next: full render 24 fps, music -26 LUFS, QA, send owner.
