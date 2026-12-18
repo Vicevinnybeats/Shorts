@@ -339,3 +339,6 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   "3 - She Survived the Titanic AND Its Sister Ships (v6).mp4" id 1dBJXajBysazpzWHhwGwidVhGkbEXwKXf (74.6 MB, shared by link,
   staging 15VCDl6u... trashed). Buffer 18 Dec 19:00 UTC: YouTube 6b25677bb4c14fc2520f30f8, Instagram 6b256787e39d08e4d800b175,
   TikTok 6b2567913cdcb2c765041ef8; buffer_count 1 each (owner had removed the v5 posts). 82.25 s, -14.1 LUFS, 0 still shots, text OK.
+- 18 Dec 19:56 UTC: Day 3 v6 missing on YouTube at 19:44. Owner: "REqueue for all platforms". Re-queued Drive v6
+  (1dBJXajBysazpzWHhwGwidVhGkbEXwKXf) for 20:07 UTC, same texts: YouTube 6b258fc72c3e427728014645, Instagram
+  6b258fd29acbd4cc3b01d592, TikTok 6b258fde86dfc9780c065798. buffer_count 1 each (the 19:00 posts were no longer queued).
