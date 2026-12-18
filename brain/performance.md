@@ -61,3 +61,4 @@
 - YouTube Analytics rows (views/retention) still empty for 15-18 Dec (lag). Retention mapping waits for the next run.
 - Custom thumbnail retry (Day 1) was blocked by the permission check this run; the owner sets thumbnails by hand.
 - 18 Dec 20:02 comment run: nothing new (same 3 threads; the 00:47 religion-thread reply is still not visible, not reposted).
+- 18 Dec 21:4x UTC Day 3 (DG5k1r5Rjxs) comment "I think god loves her rip" -> replied "Three disasters and she still lived to 83, what a life" (owner asked; religion-neutral)
