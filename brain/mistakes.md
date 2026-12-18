@@ -304,3 +304,5 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
   Gemini can also hang for 5 min (read timeout): the script now retries timeouts. voice.yml keep=2,3 keeps good parts.
 - 18 Dec: Day 1 opened with 14 s of setup (date, name, age, job) after the hook: weakest part of its retention curve
   (relative 0.54). Never put a CV between the hook and the first action.
+- 18 Dec: three long-form voice runs used the whole free Gemini TTS day, so the Day 4 re-voice had to wait until 08:00
+  UTC. Daily Shorts voice comes FIRST each day; long-form re-voices only after the day's Short is voiced.

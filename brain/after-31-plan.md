@@ -352,3 +352,8 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 3. Keep: hook -> stake line -> action by 12 s; name only on the lower-third card (lesson 6). Question + loop at the end.
 4. Checks: check_text_fit, check_motion, start/mid/end pose sheet, IK hands. Send to owner; queue only after OK,
    19 Dec 19:00 UTC at the earliest. Day 5 waits for Day 4's first 3 h of data.
+- 18 Dec 22:19 UTC: Day 4 v3 voice run 57 failed: Gemini free TTS DAILY quota used up (the lf01 re-voices took it).
+  Resets 08:00 UTC. Follow-up trig_016vkC7dDvQr65oyByiZKWiS at 19 Dec 08:05 UTC: voice -> warp map -> render -> send
+  to owner. Code ready: ep4r2.js + ep4r2_map.js (identity for now, test frames OK) + warp_map.py + sfx_real_ep4r2.py.
+  Deleted the stale 08:10 lf01 voice reminder (trig_01ARAnyojkxTz1H1L2JQeZRt): the lf01 voice is already final.
+- Still asking the owner: IG/TikTok insight screenshots for Days 1-3; lf01 full render go-ahead; Shorts pace 2.6 vs 2.3.
