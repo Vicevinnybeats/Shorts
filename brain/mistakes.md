@@ -297,3 +297,8 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
   keep each under ~4 min of audio), each chunk saved with its request text (chunk_NN.txt), release always uploads them,
   the run stops at once on a PerDay 429, and voice.yml takes `resume=<release tag>` to reuse finished chunks.
   Quota resets at midnight Pacific (08:00 UTC). Count requests per day: Shorts voice runs share the same quota.
+- 18 Dec LF1 voice: a style prompt with "about 2.6 words per second ... never long pauses" made Gemini rush (part 4 at
+  188 wpm, total stuck at 9:28 even after adding 126 words). Nothing was dropped (checked with the new asr.yml
+  transcript diff). Fix: "Unhurried: about 2.3 words per second ... real dramatic pause before each twist" -> part 1
+  went 136 s -> 183 s. Always check words-per-minute per chunk (150 is right, 180+ is rushed) and run asr.yml.
+  Gemini can also hang for 5 min (read timeout): the script now retries timeouts. voice.yml keep=2,3 keeps good parts.
