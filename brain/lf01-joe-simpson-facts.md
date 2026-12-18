@@ -54,3 +54,10 @@ results that quote those pages. Each line lists its sources. Re-check anything m
    Outro: "Would you have cut the rope?"
 Narrator: Fenrir, emotional style (owner 18 Dec). Characters: Joe, Simon, Richard (all adults, plain climbing clothes, no logos). Sets: base camp tent, west face, summit ridge,
 storm descent, ice cliff, crevasse inside (blue light), glacier + moraine at night/day, base camp night.
+
+## Script v1 (18 Dec): LittleEpicShorts episodes/lf01-joe-simpson/script-chapters.md (+ script.txt, shots.json)
+- 1294 words, ~9.7 min, 8 chapters, every chapter ends on a true re-hook. Lines not in 2+ sources were removed
+  (lake, radio/helicopter, footprints, rain, torch, elbows, "doctors weren't sure", small-goals/20 min).
+- Scorecard: stakes + clock (back in 5 days / they're packing up) strong; question strong; head fake (go DOWN to get out) strong;
+  open-next-question after each answer strong. Working title "His Partner Cut the Rope... and He Survived Anyway".
+- WAITING for the owner's OK on the script before the voice step.
