@@ -291,3 +291,9 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 - A still review only shows the middle frame, so a frozen person passes it. Run the pose check (pipeline/three/pose_sheets.py: start | middle | end per shot) before every full render. LF1 had ~25 near-frozen person shots (seat, hanging, ledge, knot, two-shots). Fixed with a life layer in person.js (breathing + head drift, on by default in luck_base episodes) and a real action per line (strain, swing, climb-and-slip, walk, gesture).
 - Buffer -> YouTube failed or stalled twice (Day 2 needed a re-queue at 19:15; Day 3 v6 missing at 19:44 on 18 Dec). Check
   that the Short is live at ~19:10 UTC every posting day, not only at the 20:43 Brussels analytics run.
+
+- 18 Dec: LF1 voice run at 16:50 UTC died on the Gemini free daily quota after 4 of 9 chunks, and the chunks were lost
+  (job killed by its timeout during 429 retries, so no release). Fix: script in 4 big chunks (~270-550 words each,
+  keep each under ~4 min of audio), each chunk saved with its request text (chunk_NN.txt), release always uploads them,
+  the run stops at once on a PerDay 429, and voice.yml takes `resume=<release tag>` to reuse finished chunks.
+  Quota resets at midnight Pacific (08:00 UTC). Count requests per day: Shorts voice runs share the same quota.
