@@ -302,3 +302,5 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
   transcript diff). Fix: "Unhurried: about 2.3 words per second ... real dramatic pause before each twist" -> part 1
   went 136 s -> 183 s. Always check words-per-minute per chunk (150 is right, 180+ is rushed) and run asr.yml.
   Gemini can also hang for 5 min (read timeout): the script now retries timeouts. voice.yml keep=2,3 keeps good parts.
+- 18 Dec: Day 1 opened with 14 s of setup (date, name, age, job) after the hook: weakest part of its retention curve
+  (relative 0.54). Never put a CV between the hook and the first action.

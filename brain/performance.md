@@ -63,3 +63,16 @@
 - 18 Dec 20:02 comment run: nothing new (same 3 threads; the 00:47 religion-thread reply is still not visible, not reposted).
 - 18 Dec 21:4x UTC Day 3 (DG5k1r5Rjxs) comment "I think god loves her rip" -> replied "Three disasters and she still lived to 83, what a life" (owner asked; religion-neutral)
 - 18 Dec 22:10 comment run: nothing new (Day 3 comment already answered 21:35; Day 2 religion-thread reply from 00:47 still not visible, not reposted).
+
+## 18 Dec 22:20 UTC: Days 1-3 analysis (scheduled task)
+- Stats: Day 1 mOYTwTCtKaM 966 views / 27 likes / 1 comment (+75 h, flat). Day 2 h3127B4Ri-M 1128 / 49 / 9 (+27 h, flat
+  since +24.5 h). Day 3 DG5k1r5Rjxs 424 / 16 / 2 at +2 h 12 min (Day 2 had 477 at +3 h: Day 3 is on the same track).
+- Analytics (only Day 1 has rows yet; Day 2/3 still lagging): Day 1 = 875 counted views, average view 89 s of 94 s
+  = 95.7 % (lots of loop replays), 0 subscribers.
+- Day 1 retention curve (audienceWatchRatio / relative to similar Shorts):
+  - 0-5 % (0-5 s, hook "One man. Two atomic bombs...") 1.58 -> 1.51: replays push it over 1. Relative 0.67 -> 0.55.
+  - 5-20 % (5-19 s, "August 1945. Tsutomu Yamaguchi, 29. He designs ships in Nagasaki. His company sends him...")
+    1.51 -> 1.00, relative 0.54 (worst part): the date/name/job setup loses people vs other Shorts.
+  - 20-92 % (19-86 s) flat 1.00 -> 0.87, relative rises to 0.93 at 65 %: once the story moves, people stay.
+  - 92-100 % (86-94 s, "Or the unluckiest? Tell me below. Because this is...") 0.87 -> 0.47: normal end + loop.
+- No IG/TikTok numbers yet (no API): asked the owner for insight screenshots.

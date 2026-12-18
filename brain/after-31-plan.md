@@ -344,3 +344,11 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   6b258fd29acbd4cc3b01d592, TikTok 6b258fde86dfc9780c065798. buffer_count 1 each (the 19:00 posts were no longer queued).
 - 18 Dec 20:07:37 UTC: Day 3 v6 LIVE on YouTube: https://youtube.com/shorts/DG5k1r5Rjxs (public, processed, 1:23). IG/TikTok: owner to confirm.
 - 18 Dec ~20:15 UTC: owner confirmed Day 3 is on Instagram and TikTok, once each (no duplicates). Day 3 done on all 3 platforms.
+
+## DAY 4 PLAN (18 Dec 22:20 UTC, after the Day 1-3 analysis)
+1. Re-voice in ONE take with the long-form approach (episodes/luck-04-v3, Fenrir, 2.6 w/s, pause cap 0.7, voice_qa),
+   re-hook lines inside the script instead of spliced inserts (v2 had 3 inserts from another run: tone jumps).
+2. Keep the v2 picture (ep4r) and warp its timeline onto the new voice (ep4r2.js + word-anchored map), same for sound.
+3. Keep: hook -> stake line -> action by 12 s; name only on the lower-third card (lesson 6). Question + loop at the end.
+4. Checks: check_text_fit, check_motion, start/mid/end pose sheet, IK hands. Send to owner; queue only after OK,
+   19 Dec 19:00 UTC at the earliest. Day 5 waits for Day 4's first 3 h of data.

@@ -254,3 +254,9 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - Every voice run: pause_cap 0.7 s for Shorts (0.9 for long-form), then voice_qa.txt in the release: dropped/changed
   words, wpm (140-165 right, 175+ rushed), long silences. Read it before rendering; fix captions to what was said.
 - Day 4 was rendered with the old brisk voice (build/share/luck-04-day4-v2.mp4): re-voice it with the new style first.
+
+## Lesson 6 (18 Dec, Day 1 retention curve): the setup after the hook is where we lose people
+- Day 1 lost the most (relative 0.54) at 5-19 s: date, full name, age, job, company. From 19 s on (the story moves)
+  it was 0.9+ of similar Shorts and 95.7 % average view. Days 2-3 already cut the setup (lesson 3); keep it that way.
+- Rule: after the hook, the next line is an action or a stake, never a CV. Name/date go on a lower-third card over action.
+- Day 4 v3 already follows it: hook -> "Most people are never hit even once..." -> 1942 storm in 12 s, name only as a card.
