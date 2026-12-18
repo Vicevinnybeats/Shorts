@@ -328,3 +328,10 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
 - 18 Dec: owner asked for the long-form 16:9 ideas. Shortlist given: Joe Simpson (Siula Grande), Shackleton/Endurance,
   Juliane Koepcke, Thai cave rescue, Alvarenga 438 days, Apollo 13, plus a "5 survivors" compilation built from our shorts.
   Our scenes are code, so 16:9 = new camera framing + re-render, not new art. Waiting for the owner to pick one.
+- 18 Dec: owner asked "use topics I didn't use in shorts? or what's the best plan". Recommended: YES, mostly NEW topics (long
+  stories with many true turns; each long video then gives 2-3 new shorts that link to it). Exception: a short that clearly
+  beats the channel average can later get a "full story" long version. Start with 1 long video a week (not 2-3) until the
+  numbers show what works; 10-12 min, chapters that each end on a true re-hook, custom thumbnail (needs the channel verified).
+  Unused candidates (facts still need 2+ sources each): Joe Simpson (Siula Grande 1985), Douglas Mawson (Antarctica 1912-13),
+  Louis Zamperini (47 days on a raft, then POW camp), Ada Blackjack (Wrangel Island 1921-23), Yossi Ghinsberg (Bolivian jungle
+  1981), Mauro Prosperi (lost in the Sahara 1994), Lincoln Hall (Everest 2006). Waiting for the owner's pick.
