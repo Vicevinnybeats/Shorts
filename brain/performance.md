@@ -76,3 +76,4 @@
   - 20-92 % (19-86 s) flat 1.00 -> 0.87, relative rises to 0.93 at 65 %: once the story moves, people stay.
   - 92-100 % (86-94 s, "Or the unluckiest? Tell me below. Because this is...") 0.87 -> 0.47: normal end + loop.
 - No IG/TikTok numbers yet (no API): asked the owner for insight screenshots.
+- 19 Dec 04:01 comment run: nothing new. "Both lol😂" (Day 3) left unanswered: the owner declined the reply twice (00:01, 02:01), not retried. Religion-thread reply from 00:47 still not visible, not reposted.
