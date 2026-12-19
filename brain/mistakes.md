@@ -308,3 +308,6 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
   UTC. Daily Shorts voice comes FIRST each day; long-form re-voices only after the day's Short is voiced.
 - 19 Dec: a detached (setsid nohup) render does NOT survive a container restart while the session is idle; it died
   2 min after the turn ended. Long renders run as tracked background tasks, resumable, and get checked.
+- 19 Dec 18:27 UTC: queued Day 4 with a 180 MB file -> all 3 Buffer adds gave "Process exited" (same as Day 2 on 16 Dec
+  with 225 MB). The lesson "keep Buffer/Zapier posting files under ~100 MB (7 Mbps max)" was in after-31-plan.md but not
+  in the posting checklist. Rule: posting copy = crf 18 -maxrate 7M -bufsize 14M, check size < 100 MB BEFORE the Drive upload.
