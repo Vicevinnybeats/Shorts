@@ -265,3 +265,17 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 - Lesson 7: a list story (strike 1, 2, 3 ... 7) feels the same every beat and bores, even with re-hooks. Pick stories with
   ONE continuous life-or-death situation that gets worse minute by minute, then a turn and an ironic payoff.
 - Owner chose a BRAND-NEW topic (not a built Day 5-31 story). New Day 4 = Anna Bågenholm, 80 min under the ice (1999).
+
+## 19 Dec 2026: owner review of long-form lf01 (Joe Simpson) - 9 screenshots
+1. 1:46 "going up": climbers sink INTO the mountain slope (bodies clip through terrain).
+2. 1:59: two climbers on the ridge stand inside/on the cornice without real contact; same clipping.
+3. 2:19 "and lands hard": the fall looks wrong (limbs bent apart, body doesn't fall like a body).
+4. 3:17 "dragging": the rope passes THROUGH his head; the camera flies inside/outside the mountain ("out of the map"),
+   also in the first shot.
+5. 4:19 "and it's gone": his arm bends through his face/chest (wrong arm pose).
+6. 6:05 / 6:41: no slope visible, the ground reads flat (the story is on a steep glacier/moraine).
+7. Walking and crawling: feet GLIDE instead of stepping (foot sliding), even when crawling.
+8. Voice: "sounds so boring at the end" -> wants a better, still free voice model.
+Owner: research tools/skills first, don't start correcting yet.
+Lesson 8: our QA (check_motion + stills) misses geometry bugs. Needed automatic checks: body parts below the terrain or
+inside meshes, camera inside geometry, rope/props through heads, limbs through the body, foot sliding while in contact.
