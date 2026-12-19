@@ -77,3 +77,4 @@
   - 92-100 % (86-94 s, "Or the unluckiest? Tell me below. Because this is...") 0.87 -> 0.47: normal end + loop.
 - No IG/TikTok numbers yet (no API): asked the owner for insight screenshots.
 - 19 Dec 04:01 comment run: nothing new. "Both lol😂" (Day 3) left unanswered: the owner declined the reply twice (00:01, 02:01), not retried. Religion-thread reply from 00:47 still not visible, not reposted.
+- 19 Dec 06:01 comment run: nothing new ("Both lol" still left: owner declined).
