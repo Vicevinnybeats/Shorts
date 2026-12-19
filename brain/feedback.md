@@ -293,3 +293,10 @@ inside meshes, camera inside geometry, rope/props through heads, limbs through t
   zelva camera move that dives under the snow (fall shot). Run geo_check on EVERY episode before the full render.
 - Lesson 10 (19 Dec): Qwen3-TTS reads ~2.7 w/s but leaves 0.6-0.7 s after every sentence (take 1: 128 s for a 96 s script).
   Fix: a "brisk pace, very short breaths" style before every beat instruct, gap 0.25 s, pause cap 0.42 s.
+
+## 19 Dec ~18:05 UTC owner verdict on Day 4 (Anna, Qwen voice): "Day 4 is good"
+- The Qwen3-TTS voice (CustomVoice 1.7B, speaker Ryan, brisk style, gap 0.25, pause cap 0.42) + the current ink style
+  are approved. Keep this recipe for Day 5 onward; no new style needed.
+- Pipeline that worked: qwen_voice.yml (CI) -> warp_map + make_voice_map -> geo_check (fix everything not intended) ->
+  one still per shot -> full render (3 parts, ~53 min) -> sfx_real + mix_real -> QA -> send. Still needs the owner's OK
+  before anything is queued.
