@@ -1057,3 +1057,10 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
   not sorted by date - pick the release by name. Hook shot redone (top-down on the face, flat mouth while unconscious; the
   old angle looked up her nose with a doctor's arm filling the lens and she was smiling). Warp 97.1 -> 100.84 s, match 1.0.
   Full render started (3 parts). Sound: 70 cues, music -25.1 LUFS.
+- 19 Dec 16:50 UTC Day 4 (Anna) Qwen version DONE and sent to the owner for a verdict (NOT queued):
+  build/share/luck-04-day4-anna-qwen.mp4 (101.0 s, -14.1 LUFS, music -25.1, fx -26.0), send copy -send.mp4 (67 MB, crf 23).
+  Render 3 parts x ~3 s/frame = 53 min for 3043 frames. QA: geo_check clean except intended (feet in the water) and 2
+  few-cm overlaps; check_motion 1 still shot (41.9-45.7 "she goes still", intended); check_text_fit flags 7 captions
+  but that is a false alarm for luck_base scenes (it only looks for the fit in the scene file; luck_base drawText has the
+  980 px fit) - todo: teach check_text_fit to read luck_base.js when the scene imports it.
+  Owner said: if this style is not good, a new style for all videos from Day 4 on. Waiting for the verdict.
