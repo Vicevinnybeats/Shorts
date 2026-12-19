@@ -385,3 +385,10 @@ owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the
   queued or uploaded. Unfinished ep4a.js / sets_ep4a.js moved out of the code repo (not committed); voice and test
   sheets stay in build/three/ep4a/ in case the story comes back. Days 5-31 unchanged. Next: owner decides what fills
   the Day 4 slot. Work focus now: fix tools first (geometry checker, foot locking, Qwen3-TTS voice test).
+- 19 Dec ~18:05 UTC: owner "Day 4 is good" -> "Queue Day 4 tonight" (19:00 UTC, all 3). Drive main folder:
+  "4 - She Was Trapped Under Ice for 80 Minutes and Survived.mp4" id 1qI6BT4N_Thp8OPwG8t2VIF5mRkmBPw-0 (180 MB, shared).
+  Buffer add x3 at 18:27 with that file: all 3 "Process exited" -> outcome UNKNOWN (no Buffer read action). Mistake: over 100 MB.
+  Posting copy ready 18:54: "... (post).mp4" id 1fKl7RXA1SjnRaLMVDJ5OKnu8DzDXzeAD (91.7 MB, 7 Mbps, shared by link),
+  staging copies trashed. Asked the owner to look in Buffer; retry ONLY the channels with no Day 4 post, with the post id.
+  Texts: YT title "She Was Trapped Under Ice for 80 Minutes and Survived 😳 #shorts", description = fact list + question +
+  footer; IG/TikTok caption "Trapped under the ice for 80 minutes, her body at 13.7 °C... and she came back 😳 ..."
