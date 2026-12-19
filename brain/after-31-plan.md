@@ -377,3 +377,7 @@ Pinned comments (paste + pin by hand, same text on YouTube / Instagram / TikTok;
 Compilation "7 People Who Should Not Have Survived": NOT started. Changed since 16 Dec: Day 4 replaced, Days 4-7 not live
 yet (a compilation would spoil them), and the weekly long-form slot went to Joe Simpson (lf01 done). Recommended to the
 owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the renders. Waiting for the owner.
+- 19 Dec 14:20 UTC: owner "Make day 4 only" -> Anna Day 4 approved. Voice voice-luck-04-anna-59 (233/233 words, 96.5 s,
+  longest pause 0.70 s) in build/three/ep4a/. Builder agent started (ep4a.js on luck_base, reused sets, sound, checks,
+  final build/share/luck-04-day4-anna.mp4). Compilation of Days 1-7 PARKED (owner questioned its value; my view: low
+  value now, maybe later as a "best of" once Days 1-7 are live).
