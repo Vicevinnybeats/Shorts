@@ -42,3 +42,12 @@ Sources: three-mesh-bvh README; discourse.threejs.org (procedural leg IK + Rapie
 foot placement; quaternius.com UAL 1/2; arxiv 2603.15546 (Kimodo), 2512.23464 (HY-Motion); resemble.ai Chatterbox;
 huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice (apache-2.0); bentoml/micdrop/beam TTS 2026 lists;
 discuss.ai.google.dev Gemini TTS free quota thread (Nov 2026).
+
+## Owner-suggested repos (evaluated 19 Dec, read-only, no code run)
+- WinkLore/cartoon-shorts-kit (MIT, credits Mr omi): very useful. Port into our three.js engine, with credit:
+  contacts checker (hand <=1 cm and never 3 mm inside, planted feet do not slide, >=3 cm air between bodies/props),
+  camera checker (NaN, cuts, still %, roll, FOV), stepWalk with planted feet, ik2 two-bone IK, catenary rope,
+  references/known_errors.md. Do NOT adopt its Remotion + 2D card-character pipeline (different look).
+- nocodehack/animation-engine (Apache-2.0): Python/ModernGL engine, voice via ElevenLabs (paid). Not worth switching.
+  Borrow ideas only: foot slip < 2 px on screen while the camera moves, camera-jerk spikes, review question
+  "where does the picture stop keeping up with the story?".

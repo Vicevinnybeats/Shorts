@@ -381,3 +381,7 @@ owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the
   longest pause 0.70 s) in build/three/ep4a/. Builder agent started (ep4a.js on luck_base, reused sets, sound, checks,
   final build/share/luck-04-day4-anna.mp4). Compilation of Days 1-7 PARKED (owner questioned its value; my view: low
   value now, maybe later as a "best of" once Days 1-7 are live).
+- 19 Dec ~14:45 UTC: owner "cancel day 4" -> Day 4 (Anna) CANCELLED. Builder agent stopped, render killed, nothing
+  queued or uploaded. Unfinished ep4a.js / sets_ep4a.js moved out of the code repo (not committed); voice and test
+  sheets stay in build/three/ep4a/ in case the story comes back. Days 5-31 unchanged. Next: owner decides what fills
+  the Day 4 slot. Work focus now: fix tools first (geometry checker, foot locking, Qwen3-TTS voice test).
