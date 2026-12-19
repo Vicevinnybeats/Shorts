@@ -87,3 +87,19 @@ Then first give the owner a "what's best to use" overview, and stop.
   the pocket shot reads dark. Fix both before the full Day 5 if the owner likes the look.
 - Speed: ~6.5 min CPU per second of video at preview -> a 100 s Short is ~11 h. Full Day 5 needs draft-quality
   checks first and probably a lighter shadow setting or CI rendering.
+
+## 19 Dec ~21:05 UTC owner: "Keep the old look but make a totally new one look for now for day 5 to test out"
+- Read as: the ink look stays the main style; Day 5 is a full test in the animation-engine look.
+- Full Day 5 scene: LittleEpicShorts pipeline/ae/stories/okene_full/scene.py, 41 shots on the Qwen voice (scene time =
+  voice time), dispatch per shot via m.shot. Sound: pipeline/three/sfx_real_ep5ae.py (music -25.9 LUFS stem).
+- Lessons from 3 still passes (one still per shot, then 77 dense stills):
+  - Camera behind the character = no face. Put the camera on the side the character faces (rot(yaw) maps +Z to
+    (sin yaw, 0, cos yaw)); check the horizontal FOV: vertical 44 deg gives only ~26 deg wide in 9:16.
+  - Cameras outside a room's walls give a grey frame (fourfeet, found): keep the eye inside the room box.
+  - Diver helmet: a ball shell behind the face + a smooth torus ring (lathe) reads as a helmet; 44 small balls read as a
+    caterpillar; a ball over the whole head reads as a yellow blob.
+  - Swimmers: lean 1.25-1.3 and nod about -0.15 (face forward); nod > 0 makes them stare at the floor.
+  - walk() needs LOCAL time (t - shot start) or the walker is 100 units away.
+  - Hands meeting: keep the diver's helmet under the water line (o.y -1.2) so only the arm comes up.
+- Render: llvmpipe ~3.3 s per 1080x1920 frame -> ~2.8 h for 101 s. Background tasks stop at 2 h, so render per shot
+  (pipeline/ae/render_shots.sh 1 20, then 21 41) and join.
