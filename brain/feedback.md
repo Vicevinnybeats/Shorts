@@ -260,3 +260,8 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
   it was 0.9+ of similar Shorts and 95.7 % average view. Days 2-3 already cut the setup (lesson 3); keep it that way.
 - Rule: after the hook, the next line is an action or a stake, never a CV. Name/date go on a lower-third card over action.
 - Day 4 v3 already follows it: hook -> "Most people are never hit even once..." -> 1942 storm in 12 s, name only as a card.
+
+## 19 Dec 2026: owner rejected Day 4 Roy Sullivan ("I dont like day 4 ... it's boring this one")
+- Lesson 7: a list story (strike 1, 2, 3 ... 7) feels the same every beat and bores, even with re-hooks. Pick stories with
+  ONE continuous life-or-death situation that gets worse minute by minute, then a turn and an ironic payoff.
+- Owner chose a BRAND-NEW topic (not a built Day 5-31 story). New Day 4 = Anna Bågenholm, 80 min under the ice (1999).

@@ -357,3 +357,10 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   to owner. Code ready: ep4r2.js + ep4r2_map.js (identity for now, test frames OK) + warp_map.py + sfx_real_ep4r2.py.
   Deleted the stale 08:10 lf01 voice reminder (trig_01ARAnyojkxTz1H1L2JQeZRt): the lf01 voice is already final.
 - Still asking the owner: IG/TikTok insight screenshots for Days 1-3; lf01 full render go-ahead; Shorts pace 2.6 vs 2.3.
+
+## 19 Dec 08:35 UTC: DAY 4 REPLACED (owner: Roy is boring, make a brand-new topic)
+- Roy Sullivan Day 4 (v2/v3) dropped; v3 voice/map stay in the repo unused. Days 5-31 keep their numbers.
+- New Day 4: Anna Bågenholm (Norway 1999, under the ice 80 min, 13.7 °C, works at the hospital that saved her).
+  Facts: ep04b-anna-facts.md. Script: LittleEpicShorts episodes/luck-04-anna (233 words, Fenrir, 2.6 w/s, pause_cap 0.7).
+  Title idea: "Her Heart Stopped Under the Ice. She Came Back 🧊". Phase 1 (facts + script) -> STOP for owner OK, then
+  voice, sets (snowy gully, frozen stream seen from under the ice, helicopter without logos, hospital), cast, shots.
