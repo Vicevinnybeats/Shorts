@@ -394,3 +394,6 @@ owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the
   footer; IG/TikTok caption "Trapped under the ice for 80 minutes, her body at 13.7 °C... and she came back 😳 ..."
 - 19 Dec 19:11 UTC: Day 4 NOT on YouTube (Day 1 showed at 19:01), so the YouTube Buffer post failed or was never made. IG/TikTok unknown.
   Waiting for the owner to check Buffer; retry only with the 92 MB post copy (1fKl7RXA... staging trashed; main 1fKl7RXA1Sj...).
+- 19 Dec 19:25 UTC: owner "Upload and post Day 4". Scheduled 19:31 UTC with the 92 MB post copy (1fKl7RXA1SjnRaLMVDJ5OKnu8DzDXzeAD):
+  YouTube 6b26da29679b841371005362, Instagram 6b26da3f585bde46530e7d92, TikTok 6b26da4c14598337940bd902.
+  IG + TikTok buffer_count 1 -> the 18:27 attempts (180 MB, "Process exited") created nothing; no duplicates. Check YouTube ~19:40.
