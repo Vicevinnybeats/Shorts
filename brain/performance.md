@@ -84,3 +84,11 @@
 - 19 Dec 14:01 comment run: nothing new ("Both lol" still left: owner declined).
 - 19 Dec 16:01 comment run: nothing new ("Both lol" still left: owner declined; religion round already answered 00:47, still held).
 - 19 Dec 18:01 comment run: nothing new ("Both lol" still left: owner declined; religion round already answered 00:47, still held).
+
+## 19 Dec 19:44 UTC daily run
+- Day 4 (Anna, Buffer 19:31 UTC) NOT on YouTube yet at +13 min (search forMine + uploads playlist). Day 3 also showed up
+  late (20:07 for a 19:00 slot), so not alarming yet; re-check scheduled 19:57 UTC.
+- Day 3 DG5k1r5Rjxs (+23.6 h): 1185 views, 25 likes (2.1 %), 3 comments.
+- Day 2 h3127B4Ri-M (+48.5 h): 1301 views, 58 likes (4.5 %), 9 comments.
+- Day 1 mOYTwTCtKaM (+96.7 h): 970 views, 28 likes (2.9 %), 1 comment. Flat.
+- Analytics: still only Day 1 rows (875 counted views, avg 89 s = 95.7 %, 0 subs, 0 shares). Day 2/3 retention empty (lag).

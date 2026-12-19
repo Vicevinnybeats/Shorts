@@ -300,3 +300,7 @@ inside meshes, camera inside geometry, rope/props through heads, limbs through t
 - Pipeline that worked: qwen_voice.yml (CI) -> warp_map + make_voice_map -> geo_check (fix everything not intended) ->
   one still per shot -> full render (3 parts, ~53 min) -> sfx_real + mix_real -> QA -> send. Still needs the owner's OK
   before anything is queued.
+- Lesson 11 (19 Dec daily run): Day 3 got the same reach as Day 2 at ~24 h (1185 vs 1128 views) but half the like rate
+  (2.1 % vs 4.5 %) and a third of the comments (3 vs 9). Day 2 = ONE impossible number up front ("10 km, no parachute");
+  Day 3 = three ship events to follow. Change for Day 5: open on one hard, impossible number ("three days at the bottom of
+  the sea, in a sunken boat") in the first line and in the title; keep the middle to one place (the air pocket).
