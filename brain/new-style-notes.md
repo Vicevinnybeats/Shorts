@@ -63,3 +63,18 @@ Then first give the owner a "what's best to use" overview, and stop.
 - Script skills installed from skills.sh (vercel-labs/skills CLI): short-form-video, youtube-scriptwriting,
   storytelling-hooks (in LittleEpicShorts/.claude/skills). Use them for every script: 3 hook layers, open-loop
   table, rehook ~40 s, bookend + sentence loop. Day 1 draft: episodes/luck-01-three/full-script.md (needs OK).
+
+## 19 Dec ~19:30 UTC owner: "can you make for day 5 another style of filming and animation a complete new look from those
+## github repos i sended?" (after approving Day 4 with the Qwen voice)
+- Picked nocodehack/animation-engine (Apache-2.0, Python + ModernGL): glossy toy-like 3D, round "bean" characters with a
+  strong rim light, deep colours, Fredoka captions at 68% height. Runs here on CPU (Mesa llvmpipe under xvfb-run).
+  cartoon-shorts-kit (flat 2D card characters) needs Remotion + Poly Haven textures (host blocked) -> not used.
+- The engine is winter-themed (snow, pines); sets for other stories are built from boxes/balls with its fixed paint
+  numbers (32 red, 35 navy, 31 cream, 34 lit window, 46 warm light, 48 brass, 49 water, 8 dark for hair).
+- Character lessons: the bald "plain" head under the cyan night rim reads like a glass helmet -> give short hair
+  (dark ball cap on the skull). Head centre is 2.86 units above the feet; caption band is 68% down -> keep faces in the
+  upper half. In a vertical frame two people side by side never fit: use over-the-shoulder / depth staging.
+- Day 5 = Harrison Okene, episodes/luck-05-ae (script with the 2 true re-hooks inside, "He prays" dropped: not in the
+  facts file). Qwen voice 100.8 s, 232/232 words, longest pause 0.5 s (release qwen-luck-05-ae-7).
+- Phase 1 = 10.7 s style test (pocket / sinking / hand grab / deck / tug) -> send to owner -> full Day 5 only after OK.
+- Workflow fix: the pause-cap line read shots.json even when qwen.json had pause_cap (crash for new episodes).
