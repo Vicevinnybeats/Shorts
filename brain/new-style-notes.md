@@ -103,3 +103,13 @@ Then first give the owner a "what's best to use" overview, and stop.
   - Hands meeting: keep the diver's helmet under the water line (o.y -1.2) so only the arm comes up.
 - Render: llvmpipe ~3.3 s per 1080x1920 frame -> ~2.8 h for 101 s. Background tasks stop at 2 h, so render per shot
   (pipeline/ae/render_shots.sh 1 20, then 21 41) and join.
+
+## 19 Dec 23:10 UTC: cartoon-shorts-kit (WinkLore) now runs here
+- Owner asked for "a new style that doesn't make errors" from the repos they sent.
+- Blocked hosts (polyhaven.com, remotion.media) worked around:
+  - Skies + linen texture: procedural stand-ins made by scratchpad/tools/make_csk_assets.py (gradient HDR skies, noise weave). Same filenames the kit expects, no kit code changed.
+  - Browser: the system chrome-headless-shell (/opt/pw-browsers/chromium_headless_shell-1243/...) via --browser-executable, with --gl=swangle (CPU WebGL).
+- `npm run check` on the example: RESULT: PASS (planted feet 0.0 mm slide, clearances, camera).
+- Speed: ~2.5-3 s per 1080x1920 frame on 4 cores (shared with the Day 5 render). A 70 s short ≈ 2100 frames ≈ 1.5-1.8 h.
+- Look: flat 2D "card" characters (face always to camera) with outlines, in a painted 3D world, word-by-word captions built in. Very clean, kid-cartoon tone.
+- Fit for true survival stories: the look is light/comic; survivor stories would need the calmer acting and no gags. To discuss with owner.
