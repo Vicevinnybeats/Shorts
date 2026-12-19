@@ -400,3 +400,6 @@ owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the
 - 19 Dec 19:57 UTC: Day 4 (Anna) still NOT on YouTube at +26 min (forMine search + uploads playlist show Days 1-3 only).
   Third Buffer -> YouTube stall in a row (Day 2, Day 3, Day 4). Asked the owner: re-queue YouTube only (92 MB Drive
   1fKl7RXA1SjnRaLMVDJ5OKnu8DzDXzeAD, same texts) and delete the stuck YouTube post in Buffer (old post id 6b26da29679b841371005362).
+- 19 Dec 21:01 UTC: owner "Requeue YouTube now". Still missing at 21:01, so re-queued YouTube only for 21:08 UTC
+  (Buffer post 6b26f0b2022ec347b207b6a2, same 92 MB Drive file + same title/text). Owner to delete the stuck 19:31 YouTube
+  post (6b26da29679b841371005362) in Buffer to avoid a duplicate. Live check scheduled ~21:13.
