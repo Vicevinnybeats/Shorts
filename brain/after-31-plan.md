@@ -403,3 +403,4 @@ owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the
 - 19 Dec 21:01 UTC: owner "Requeue YouTube now". Still missing at 21:01, so re-queued YouTube only for 21:08 UTC
   (Buffer post 6b26f0b2022ec347b207b6a2, same 92 MB Drive file + same title/text). Owner to delete the stuck 19:31 YouTube
   post (6b26da29679b841371005362) in Buffer to avoid a duplicate. Live check scheduled ~21:13.
+- 19 Dec 21:08:33 UTC: Day 4 LIVE on YouTube after the YouTube-only re-queue: https://youtube.com/shorts/uli5Lht1qg0 . Owner still has to delete the stuck 19:31 YouTube post in Buffer (duplicate risk). Pattern: Buffer -> YouTube fails on the first try 3 days running; the re-queue works.
