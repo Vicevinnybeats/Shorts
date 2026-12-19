@@ -93,3 +93,4 @@
 - Day 1 mOYTwTCtKaM (+96.7 h): 970 views, 28 likes (2.9 %), 1 comment. Flat.
 - Analytics: still only Day 1 rows (875 counted views, avg 89 s = 95.7 %, 0 subs, 0 shares). Day 2/3 retention empty (lag).
 - 19 Dec 20:01 comment run: nothing new ("Both lol" still left: owner declined; religion round already answered 00:47, still held).
+- 19 Dec 22:01 comment run: nothing new (Day 4 no comments yet; "Both lol" still left: owner declined).
