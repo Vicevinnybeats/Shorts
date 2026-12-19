@@ -1039,3 +1039,9 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - 19 Dec 07:40 UTC: lf01 render check: seg00-03 encoded, seg04-05 encoding, seg06 started (~2.4 s/frame, 3 workers). ETA all 14 segments ~10:10 UTC. The 2 h tracked task ends ~08:02; re-run render_lf01.sh then (it resumes).
 - 19 Dec 08:15 UTC: Day 4 v3 voice made (run 58, 212/212 words, 94.9 s, longest pause 0.70 s). Warp map 258 anchors -> 95.64 s, committed. Test frames at 9 times: captions in sync, fishing face visible; the red thing by the lake is the canoe from sets_ep4 (fine). Full render (build/three/ep4r2/render.sh) waits for the lf01 render to finish (~10:10).
 - 19 Dec 10:02 UTC: lf01 render 13 of 14 segments encoded, seg12 at 805/1200 frames.
+- 19 Dec 10:50 UTC lf01 DONE: render finished 10:20 (15,662 frames, 652.58 s, 1080p 24 fps). Music pipeline/three/music_lf01.py
+  (9 CC0 pieces by chapter: thriller/wide/tension/spirit -> uplift at "After", swell 560-567 s; -25.6 LUFS, min short-term
+  -41 for 1 s at 398 s) + wind bed -30; voice -15, mix -14.1. Final build/share/lf01-joe-simpson.mp4 (545 MB, crf 19);
+  preview lf01-joe-simpson-preview720.mp4 (72 MB) sent to the owner. QA: captions widest 1474 of 1920 px (check_text_fit's
+  1000 px limit is for 9:16); check_motion 11 of ~169 shots < 3.0, looked at: empty landscapes + the timed hang (intended);
+  crevasse climb does move (Joe small in a dark frame). Sheet every 20 s looked at, no problems. NOT uploaded: waits for OK.
