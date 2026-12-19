@@ -364,3 +364,16 @@ YouTube description: see the owner reply of 2026-12-16 (same text, longer versio
   Facts: ep04b-anna-facts.md. Script: LittleEpicShorts episodes/luck-04-anna (233 words, Fenrir, 2.6 w/s, pause_cap 0.7).
   Title idea: "Her Heart Stopped Under the Ice. She Came Back 🧊". Phase 1 (facts + script) -> STOP for owner OK, then
   voice, sets (snowy gully, frozen stream seen from under the ice, helicopter without logos, hospital), cast, shots.
+
+## 19 Dec 12:00 UTC: 3-day reminder (pinned comments + Days 1-7 compilation)
+Pinned comments (paste + pin by hand, same text on YouTube / Instagram / TikTok; facts from post.txt):
+- Day 1 (already has our comment): He forgot a tiny name stamp... and it put him under TWO atomic bombs 🤯 Luckiest man alive, or the unluckiest? 👇
+- Day 2: She was only on that flight because the airline mixed her up with another Vesna 😳 Fate or pure chance?
+- Day 3: One woman, three sister ships, three disasters 🚢 Luckiest or unluckiest person at sea?
+- Day 4: Roy dropped (owner: boring); new Day 4 (Anna) comment when it's approved
+- Day 5: 60 hours in the dark, in a 4-foot air pocket at the bottom of the sea 🌊 How long would you last?
+- Day 6: No parachute, 18,000 feet, and pine trees and deep snow broke his fall 🔥 Would you have jumped?
+- Day 7: She was asleep on her couch when a rock from space came through the roof ☄️ What are the odds?
+Compilation "7 People Who Should Not Have Survived": NOT started. Changed since 16 Dec: Day 4 replaced, Days 4-7 not live
+yet (a compilation would spoil them), and the weekly long-form slot went to Joe Simpson (lf01 done). Recommended to the
+owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the renders. Waiting for the owner.
