@@ -392,5 +392,5 @@ owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the
   staging copies trashed. Asked the owner to look in Buffer; retry ONLY the channels with no Day 4 post, with the post id.
   Texts: YT title "She Was Trapped Under Ice for 80 Minutes and Survived 😳 #shorts", description = fact list + question +
   footer; IG/TikTok caption "Trapped under the ice for 80 minutes, her body at 13.7 °C... and she came back 😳 ..."
-- 19 Dec 19:00 UTC: Day 4 not on YouTube yet (checked AT 19:00, so it proves nothing; re-check ~19:12). IG/TikTok unknown.
+- 19 Dec 19:11 UTC: Day 4 NOT on YouTube (Day 1 showed at 19:01), so the YouTube Buffer post failed or was never made. IG/TikTok unknown.
   Waiting for the owner to check Buffer; retry only with the 92 MB post copy (1fKl7RXA... staging trashed; main 1fKl7RXA1Sj...).
