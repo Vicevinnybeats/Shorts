@@ -78,3 +78,12 @@ Then first give the owner a "what's best to use" overview, and stop.
   facts file). Qwen voice 100.8 s, 232/232 words, longest pause 0.5 s (release qwen-luck-05-ae-7).
 - Phase 1 = 10.7 s style test (pocket / sinking / hand grab / deck / tug) -> send to owner -> full Day 5 only after OK.
 - Workflow fix: the pause-cap line read shots.json even when qwen.json had pause_cap (crash for new episodes).
+
+## 19 Dec 19:40 UTC - Day 5 style test rendered (phase 1)
+- animation-engine preview 1080x1920, 10.7 s, 9.9 MB, -14.5 LUFS, render took ~70 min CPU (llvmpipe).
+- File: LittleEpicShorts/build/share/luck-05-style-test-ae.mp4, sent to owner.
+- Good: clean toy-3D look, readable caption, warm dawn deck shot, sinking tug reads well.
+- Weak: diver helmet in the hand shot is a big yellow blob filling the corner, hands barely visible;
+  the pocket shot reads dark. Fix both before the full Day 5 if the owner likes the look.
+- Speed: ~6.5 min CPU per second of video at preview -> a 100 s Short is ~11 h. Full Day 5 needs draft-quality
+  checks first and probably a lighter shadow setting or CI rendering.
