@@ -306,3 +306,5 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
   (relative 0.54). Never put a CV between the hook and the first action.
 - 18 Dec: three long-form voice runs used the whole free Gemini TTS day, so the Day 4 re-voice had to wait until 08:00
   UTC. Daily Shorts voice comes FIRST each day; long-form re-voices only after the day's Short is voiced.
+- 19 Dec: a detached (setsid nohup) render does NOT survive a container restart while the session is idle; it died
+  2 min after the turn ended. Long renders run as tracked background tasks, resumable, and get checked.

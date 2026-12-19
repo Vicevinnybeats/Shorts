@@ -1033,3 +1033,6 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
   Each segment is encoded (crf 12) and its frames deleted: disk had 3.7 GB free. Freed ~12 GB first by deleting the
   frame folders ep20x..ep31x (their videos are already in build/share/luck-20..31-*-ink.mp4).
   Output build/three/lf01/full/video.mp4 (no audio). Next: voice + music -26 LUFS mix, QA, send to owner.
+- 19 Dec 06:02 UTC: the lf01 render had died at ~04:06 (container restarted while the session was idle; ~750 frames
+  done). render_lf01.sh now resumes each segment after its last whole frame; restarted as a harness-tracked background
+  task (2 h limit, restart when it ends). ~14,900 frames left, ETA ~09:20 UTC.
