@@ -1064,3 +1064,9 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
   but that is a false alarm for luck_base scenes (it only looks for the fit in the scene file; luck_base drawText has the
   980 px fit) - todo: teach check_text_fit to read luck_base.js when the scene imports it.
   Owner said: if this style is not good, a new style for all videos from Day 4 on. Waiting for the verdict.
+
+## 19 Dec 23:55 UTC: Day 5 (Harrison Okene) in the animation-engine look, full build
+- 41 shots rendered one by one (render_shots.sh, two background halves, ~2.8 h of CPU), joined with -c copy: 3027 frames = 100.9 s, same length as the Qwen voice.
+- Sound: sfx_real_ep5ae.py (158 cues) + tension/piano music; mix_real.py: voice -15, fx -26, music -25.9, final -14.0 LUFS.
+- Posting copy: build/share/luck-05-okene-ae.mp4, 48.5 MB (crf 18, maxrate 7M). Sent to owner 23:55 UTC for OK. NOT queued.
+- Contact sheets of both halves checked: faces to camera, subjects in frame, no grey/empty frames.
