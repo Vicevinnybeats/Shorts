@@ -1050,3 +1050,10 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
   (too slow, align step failed: av); take 2 run 3 brisk style + gap 0.25 + cap 0.42 + av fix. Picture: the stopped builder's
   ep4a.js reused (47 shots), voice time-map (make_voice_map.py) + geo_check fixes. Sound: sfx_real_ep4a.py (70 cues,
   music thriller -> uplift at the heartbeat, swell +5, -26 LUFS target).
+- 19 Dec 16:05 UTC Day 4 Qwen take 2 OK: 100.4 s, 233/233 words heard (match 1.000), longest pause 0.45 s, 139 wpm.
+  Word-timing step failed twice in CI: faster-whisper 1.2.1 passes av.open(metadata_errors=...), which new PyAV removed
+  (upgrading av does NOT help). Fix: align.py decodes the wav itself (soundfile + scipy resample) and hands whisper an array.
+  qwen_voice.yml got a voice_from input (reuse a release voice, timings + QA only, ~3 min). Watch out: the releases list is
+  not sorted by date - pick the release by name. Hook shot redone (top-down on the face, flat mouth while unconscious; the
+  old angle looked up her nose with a doctor's arm filling the lens and she was smiling). Warp 97.1 -> 100.84 s, match 1.0.
+  Full render started (3 parts). Sound: 70 cues, music -25.1 LUFS.
