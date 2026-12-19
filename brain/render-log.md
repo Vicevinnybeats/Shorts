@@ -1036,3 +1036,4 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - 19 Dec 06:02 UTC: the lf01 render had died at ~04:06 (container restarted while the session was idle; ~750 frames
   done). render_lf01.sh now resumes each segment after its last whole frame; restarted as a harness-tracked background
   task (2 h limit, restart when it ends). ~14,900 frames left, ETA ~09:20 UTC.
+- 19 Dec 07:40 UTC: lf01 render check: seg00-03 encoded, seg04-05 encoding, seg06 started (~2.4 s/frame, 3 workers). ETA all 14 segments ~10:10 UTC. The 2 h tracked task ends ~08:02; re-run render_lf01.sh then (it resumes).
