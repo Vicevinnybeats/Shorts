@@ -1037,3 +1037,4 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
   done). render_lf01.sh now resumes each segment after its last whole frame; restarted as a harness-tracked background
   task (2 h limit, restart when it ends). ~14,900 frames left, ETA ~09:20 UTC.
 - 19 Dec 07:40 UTC: lf01 render check: seg00-03 encoded, seg04-05 encoding, seg06 started (~2.4 s/frame, 3 workers). ETA all 14 segments ~10:10 UTC. The 2 h tracked task ends ~08:02; re-run render_lf01.sh then (it resumes).
+- 19 Dec 08:15 UTC: Day 4 v3 voice made (run 58, 212/212 words, 94.9 s, longest pause 0.70 s). Warp map 258 anchors -> 95.64 s, committed. Test frames at 9 times: captions in sync, fishing face visible; the red thing by the lake is the canoe from sets_ep4 (fine). Full render (build/three/ep4r2/render.sh) waits for the lf01 render to finish (~10:10).
