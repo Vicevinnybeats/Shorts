@@ -1045,3 +1045,8 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
   preview lf01-joe-simpson-preview720.mp4 (72 MB) sent to the owner. QA: captions widest 1474 of 1920 px (check_text_fit's
   1000 px limit is for 9:16); check_motion 11 of ~169 shots < 3.0, looked at: empty landscapes + the timed hang (intended);
   crevasse climb does move (Joe small in a dark frame). Sheet every 20 s looked at, no problems. NOT uploaded: waits for OK.
+- 19 Dec 15:20 UTC Day 4 (Anna) restarted on owner request with the Qwen voice. qwen_voice.yml (GitHub CPU runner, free,
+  Qwen3-TTS 1.7B CustomVoice, speaker Ryan, 9 emotion beats): take 1 run 2 = 794 s compute, 123.6 s after pause cap 0.7
+  (too slow, align step failed: av); take 2 run 3 brisk style + gap 0.25 + cap 0.42 + av fix. Picture: the stopped builder's
+  ep4a.js reused (47 shots), voice time-map (make_voice_map.py) + geo_check fixes. Sound: sfx_real_ep4a.py (70 cues,
+  music thriller -> uplift at the heartbeat, swell +5, -26 LUFS target).

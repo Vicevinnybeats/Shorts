@@ -279,3 +279,17 @@ Rule: no more full episodes until a look test (character sheet + 3 shots + one c
 Owner: research tools/skills first, don't start correcting yet.
 Lesson 8: our QA (check_motion + stills) misses geometry bugs. Needed automatic checks: body parts below the terrain or
 inside meshes, camera inside geometry, rope/props through heads, limbs through the body, foot sliding while in contact.
+
+## 19 Dec ~14:50 UTC owner: "use qwen for the new voice and remake day 4 ... if its not good i will remake another style
+## for all videos starting again from day 4 ... i will delete the other videos that are posted and start back from day 4"
+- Day 4 (Anna) is back ON with the Qwen3-TTS voice. It is a test of the new voice + the new QA: the owner judges it; if it
+  is not good, a new style for every video from Day 4 on. The owner deletes posted videos himself; I delete nothing online.
+- Long-form lf01 video files deleted on request ("i dont need it anymore till i get a good result"): master, 1080p export,
+  720p preview, big render folders. Kept: script, voice, words, code, qa jpgs.
+- Lesson 9 (19 Dec): geo_check.mjs found what the stills hid: (1) IK reach() pulled whole bodies DOWN toward low targets ->
+  friends sunk 0.5 m into the ice; fix ctx.reachNoY = true (bodies only slide, never sink) + fixed reaches; (2) people
+  placed with a fixed offset from a prop ended up under it (skis through a friend's torso) -> place people from the prop's
+  own direction (beside it, on the far side, outside the hole); (3) a walk path through the camera (dF at 59 s); (4) a
+  zelva camera move that dives under the snow (fall shot). Run geo_check on EVERY episode before the full render.
+- Lesson 10 (19 Dec): Qwen3-TTS reads ~2.7 w/s but leaves 0.6-0.7 s after every sentence (take 1: 128 s for a 96 s script).
+  Fix: a "brisk pace, very short breaths" style before every beat instruct, gap 0.25 s, pause cap 0.42 s.
