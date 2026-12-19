@@ -1028,3 +1028,8 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
   (121 pauses) -> 10:50 (649.6 s), 131-154 wpm per part. asr.yml diff: no dropped lines; one TTS change ("alone and save
   himself" for "alone. He could save himself") -> words.json caption patched to "And save himself." Files:
   build/three/lf01/voice.wav + words.json (1562 words), 169 shots. Next: full render 24 fps, music -26 LUFS, QA, send owner.
+- 19 Dec 03:55 UTC lf01 FULL RENDER started (owner: "yes start the long form render"): pipeline/three/render_lf01.sh,
+  24 fps, 652.6 s = 15,662 frames, 14 segments of 50 s, 3 workers, ~2.4 s/frame each -> ~3.5 h (done ~07:30 UTC).
+  Each segment is encoded (crf 12) and its frames deleted: disk had 3.7 GB free. Freed ~12 GB first by deleting the
+  frame folders ep20x..ep31x (their videos are already in build/share/luck-20..31-*-ink.mp4).
+  Output build/three/lf01/full/video.mp4 (no audio). Next: voice + music -26 LUFS mix, QA, send to owner.
