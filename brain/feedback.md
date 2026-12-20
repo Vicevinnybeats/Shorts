@@ -315,3 +315,12 @@ inside meshes, camera inside geometry, rope/props through heads, limbs through t
 - Lessons: inside small rooms NO orbit (search orbit put the eye in the wall = black frame) and keep pushes <= .15 on
   shots already framed close (listen, sixty, light, grab cropped the face). Crash pushes only where the base framing is medium.
 - Rule for every future video: every shot gets a named move; no shot is a plain drift unless it is a "time passes" hold.
+
+## 20 Dec ~04:20 UTC owner: "Make day 5 and make sure you're using a good voice that is more emotional"
+- Day 5 is rebuilt with the zelva-camera-v3 moves + a new, more emotional Qwen take.
+- Two takes (CI, free): emotion instruct PER LINE (23 beats), no "brisk, never slow" style, pause cap 0.6.
+  A = Ryan: 138 s, 101 wpm, flat contrast (joy vs whisper +0.3 dB), dropped "this is the" in the last line -> rejected.
+  B = Aiden: 93 s, 149 wpm, pace varies 69-219 wpm per line, joy vs whisper +2.8 dB -> chosen; line 20 dropped
+  "pressure chamber so his body could adjust" -> retake of only that line (two seeds), spliced in.
+- Lesson 12: a style line like "brisk, never slow" flattens every emotion instruct; put pace control in pause_cap instead.
+- Lesson 13: Qwen sometimes silently drops the end of a long line; QA (word match) catches it; retake that beat only.
