@@ -113,3 +113,12 @@ Then first give the owner a "what's best to use" overview, and stop.
 - Speed: ~2.5-3 s per 1080x1920 frame on 4 cores (shared with the Day 5 render). A 70 s short ≈ 2100 frames ≈ 1.5-1.8 h.
 - Look: flat 2D "card" characters (face always to camera) with outlines, in a painted 3D world, word-by-word captions built in. Very clean, kid-cartoon tone.
 - Fit for true survival stories: the look is light/comic; survivor stories would need the calmer acting and no gags. To discuss with owner.
+
+## 20 Dec: "Cartoon Shorts Kit" by @Bruceisrich (bruce-stickstyle.pages.dev)
+- The site only unlocks in the browser after you paste a link to one of his X posts (not his profile), in the same tab.
+  The ZIP itself is a static file: assets/ricksclips-style-kit.zip (23.6 MB). Downloaded into scratchpad (never committed:
+  it holds study frames of other channels' videos).
+- Contents: "Ricks Clips Style Kit" by @caesarscales, MIT. 2D canvas bean-head character cards in a 3D three.js world
+  (ink, depth blur, grade), Blender/EEVEE set builder (needs a GPU), rulebook, script/hook guides, a measured study of
+  19 Ricks Clips videos, and a set-quality study (Celyxi) about detailed sets.
+- Swaps needed for our rules: ElevenLabs voice (paid) -> our free Qwen voice; Blender EEVEE (GPU) -> its three.js path.
