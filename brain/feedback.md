@@ -332,3 +332,9 @@ inside meshes, camera inside geometry, rope/props through heads, limbs through t
 - Lesson 15: the engine's stock sky streaks at the horizon in storm/night light and under water; cover it with the
   underwater gradient backdrop or the open-sea plane, and apply engine_sky_horizon.patch.
 - Lesson 16: a capsized/sunk vessel has no lit windows.
+
+## 20 Dec: lessons from the Ricks Clips kit remake of Day 5
+- Lesson 17: 9:16 frames are narrow: horizontal half-width = dist * tan(fov/2) * 0.5625. Two characters need the camera ~2.4 m back at fov 40+.
+- Lesson 18: floating props, cables, containers and cranes drift in front of faces. Check every shot midpoint still for blocked faces and move the prop, not the camera.
+- Lesson 19: ink outline passes draw net-like lines on a displaced sea. Exclude the water from the ink pass.
+- Lesson 20: palms built from straight boxes read as wind turbines; leaves must droop.

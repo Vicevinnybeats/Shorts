@@ -1077,3 +1077,10 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - Sound: sfx_real_ep5ae.py --warp, fx -26.0, music -25.8, mix -14.1 LUFS.
 - Posting copy build/share/luck-05-okene-emo.mp4, 48 MB, crf 18 maxrate 7M. Contact sheets checked: captions match the new voice, no clipped frames.
 - Sent to the owner for OK; not queued.
+
+## 20 Dec ~09:30 UTC: Day 5 remake in the Ricks Clips / Bruce stick-style kit
+- Owner: "Can you remake day 5 with this kit" / "Make also day 5 using this kit" (kit from https://bruce-stickstyle.pages.dev/, MIT).
+- New cast (okene_cast.js: drysuit, round-window dive helmet, crew), new three.js world (tug, coast, seabed, ship deck with chamber, galley, bathroom, flooded upside-down cabin), 39 shots in story.js.
+- Audio reused from the emotional Day 5 (Aiden, 94.4 s). Captions: kit captions.py (Lilita One, word by word).
+- Code: LittleEpicShorts pipeline/kit/okene. Full render 2832 frames running (kit_render.sh) -> build/share/luck-05-okene-kit.mp4.
+- Cast sheet + 22 stills sent to the owner. Not queued.

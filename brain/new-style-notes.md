@@ -122,3 +122,8 @@ Then first give the owner a "what's best to use" overview, and stop.
   (ink, depth blur, grade), Blender/EEVEE set builder (needs a GPU), rulebook, script/hook guides, a measured study of
   19 Ricks Clips videos, and a set-quality study (Celyxi) about detailed sets.
 - Swaps needed for our rules: ElevenLabs voice (paid) -> our free Qwen voice; Blender EEVEE (GPU) -> its three.js path.
+
+## Ricks Clips / Bruce stick-style kit (20 Dec)
+- three.js world + 2D canvas character cards, ink + DOF post. Runs headless here with playwright at ~1.7-2.1 s/frame (a 94 s Short = ~1.5 h).
+- Patch: render.mjs must load playwright via createRequire and the absolute /opt/node-tools path.
+- Built-in captions.py reads our words.json format directly.
