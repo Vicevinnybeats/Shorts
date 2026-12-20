@@ -127,3 +127,10 @@ Then first give the owner a "what's best to use" overview, and stop.
 - three.js world + 2D canvas character cards, ink + DOF post. Runs headless here with playwright at ~1.7-2.1 s/frame (a 94 s Short = ~1.5 h).
 - Patch: render.mjs must load playwright via createRequire and the absolute /opt/node-tools path.
 - Built-in captions.py reads our words.json format directly.
+
+## 20 Dec: "Zelva Style Kit" by @nicoovance (zelva-kit.pages.dev, MIT)
+- Unlock page like the Bruce kit; the ZIP is a static file nico-zelva-kit.zip (23 MB). Host added to the environment allowlist.
+- Contents: SKILL/RULEBOOK/STYLE_BIBLE measured from 14 Zelva videos, camera method, captions.py (Poppins ExtraBold #EEC10C
+  at 80% height, 2-3 word chunks), SFX rules; study frames of Zelva videos (private, never commit).
+- Its pipeline is paid: Higgsfield (GPT Image 2.6, Nano Banana 3, HappyWan clips) + ElevenLabs. Not allowed here.
+- Free adaptation used for Day 5: the Ricks-kit three.js world + new zrick() Zelva caricature drawer + grade + kit captions.

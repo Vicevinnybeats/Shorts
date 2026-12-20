@@ -1086,3 +1086,8 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - Cast sheet + 22 stills sent to the owner. Not queued.
 - 10:41 UTC: kit render done, 2832 frames at 1.51 s/frame. build/share/luck-05-okene-kit.mp4: 94.4 s, 1080x1920, 39 MB, -14.3 LUFS, -1.3 dBTP.
   Contact sheet checked: captions in frame, all sets read. Two cabin frames show Harrison's head low/half under the water line (accepted). Sent to the owner; NOT queued.
+
+## 20 Dec ~11:30 UTC: Day 5 in the Zelva kit look (owner: "make one with this kit day5", zelva-kit.pages.dev)
+- Kit needs paid Higgsfield + ElevenLabs -> used its look rules and captions with our free renderer instead.
+- Same world/shots/voice as the kit version; new caricature characters (zel.js), cobalt/peach grade, grain, yellow captions.
+- Code: LittleEpicShorts pipeline/kit/okene_zelva. Render task zelva_render.sh -> build/share/luck-05-okene-zelva.mp4.
