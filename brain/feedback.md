@@ -304,3 +304,14 @@ inside meshes, camera inside geometry, rope/props through heads, limbs through t
   (2.1 % vs 4.5 %) and a third of the comments (3 vs 9). Day 2 = ONE impossible number up front ("10 km, no parachute");
   Day 3 = three ship events to follow. Change for Day 5: open on one hard, impossible number ("three days at the bottom of
   the sea, in a sunken boat") in the first line and in the title; keep the middle to one place (the air pocket).
+
+## 20 Dec: Day 5 "looks good but I want more camera movements like zelva studio"
+- Day 5 animation-engine look approved in principle; cameras were too still (only 0.2-0.4 m drift, 2-4 deg zoom).
+- Fix: a camera layer `zelva()` in the scene file, built from zelva-camera-v2.md: push-ins with ease IN (crash on shock words:
+  hook, cold), pull-outs for loneliness (fourfeet, walls, onlyone, sixty), orbits on hero/wide shots (name, storm, kill,
+  chamber, question, helmet), crane down/up (seabed, coast, alone, surface, kill), slide along the divers, whip pans only as
+  transitions (coast>storm, walls>cabin, ascend>chamber, + whip-ins on seabed, divers, found, twist) with motion blur,
+  roll ~1 deg, light handheld jitter, impact shakes on capsize/thump/grab.
+- Lessons: inside small rooms NO orbit (search orbit put the eye in the wall = black frame) and keep pushes <= .15 on
+  shots already framed close (listen, sixty, light, grab cropped the face). Crash pushes only where the base framing is medium.
+- Rule for every future video: every shot gets a named move; no shot is a plain drift unless it is a "time passes" hold.
