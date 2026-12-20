@@ -1084,3 +1084,5 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - Audio reused from the emotional Day 5 (Aiden, 94.4 s). Captions: kit captions.py (Lilita One, word by word).
 - Code: LittleEpicShorts pipeline/kit/okene. Full render 2832 frames running (kit_render.sh) -> build/share/luck-05-okene-kit.mp4.
 - Cast sheet + 22 stills sent to the owner. Not queued.
+- 10:41 UTC: kit render done, 2832 frames at 1.51 s/frame. build/share/luck-05-okene-kit.mp4: 94.4 s, 1080x1920, 39 MB, -14.3 LUFS, -1.3 dBTP.
+  Contact sheet checked: captions in frame, all sets read. Two cabin frames show Harrison's head low/half under the water line (accepted). Sent to the owner; NOT queued.
