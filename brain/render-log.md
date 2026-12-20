@@ -1070,3 +1070,10 @@ Mid-still sheets for Days 3-11 checked: no black frames, nobody inside geometry.
 - Sound: sfx_real_ep5ae.py (158 cues) + tension/piano music; mix_real.py: voice -15, fx -26, music -25.9, final -14.0 LUFS.
 - Posting copy: build/share/luck-05-okene-ae.mp4, 48.5 MB (crf 18, maxrate 7M). Sent to owner 23:55 UTC for OK. NOT queued.
 - Contact sheets of both halves checked: faces to camera, subjects in frame, no grey/empty frames.
+
+## 20 Dec: Day 5 v2 (Okene), emotional voice + Zelva v3 camera
+- Voice: Qwen3-TTS CustomVoice Aiden, 23 per-line emotion beats, line 20 retaken + spliced; CI QA 231/232 words (last whispered "of..." soft), 94.28 s.
+- Picture: animation-engine, 41 shots, per-shot time warp to the new voice (speed 0.58-1.27), v3 camera moves (S-curve/snap pushes, holds, 2 ECU bridges, whips, small rolls). 2832 frames = 94.4 s, about 2.9 h render on llvmpipe in two halves.
+- Sound: sfx_real_ep5ae.py --warp, fx -26.0, music -25.8, mix -14.1 LUFS.
+- Posting copy build/share/luck-05-okene-emo.mp4, 48 MB, crf 18 maxrate 7M. Contact sheets checked: captions match the new voice, no clipped frames.
+- Sent to the owner for OK; not queued.
