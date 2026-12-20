@@ -324,3 +324,11 @@ inside meshes, camera inside geometry, rope/props through heads, limbs through t
   "pressure chamber so his body could adjust" -> retake of only that line (two seeds), spliced in.
 - Lesson 12: a style line like "brisk, never slow" flattens every emotion instruct; put pace control in pause_cap instead.
 - Lesson 13: Qwen sometimes silently drops the end of a long line; QA (word match) catches it; retake that beat only.
+
+## 20 Dec: "Make sure that the environment is better in the background" (Zelva again: camera + backgrounds)
+- Owner wants richer backgrounds like Zelva. Study in brain/zelva-backgrounds.md.
+- Lesson 14: never leave a void behind the character. Every set needs texture, 3-6 props that say what the place is,
+  one motivated light, and a far layer (haze/backdrop). Check the background of EVERY still, not only the character.
+- Lesson 15: the engine's stock sky streaks at the horizon in storm/night light and under water; cover it with the
+  underwater gradient backdrop or the open-sea plane, and apply engine_sky_horizon.patch.
+- Lesson 16: a capsized/sunk vessel has no lit windows.
