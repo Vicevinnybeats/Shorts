@@ -414,3 +414,4 @@ owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the
   Owner must DELETE the 22 Dec 19:00 posts (YT 6b2989e9..., IG 6b2989f6..., and the TikTok one: the timed-out call
   probably did go through, Zapier showed an earlier run run_e803158e) to avoid duplicates. Check YouTube ~20:46 UTC.
   New numbering: Okene = Day 1 (new count). Next video = Day 2 (new count).
+- 21 Dec ~20:27 UTC: owner deleted the 22 Dec 19:00 duplicate posts in Buffer (YT, IG, TikTok). Only the 20:35 UTC Day 1 posts remain.

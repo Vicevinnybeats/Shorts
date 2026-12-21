@@ -28,7 +28,7 @@ posted TODAY and is Day 1 of a fresh count. The next video is Day 2. (Old Days 1
 - Drive main folder: "5 - Trapped at the Bottom of the Sea for 3 Days (post).mp4" id 1GfI7f8ENTdl1PAmpsAsk_0Tgxmw-iKB7
   (85,653,762 bytes, shared by link). Texts: LittleEpicShorts episodes/luck-05-full/post.txt.
 - Buffer 21 Dec 20:35 UTC: YouTube 6b298ad41eefaf90420d9e0f, Instagram 6b298ae11d2449b04f09e099, TikTok 6b298aed952d1c46e703372e.
-- DUPLICATES TO DELETE (owner, in Buffer): the 22 Dec 19:00 UTC posts of the same video: YouTube 6b2989e937af2ee42f097d34,
+- DELETED by owner 21 Dec ~20:27 UTC (no longer queued): the 22 Dec 19:00 UTC posts of the same video: YouTube 6b2989e937af2ee42f097d34,
   Instagram 6b2989f642c678e3890066f9, and probably a TikTok one (that call timed out but likely went through).
 - Check YouTube ~20:46 UTC (search forMine). Buffer -> YouTube failed on the first try before: if missing, ask the owner,
   then re-queue YouTube only.
@@ -51,7 +51,7 @@ luck-05-okene-kit.mp4 (Bruce / Ricks Clips kit, 39 MB). Zelva = build/share/luck
   (late upload? Buffer retry?) and tell the owner. Nothing posted 20 + 21 Dec (Day 5 waiting for the owner's choice).
 
 ## 5. Open items for the next chat
-1. Owner deletes the duplicate 22 Dec Buffer posts (section 3). Confirm Day 1 is live on YouTube/IG/TikTok.
+1. DONE: owner deleted the duplicate 22 Dec Buffer posts. Confirm Day 1 is live on YouTube/IG/TikTok.
    Next: Day 2 of the new count (Zelva look?) -> send to owner, wait for OK, then queue.
 2. Look into Day 4's 12 views (YouTube Analytics, traffic source) and report.
 3. Daily analytics run was missed on 20 Dec (session idle); last comment check 21 Dec 20:20 UTC: nothing new.
