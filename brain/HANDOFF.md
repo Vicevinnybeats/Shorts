@@ -69,6 +69,7 @@ luck-05-okene-kit.mp4 (Bruce / Ricks Clips kit, 39 MB). Zelva = build/share/luck
 - Day 1 LIVE on YouTube 21 Dec 20:35:05 UTC: https://youtube.com/shorts/9Maxr5DGalA (Buffer worked first try this time).
 - Owner 21 Dec: "Send Day 2 first" -> when the Alkemade video is done, send it to the owner and WAIT for the OK before Drive/Buffer.
 - Owner 21 Dec: "make a better version of Day 2 with better camera movements" -> builder told: apply zelva-camera v1-v3 fully, big visible moves every shot (crash push-ins, pull-back reveals, orbits, crane through branches, dolly zoom, tumbling fall cam, whip transitions), plus a start/end framing check per shot.
+- Owner 21 Dec: "start making day 3, dont upload" -> Day 3 (new count) = Ann Hodges (meteorite), episodes/luck-07-zelva, voice run 50909270892, second builder in worktree /home/user/wt-day3 (branch day3-hodges, merge later), full render waits for Day 2. Owner also said: keep ALL old videos (delete nothing).
 
 ---------------------------------------------------------------------------------------------------------------
 # (history below)
