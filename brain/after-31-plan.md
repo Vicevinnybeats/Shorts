@@ -408,3 +408,9 @@ owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the
   "5 - Trapped at the Bottom of the Sea for 3 Days (post).mp4" id 1GfI7f8ENTdl1PAmpsAsk_0Tgxmw-iKB7 (85.65 MB, shared by link;
   staging 169Lkh2P... trashed). Buffer 22 Dec 19:00 UTC: YouTube 6b2989e937af2ee42f097d34, Instagram 6b2989f642c678e3890066f9.
   TikTok add TIMED OUT (60 s) -> unknown; not retried (duplicate risk); owner to check Buffer TikTok. Texts: episodes/luck-05-full/post.txt.
+- 21 Dec 20:23 UTC: owner "upload already the first video today and it count again as day 1" -> confirmed: post the Zelva
+  Okene video NOW, counted as DAY 1 OF A NEW COUNT (Zelva look). Buffer 21 Dec 20:35 UTC: YouTube 6b298ad41eefaf90420d9e0f,
+  Instagram 6b298ae11d2449b04f09e099, TikTok 6b298aed952d1c46e703372e (same Drive file 1GfI7f8E..., same texts).
+  Owner must DELETE the 22 Dec 19:00 posts (YT 6b2989e9..., IG 6b2989f6..., and the TikTok one: the timed-out call
+  probably did go through, Zapier showed an earlier run run_e803158e) to avoid duplicates. Check YouTube ~20:46 UTC.
+  New numbering: Okene = Day 1 (new count). Next video = Day 2 (new count).

@@ -1,4 +1,4 @@
-# HANDOFF - START HERE in a new chat (updated 2026-12-21 ~20:45 UTC)
+# HANDOFF - START HERE in a new chat (updated 2026-12-21 ~20:30 UTC, Day 1 recount)
 Read this block first, then channel-rules.md, feedback.md, mistakes.md, after-31-plan.md. Everything older below the line is history.
 
 ## 1. Where things live
@@ -22,17 +22,16 @@ Read this block first, then channel-rules.md, feedback.md, mistakes.md, after-31
 - Buffer -> YouTube failed on the first try 3 days running: check ~10 min after each 19:00 UTC slot; re-queue only with OK.
 - Use mybrain (`mybrain query ...`) before searching code; keep mybrain-out/ out of commits.
 
-## 3. Where Day 5 stands (Harrison Okene, 60 h in an air pocket on the sea floor)
-OWNER CHOSE THE ZELVA VERSION (21 Dec ~20:30 UTC). QUEUED for 22 Dec 19:00 UTC (20:00 Brussels):
+## 3. NEW COUNT: the Zelva Okene video is DAY 1 (owner, 21 Dec 20:23 UTC)
+Owner: "upload already the first video today and it count again as day 1". The Harrison Okene video (Zelva look) is
+posted TODAY and is Day 1 of a fresh count. The next video is Day 2. (Old Days 1-4 stay live on the channel.)
 - Drive main folder: "5 - Trapped at the Bottom of the Sea for 3 Days (post).mp4" id 1GfI7f8ENTdl1PAmpsAsk_0Tgxmw-iKB7
-  (85,653,762 bytes = local file, shared by link). Staging copy 169Lkh2P... trashed.
-- Buffer: YouTube 6b2989e937af2ee42f097d34, Instagram 6b2989f642c678e3890066f9 (both status "buffer", 19:00 UTC).
-- TikTok: the Buffer call TIMED OUT -> outcome UNKNOWN. Do NOT re-add blind (duplicate risk). Owner checks the Buffer
-  TikTok channel; add it only if it is missing (same Drive link, same IG caption, 2026-12-22T19:00:00Z).
-- Texts: LittleEpicShorts episodes/luck-05-full/post.txt (YT title "Trapped at the Bottom of the Sea for 3 Days... and He
-  Survived 🌊 #shorts", description + channel footer; IG/TikTok caption "60 hours in an air pocket ...").
-- 22 Dec ~19:10 UTC: check YouTube (search forMine). Buffer -> YouTube failed on the first try Days 2, 3, 4: if missing,
-  ask the owner, then re-queue YouTube only and have the owner delete the stuck post.
+  (85,653,762 bytes, shared by link). Texts: LittleEpicShorts episodes/luck-05-full/post.txt.
+- Buffer 21 Dec 20:35 UTC: YouTube 6b298ad41eefaf90420d9e0f, Instagram 6b298ae11d2449b04f09e099, TikTok 6b298aed952d1c46e703372e.
+- DUPLICATES TO DELETE (owner, in Buffer): the 22 Dec 19:00 UTC posts of the same video: YouTube 6b2989e937af2ee42f097d34,
+  Instagram 6b2989f642c678e3890066f9, and probably a TikTok one (that call timed out but likely went through).
+- Check YouTube ~20:46 UTC (search forMine). Buffer -> YouTube failed on the first try before: if missing, ask the owner,
+  then re-queue YouTube only.
 The other two cuts (not used, kept as options): build/share/luck-05-okene-emo.mp4 (animation-engine 3D, 48 MB) and
 luck-05-okene-kit.mp4 (Bruce / Ricks Clips kit, 39 MB). Zelva = build/share/luck-05-okene-zelva.mp4 (86 MB).
 - If the MP4s are gone (new container): the owner has the sent copies, or re-render (~1.3 h each):
@@ -52,8 +51,8 @@ luck-05-okene-kit.mp4 (Bruce / Ricks Clips kit, 39 MB). Zelva = build/share/luck
   (late upload? Buffer retry?) and tell the owner. Nothing posted 20 + 21 Dec (Day 5 waiting for the owner's choice).
 
 ## 5. Open items for the next chat
-1. Day 5 TikTok post: confirm with the owner it exists in Buffer (call timed out). 22 Dec 19:10 UTC: check Day 5 is live on YouTube.
-   Next: Day 6 (Alkemade, no parachute) in the Zelva look if the owner wants it; send it, wait for OK, then queue.
+1. Owner deletes the duplicate 22 Dec Buffer posts (section 3). Confirm Day 1 is live on YouTube/IG/TikTok.
+   Next: Day 2 of the new count (Zelva look?) -> send to owner, wait for OK, then queue.
 2. Look into Day 4's 12 views (YouTube Analytics, traffic source) and report.
 3. Daily analytics run was missed on 20 Dec (session idle); last comment check 21 Dec 20:20 UTC: nothing new.
 4. Unanswered question to the owner: test the cartoon-shorts-kit style for Day 6?
