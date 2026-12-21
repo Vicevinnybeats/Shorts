@@ -404,3 +404,7 @@ owner: wait until Days 1-7 are live (~22-23 Dec), then build it in 16:9 from the
   (Buffer post 6b26f0b2022ec347b207b6a2, same 92 MB Drive file + same title/text). Owner to delete the stuck 19:31 YouTube
   post (6b26da29679b841371005362) in Buffer to avoid a duplicate. Live check scheduled ~21:13.
 - 19 Dec 21:08:33 UTC: Day 4 LIVE on YouTube after the YouTube-only re-queue: https://youtube.com/shorts/uli5Lht1qg0 . Owner still has to delete the stuck 19:31 YouTube post in Buffer (duplicate risk). Pattern: Buffer -> YouTube fails on the first try 3 days running; the re-queue works.
+- 21 Dec ~20:30 UTC: owner picked the ZELVA version of Day 5 (of emo / kit / zelva). Drive main folder
+  "5 - Trapped at the Bottom of the Sea for 3 Days (post).mp4" id 1GfI7f8ENTdl1PAmpsAsk_0Tgxmw-iKB7 (85.65 MB, shared by link;
+  staging 169Lkh2P... trashed). Buffer 22 Dec 19:00 UTC: YouTube 6b2989e937af2ee42f097d34, Instagram 6b2989f642c678e3890066f9.
+  TikTok add TIMED OUT (60 s) -> unknown; not retried (duplicate risk); owner to check Buffer TikTok. Texts: episodes/luck-05-full/post.txt.

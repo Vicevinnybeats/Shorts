@@ -1,4 +1,4 @@
-# HANDOFF - START HERE in a new chat (updated 2026-12-21 ~20:30 UTC)
+# HANDOFF - START HERE in a new chat (updated 2026-12-21 ~20:45 UTC)
 Read this block first, then channel-rules.md, feedback.md, mistakes.md, after-31-plan.md. Everything older below the line is history.
 
 ## 1. Where things live
@@ -23,13 +23,18 @@ Read this block first, then channel-rules.md, feedback.md, mistakes.md, after-31
 - Use mybrain (`mybrain query ...`) before searching code; keep mybrain-out/ out of commits.
 
 ## 3. Where Day 5 stands (Harrison Okene, 60 h in an air pocket on the sea floor)
-NOT queued. Owner must choose ONE of three versions (all 94.4 s, same emotional Qwen "Aiden" voice + fx + music):
-| file (build/share/) | look | size |
-|---|---|---|
-| luck-05-okene-emo.mp4 | animation-engine 3D + Zelva v3 camera (earlier style) | 48 MB |
-| luck-05-okene-kit.mp4 | Bruce / Ricks Clips kit: bean-head cards in a three.js world | 39 MB |
-| luck-05-okene-zelva.mp4 | Zelva kit look: ink caricatures, cobalt/peach grade, grain, yellow captions | 86 MB |
-- Posting text for Day 5: after-31-plan.md (line "Day 5: 60 hours in the dark ..."). Queue at 19:00 UTC on the day the owner says.
+OWNER CHOSE THE ZELVA VERSION (21 Dec ~20:30 UTC). QUEUED for 22 Dec 19:00 UTC (20:00 Brussels):
+- Drive main folder: "5 - Trapped at the Bottom of the Sea for 3 Days (post).mp4" id 1GfI7f8ENTdl1PAmpsAsk_0Tgxmw-iKB7
+  (85,653,762 bytes = local file, shared by link). Staging copy 169Lkh2P... trashed.
+- Buffer: YouTube 6b2989e937af2ee42f097d34, Instagram 6b2989f642c678e3890066f9 (both status "buffer", 19:00 UTC).
+- TikTok: the Buffer call TIMED OUT -> outcome UNKNOWN. Do NOT re-add blind (duplicate risk). Owner checks the Buffer
+  TikTok channel; add it only if it is missing (same Drive link, same IG caption, 2026-12-22T19:00:00Z).
+- Texts: LittleEpicShorts episodes/luck-05-full/post.txt (YT title "Trapped at the Bottom of the Sea for 3 Days... and He
+  Survived 🌊 #shorts", description + channel footer; IG/TikTok caption "60 hours in an air pocket ...").
+- 22 Dec ~19:10 UTC: check YouTube (search forMine). Buffer -> YouTube failed on the first try Days 2, 3, 4: if missing,
+  ask the owner, then re-queue YouTube only and have the owner delete the stuck post.
+The other two cuts (not used, kept as options): build/share/luck-05-okene-emo.mp4 (animation-engine 3D, 48 MB) and
+luck-05-okene-kit.mp4 (Bruce / Ricks Clips kit, 39 MB). Zelva = build/share/luck-05-okene-zelva.mp4 (86 MB).
 - If the MP4s are gone (new container): the owner has the sent copies, or re-render (~1.3 h each):
   - kit: download https://bruce-stickstyle.pages.dev/assets/ricksclips-style-kit.zip, `python3 tools/new_project.py okene`,
     then follow LittleEpicShorts pipeline/kit/okene/README.md (patch render.mjs to load playwright via createRequire from
@@ -47,7 +52,8 @@ NOT queued. Owner must choose ONE of three versions (all 94.4 s, same emotional 
   (late upload? Buffer retry?) and tell the owner. Nothing posted 20 + 21 Dec (Day 5 waiting for the owner's choice).
 
 ## 5. Open items for the next chat
-1. Owner picks the Day 5 version -> Drive main folder 1YEB0M-8xNapliuDjuRkxJrXCiY1bOWiw + Buffer 19:00 UTC (only after OK).
+1. Day 5 TikTok post: confirm with the owner it exists in Buffer (call timed out). 22 Dec 19:10 UTC: check Day 5 is live on YouTube.
+   Next: Day 6 (Alkemade, no parachute) in the Zelva look if the owner wants it; send it, wait for OK, then queue.
 2. Look into Day 4's 12 views (YouTube Analytics, traffic source) and report.
 3. Daily analytics run was missed on 20 Dec (session idle); last comment check 21 Dec 20:20 UTC: nothing new.
 4. Unanswered question to the owner: test the cartoon-shorts-kit style for Day 6?
