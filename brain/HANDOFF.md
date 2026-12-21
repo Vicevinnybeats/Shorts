@@ -1,3 +1,63 @@
+# HANDOFF - START HERE in a new chat (updated 2026-12-21 ~20:30 UTC)
+Read this block first, then channel-rules.md, feedback.md, mistakes.md, after-31-plan.md. Everything older below the line is history.
+
+## 1. Where things live
+- Brain (rules, facts, logs): repo Vicevinnybeats/Shorts, folder brain/. Branch claude/dazzling-bohr-1cenfq.
+  Commit: `cd /home/user/shorts && git add brain && git commit -qm "..." && git push -q origin claude/dazzling-bohr-1cenfq`
+- Code: repo Vicevinnybeats/LittleEpicShorts (PUBLIC, never commit secrets or study frames), same branch.
+  Code commits end with the Co-Authored-By + Claude-Session lines. No PRs unless the owner asks.
+- Never touch Vicevinnybeats/Vinny-Portal-website or any other repo.
+- build/ is gitignored: rendered MP4s live only in the session container (and the copies sent to the owner).
+- Channel: "Survived Anyway", YouTube UCHqKyg0VL--pUm6gAz6p9fA. Owner in Europe/Brussels (UTC+1).
+
+## 2. Owner's standing rules (short)
+- Free tools only. No paid AI APIs, no API keys. Higgsfield credits = never (balance 0). ElevenLabs = never.
+- Never publish, upload or queue anything without the owner's explicit OK. One day at a time; send each video and wait.
+- True stories: every fact 2+ sources (brain/epNN-*-facts.md), survivor is the hero, no gore, no logos/flags, re-hooks TRUE.
+- Picture: text inside the frame, real body motion in every shot, check every still (faces not blocked).
+- Sound: voice first, music low (~-26 LUFS under voice), final ~-14 LUFS. Posting files < 100 MB (crf 18, maxrate 7M).
+- Comment replies: 4-18 words, no periods, no emojis between phrases, religion-neutral, answer replies in threads too.
+  Never reply to "Both lol" (thread UgzhHC0lg1XQyBXneup4AaABAg): owner declined.
+- Never retry: YouTube thumbnail update (denied), ElevenLabs, GitHub release create/delete/edit (403).
+- Buffer -> YouTube failed on the first try 3 days running: check ~10 min after each 19:00 UTC slot; re-queue only with OK.
+- Use mybrain (`mybrain query ...`) before searching code; keep mybrain-out/ out of commits.
+
+## 3. Where Day 5 stands (Harrison Okene, 60 h in an air pocket on the sea floor)
+NOT queued. Owner must choose ONE of three versions (all 94.4 s, same emotional Qwen "Aiden" voice + fx + music):
+| file (build/share/) | look | size |
+|---|---|---|
+| luck-05-okene-emo.mp4 | animation-engine 3D + Zelva v3 camera (earlier style) | 48 MB |
+| luck-05-okene-kit.mp4 | Bruce / Ricks Clips kit: bean-head cards in a three.js world | 39 MB |
+| luck-05-okene-zelva.mp4 | Zelva kit look: ink caricatures, cobalt/peach grade, grain, yellow captions | 86 MB |
+- Posting text for Day 5: after-31-plan.md (line "Day 5: 60 hours in the dark ..."). Queue at 19:00 UTC on the day the owner says.
+- If the MP4s are gone (new container): the owner has the sent copies, or re-render (~1.3 h each):
+  - kit: download https://bruce-stickstyle.pages.dev/assets/ricksclips-style-kit.zip, `python3 tools/new_project.py okene`,
+    then follow LittleEpicShorts pipeline/kit/okene/README.md (patch render.mjs to load playwright via createRequire from
+    /opt/node-tools/node_modules/playwright/index.js). Captions: pipeline/kit/okene/words.json.
+  - zelva: same project copied to okene_zelva + pipeline/kit/okene_zelva (zel.js appended to web/toon.js, story.js, main.js),
+    captions with the Zelva kit's tools/captions.py (needs {"words": [...]}) and Poppins-ExtraBold (google/fonts on GitHub).
+  - audio: voice episodes/luck-05-emo-b/voice_spliced.wav; fx pipeline/three/sfx_real_ep5ae.py --warp; mix pipeline/audio/mix_real.py.
+- Kits: Bruce kit (MIT, @caesarscales) and Zelva kit (zelva-kit.pages.dev, MIT, @nicoovance). Both hosts are on the env allowlist.
+  The Zelva kit's own pipeline is paid (Higgsfield + ElevenLabs): only its look rules + captions are used. Its reference
+  frames of Zelva videos are private study material: never commit or upload them.
+
+## 4. Channel numbers (21 Dec 20:20 UTC, videos.list)
+- Day 1 mOYTwTCtKaM (16 Dec): 970 views, 28 likes. Day 2 h3127B4Ri-M (17 Dec): 1301 views, 58 likes, 9 comments.
+- Day 3 DG5k1r5Rjxs (18 Dec): 1243 views, 25 likes. Day 4 uli5Lht1qg0 (19 Dec 21:08): only 12 views after 2 days -> check why
+  (late upload? Buffer retry?) and tell the owner. Nothing posted 20 + 21 Dec (Day 5 waiting for the owner's choice).
+
+## 5. Open items for the next chat
+1. Owner picks the Day 5 version -> Drive main folder 1YEB0M-8xNapliuDjuRkxJrXCiY1bOWiw + Buffer 19:00 UTC (only after OK).
+2. Look into Day 4's 12 views (YouTube Analytics, traffic source) and report.
+3. Daily analytics run was missed on 20 Dec (session idle); last comment check 21 Dec 20:20 UTC: nothing new.
+4. Unanswered question to the owner: test the cartoon-shorts-kit style for Day 6?
+5. Scheduled tasks (they fire into the session that created them; recreate in a new chat if needed):
+   - comment replies every 2 h at :01 UTC (trig_01HKVKr3eNYnZCSoVmpL7dF7)
+   - daily analytics + next-day build at 20:43 Brussels (trig_01DAKCNa7MD8BfxuNWAu6srm)
+   - week-1 review 23 Dec (trig_01HsMMr28dHhbkLRkgGTsiMg)
+
+---------------------------------------------------------------------------------------------------------------
+# (history below)
 # HANDOFF - where we left off (2026-11-21 16:05 UTC) - read this FIRST in a new chat (owner wants: brain, not chat history)
 Work branch: claude/determined-feynman-hahwfr (NOT merged to main; render on this branch). Repo is PUBLIC.
 
