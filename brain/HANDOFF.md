@@ -61,6 +61,13 @@ luck-05-okene-kit.mp4 (Bruce / Ricks Clips kit, 39 MB). Zelva = build/share/luck
    - daily analytics + next-day build at 20:43 Brussels (trig_01DAKCNa7MD8BfxuNWAu6srm)
    - week-1 review 23 Dec (trig_01HsMMr28dHhbkLRkgGTsiMg)
 
+## 6. Session 21 Dec ~20:30 UTC (new chat, LittleEpicShorts branch claude/gallant-keller-9v6twk)
+- New cloud environment "Survived Anyway shorts" (personal, both repos) allows bruce-stickstyle.pages.dev + zelva-kit.pages.dev.
+- Day 2 (new count) = Nicholas Alkemade in the Zelva look: episodes/luck-06-zelva (script, qwen.json Aiden per-line emotion,
+  post.txt). Voice: qwen_voice.yml run 50891987665. One builder agent builds pipeline/kit/alkemade_zelva ->
+  build/share/luck-06-alkemade-zelva.mp4. Owner 21 Dec 20:29: "check day 1 and upload it today when finished".
+- Day 1 Buffer posts are at 20:35 UTC: a check at 20:30 showed it missing only because it was not due yet. Check ~20:46.
+
 ---------------------------------------------------------------------------------------------------------------
 # (history below)
 # HANDOFF - where we left off (2026-11-21 16:05 UTC) - read this FIRST in a new chat (owner wants: brain, not chat history)
