@@ -253,3 +253,22 @@ hidden detail to rewatch for; pinned comment with two sides; optional Part 2 tea
   and kept short. When the shot ends on a person, they arrive in the center.
 - Check before every full render: project the head position to screen for EVERY frame (centercheck) and fail any
   shot where the head leaves the 35-65 % box or the frame; plus start/middle/end sheets looked at by eye.
+
+## RULE (owner 22 Dec): beomap-lab "zelva-animated" skill + the centering rule, for every video from now on
+Source: https://github.com/hieudvu/beomap-lab (MIT) skills/zelva-animated (SKILL.md + shot-vocabulary.md), measured
+from 13 Zelva Shorts. Installed in ~/.claude/skills/zelva-animated. Its AI-video prompting part is not used (we render
+free in the kit); its GRAMMAR is the rule:
+- Camera = HOLD -> ONE FAST MOVE -> HOLD. About half the shots are pure holds; the rest one named fast move each
+  (push-in on a face/prop, zoom, truck with a mover, pedestal, pull-out at the end). Never a drift through the whole
+  shot, never a crash zoom at 0 s (hold first). Measure with optical flow: camera moving in 45-51 % of frames,
+  FAST in 15-26 %. (This replaces the 20 Dec "every shot gets a big move" note.)
+- A new composition every 2-3 s (~26-34 shots for 85-95 s), hard cuts on the first word of a caption phrase; whip
+  only when both shots move the same way. No dip to black (fade only for literal darkness).
+- Beats: hook = ONE held CU/ECU of the extreme action (no establishing shot first); who/where WS once then MS;
+  inciting = push-in on the decision; escalation densest (~2 s); twist = one longer hold + reaction ECU; payoff = low
+  backlit hero WS + short pull-out; final line slow, held, fewest cuts.
+- Sizes ~ MS 38 % / WS 25 % / CU 23 % / ECU 7 % / MCU 5 %; eye level ~77 %, low 14 %, high 6 %, top-down 3 %.
+- Lower ~25 % of every frame calm; captions heavy rounded sans, yellow ~#F2D600, thin dark outline, centred at ~78 %
+  height, 1-3 words, digits as digits. Numbers as in-world props, no charts.
+- Music bed never silent (drop its level, never dead air); swells at setup->conflict, 3-5 s before the payoff, final line.
+- PLUS the centering rule above: the person is in frame and centered (head 35-65 % width) for the whole shot.
