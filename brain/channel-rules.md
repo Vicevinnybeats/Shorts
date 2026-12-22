@@ -272,3 +272,7 @@ free in the kit); its GRAMMAR is the rule:
   height, 1-3 words, digits as digits. Numbers as in-world props, no charts.
 - Music bed never silent (drop its level, never dead air); swells at setup->conflict, 3-5 s before the payoff, final line.
 - PLUS the centering rule above: the person is in frame and centered (head 35-65 % width) for the whole shot.
+
+## RULE (owner 22 Dec): ONE VIDEO AT A TIME
+"Make videos one at a time so I can correct." Build and send ONE day, wait for the owner's corrections/OK, apply them,
+and only then start the next day. Never build two days in parallel. (Day 3 Hodges paused until Day 2 is approved.)
