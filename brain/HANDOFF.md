@@ -296,3 +296,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 22 Dec 19:12 UTC: Day 4 v1 finished and sent (build/share/day04-hudson-v1.mp4, 53 s). v2 being made: whole plane landing, smoke, runways, birds, clock. Not uploaded. Day 2 was NOT yet on YouTube at 19:11 UTC (scheduled 19:00).
 - 22 Dec 19:12 UTC check: Day 2 still NOT on YouTube, no duplicates posted. Re-check at ~19:25 UTC. Nothing re-queued.
 - 22 Dec 19:25 UTC: Day 2 STILL not on YouTube (25 min late). Asked the owner what Buffer shows. Nothing re-queued.
+- 22 Dec ~19:27 UTC: owner APPROVED scheduling the IMPROVED Day 4 (v2) for 24 Dec 19:00 UTC on YT/IG/TikTok, once v2 is finished and checked by me (post text: LittleEpicShorts episodes/day04-hudson/post.txt). Day 5 and Joe Simpson: no upload OK yet.
