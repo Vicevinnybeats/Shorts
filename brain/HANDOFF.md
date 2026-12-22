@@ -262,3 +262,10 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - beomap grammar: flow moving 46.1 %, fast 17.4 %, 34 cuts; centercheck 0 fails.
 - Known weak: "The plane" caption hard to read in the fighter shot; he is tiny in dark/forest; certificate caption low contrast.
 - Waiting on owner corrections + OK. Day 3 still paused. Nothing posted.
+
+### 22 Dec: owner dropped Alkemade as Day 2, GO on Ann Hodges as the new Day 2
+- Owner: did not like the Qwen voice, captions too small, disliked the Alkemade story; "Make the whole video ... new voice ... viral ... look at the length ... start making it".
+- New Day 2 = episodes/day02-hodges (LittleEpicShorts): ~50 s, landlady/lawsuit angle, title "Her Landlady Sued Her Over A Space Rock".
+- Voice: Chatterbox (MIT) via qwen_voice.yml ("engine": "chatterbox" in qwen.json), run 14 -> release qwen-day02-hodges-14.
+- Builder a4c71532014bce8e5 makes build/share/day02-hodges-v1.mp4 (captions ~104 px). Alkemade v3 stays saved. Day 3 next = Laura Buxton.
+- Send to owner, wait for OK. Nothing posted.
