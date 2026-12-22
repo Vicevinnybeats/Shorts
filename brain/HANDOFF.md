@@ -283,3 +283,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
   posts exist (2 YT, 1 IG, 1 TikTok), contents unknown, asked the owner to look. Check YouTube ~19:12 UTC.
 - Buffer needs https://drive.google.com/uc?export=download&id=<id>; the normal /view link is refused.
 - RULE owner 22 Dec: TikTok always exactly 5 hashtags.
+- 22 Dec: owner says the other waiting Buffer posts are deleted; only Day 2 should go out at 19:00 UTC (not checkable from here).
