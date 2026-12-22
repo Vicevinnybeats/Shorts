@@ -274,3 +274,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
   My notes: ~5 s without a person (bang, ceiling/radio, scale); rock hangs in the air ~1.5 s in the hook; reporter shown on the word "Police."; tug + "whose rock" shots have small faces.
 - 22 Dec: owner "fix the weak spots and send it again" -> v2 in progress (builder a4c71532014bce8e5): faster hook, person in every shot, policeman on "Police.", bigger faces in pair shots, captions ~118 px. Output build/share/day02-hodges-v2.mp4.
 - 22 Dec: owner "start making day 3 but dont upload" -> Day 3 = Laura Buxton, ~45 s, title "Her Balloon Flew 140 Miles To Find Her", Michael 1.12. Worktree /home/user/wt-buxton (branch day03-buxton). Never post without OK.
+- 22 Dec: long-form research done (brain/longform-research-2026-12-22.md), 6 ideas given, WAITING for the owner's pick. Build nothing long until then.
+- 22 Dec: caption lesson: ASS Fontsize is NOT the drawn size (Poppins 118 draws ~70 px). Set Fontsize so the DRAWN em is ~118. Sent to the Day 2 and Day 3 builders.
