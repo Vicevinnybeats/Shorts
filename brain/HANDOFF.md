@@ -284,3 +284,6 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - Buffer needs https://drive.google.com/uc?export=download&id=<id>; the normal /view link is refused.
 - RULE owner 22 Dec: TikTok always exactly 5 hashtags.
 - 22 Dec: owner says the other waiting Buffer posts are deleted; only Day 2 should go out at 19:00 UTC (not checkable from here).
+- 22 Dec: owner "Joe Simpson, start making it but dont upload" -> LONG VIDEO 1. New script LittleEpicShorts episodes/lf01-joe-v2 (10 chapters, 1647 words, cold open = the knife), Michael 1.06, 16:9,
+  kit look, worktree /home/user/wt-joe (branch lf01-joe-v2), builder makes sets/cast first, full render AFTER Day 3 is done. Old ink version (episodes/lf01-joe-simpson, pipeline/three/src/lf01.js) kept.
+  Fact fixes: "without a doubt" = Red Bull interview; "they thought it was a dog" = Red Bull; nothing invented. NEVER upload without OK.
