@@ -256,3 +256,9 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
   1080x1920/30 fps, -14.0 to -14.4 LUFS. All 31 sent to the owner to watch. Day 22 = Shackleton's Endurance (swapped,
   Prosperi's story is contested). Hourly scheduled task disabled. WAITING: the owner's verdict on the 31 videos, and which
   to upload to Drive (replace 1-6, add 7-31 with post txt; brain/drive.md flow). Then after-31-plan.md (channel name, Zapier, analytics).
+
+### 22 Dec ~11:25 UTC: Day 2 v3 sent to owner
+- File: LittleEpicShorts/build/share/day02-alkemade-v3.mp4 (93.36 s, 84.6 MB, -14.0 LUFS, TP -2.0). Code: pipeline/kit/alkemade_zelva (commits 9349b8f, 0c26b72, 1582c44).
+- beomap grammar: flow moving 46.1 %, fast 17.4 %, 34 cuts; centercheck 0 fails.
+- Known weak: "The plane" caption hard to read in the fighter shot; he is tiny in dark/forest; certificate caption low contrast.
+- Waiting on owner corrections + OK. Day 3 still paused. Nothing posted.
