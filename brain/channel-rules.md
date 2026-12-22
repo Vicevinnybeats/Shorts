@@ -241,3 +241,15 @@ hidden detail to rewatch for; pinned comment with two sides; optional Part 2 tea
   (template: LittleEpicShorts episodes/luck-03-v6c/shots.json; Days 4-31 shots.json already switched; voice.yml default Fenrir).
 - Style = feelings per story beat + "vary pace and pitch, never monotone" + brisk ~2.8 w/s, short breaths. Never "calm/steady".
 - After TTS: revoice.py prep (hook pauses <= 0.4 s, rest <= 0.7 s). Rasalgethi / Algieba are retired for this channel.
+
+## RULE (owner 22 Dec, after Day 2 Alkemade + Day 3 Hodges): THE PERSON IS ALWAYS ON CAMERA, IN THE CENTER
+- "The persons are not always on camera, make them again in the center always, note that."
+- Every shot that has a person: the main person (hero, or the one the line is about) stays fully in frame and near the
+  CENTER for the WHOLE shot (start, middle, end, every frame): head centre at 35-65 % of the frame width, face in the
+  middle band (25-60 % of the height, above the captions), head never cut by an edge, never hidden by props.
+- Cameras look AT the person (look target = the person's head/chest, following them when they move or fall);
+  big moves (push, pull, orbit, crane, whip) are built around that target, not around the set.
+- Shots without a person (establishing sky/plane/house) are allowed only where the script line is about that place,
+  and kept short. When the shot ends on a person, they arrive in the center.
+- Check before every full render: project the head position to screen for EVERY frame (centercheck) and fail any
+  shot where the head leaves the 35-65 % box or the frame; plus start/middle/end sheets looked at by eye.
