@@ -275,4 +275,4 @@ free in the kit); its GRAMMAR is the rule:
 
 ## RULE (owner 22 Dec): ONE VIDEO AT A TIME
 "Make videos one at a time so I can correct." Build and send ONE day, wait for the owner's corrections/OK, apply them,
-and only then start the next day. Never build two days in parallel. (Day 3 Hodges paused until Day 2 is approved.)
+and only then start the next day. Never build two days in parallel. (Day 3 Hodges paused until Day 2 is approved.) Day 3 v3 prepared + checked (day3-hodges 0f72f11, 35 shots, centercheck pass); to resume: cd /home/user/wt-day3 && bash pipeline/kit/hodges_zelva/hodges_render.sh all.
