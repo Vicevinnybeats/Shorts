@@ -75,3 +75,13 @@ Every fact in 2+ sources before the script (brain/epNN-<name>-facts.md). If one 
 log it here.
 - 2026-12-15 SWAP (builder B): Day 22 Mauro Prosperi -> Shackleton's Endurance (1914-16, all 28 men survived). Reason:
   the Marathon des Sables founder calls Prosperi's account "a fabrication" (contested story). Facts: ep22-shackleton-facts.md.
+
+## NEW COUNT (owner 22 Dec: "reset the counter by days to restart a new episode") - this is the ONLY numbering now
+Files, Drive names and post texts use the new day number: dayNN-<name> (e.g. build/share/day02-alkemade.mp4).
+The old luck-NN numbers are history only (code folders keep their names).
+- Day 1 = Harrison Okene (live 21 Dec, https://youtube.com/shorts/9Maxr5DGalA)
+- Day 2 = Nicholas Alkemade (was luck-06) - being re-made (skill + centering)
+- Day 3 = Ann Hodges (was luck-07) - being re-made (skill + centering)
+- Day 4 = next story, in the old idea order: Laura Buxton (balloon), then Flight 1549, Apollo 13, Petrov, Chile miners,
+  Pahlsson, Packard, Joughin, Koepcke, ... (old Days 8-31 order above). Old Days 1-4 (Yamaguchi, Vesna, Violet, Anna)
+  stay live on the channel and are not re-counted.
