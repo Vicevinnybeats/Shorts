@@ -277,3 +277,9 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 22 Dec: long-form research done (brain/longform-research-2026-12-22.md), 6 ideas given, WAITING for the owner's pick. Build nothing long until then.
 - 22 Dec: caption lesson: ASS Fontsize is NOT the drawn size (Poppins 118 draws ~70 px). Set Fontsize so the DRAWN em is ~118. Sent to the Day 2 and Day 3 builders.
 - 22 Dec: Day 2 v2 (day02-hodges-v2.mp4, 45 s, 41 MB, captions drawn ~118 px) checked and SENT to the owner. WAITING for OK; not posted. Code merged (1366887).
+- 22 Dec 14:3x UTC: owner "Approve and post Day 2". Drive main folder "Day 2 - Her Landlady Sued Her Over A Space Rock.mp4" id 1GsfWCXUDKcYJmY7I71kOKkVonQrmq6PE
+  (41 MB, anyone with link; staging 1oxcb-TJqPGA7t2IBTveIapWh8Gt7ZZF6). Buffer 22 Dec 19:00 UTC: YouTube 6b2a88cda05ddb036b0537a4,
+  Instagram 6b2a88e199814e920f03f6a2, TikTok 6b2a88e9bd45b4f5e10c4566. buffer_count after adding: YT 3, IG 2, TikTok 2 -> OTHER scheduled
+  posts exist (2 YT, 1 IG, 1 TikTok), contents unknown, asked the owner to look. Check YouTube ~19:12 UTC.
+- Buffer needs https://drive.google.com/uc?export=download&id=<id>; the normal /view link is refused.
+- RULE owner 22 Dec: TikTok always exactly 5 hashtags.
