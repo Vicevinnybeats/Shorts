@@ -276,3 +276,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 22 Dec: owner "start making day 3 but dont upload" -> Day 3 = Laura Buxton, ~45 s, title "Her Balloon Flew 140 Miles To Find Her", Michael 1.12. Worktree /home/user/wt-buxton (branch day03-buxton). Never post without OK.
 - 22 Dec: long-form research done (brain/longform-research-2026-12-22.md), 6 ideas given, WAITING for the owner's pick. Build nothing long until then.
 - 22 Dec: caption lesson: ASS Fontsize is NOT the drawn size (Poppins 118 draws ~70 px). Set Fontsize so the DRAWN em is ~118. Sent to the Day 2 and Day 3 builders.
+- 22 Dec: Day 2 v2 (day02-hodges-v2.mp4, 45 s, 41 MB, captions drawn ~118 px) checked and SENT to the owner. WAITING for OK; not posted. Code merged (1366887).
