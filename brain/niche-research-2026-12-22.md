@@ -8,7 +8,7 @@
 - Anna (uli5Lht1qg0): 0 views from the Shorts feed (7 tracked: 4 channel page, 3 search). Never distributed; cause unknown.
 - Okene (9Maxr5DGalA): 494 views, 22 likes in the first ~day.
 ## Niche
-- Of 40 sampled survival Shorts about 30 sit at 1.1k-1.6k views, whatever their age: looks like a test-audience ceiling. So do we.
+- Of 40 sampled survival Shorts 33 sit at 1.1k-1.6k views, whatever their age: looks like a test-audience ceiling. So do we.
 - Same stories everywhere (Koepcke, Okene, Vulovic, Jessop, Yamaguchi, Sullivan, Alkemade, Hodges), titled "... and Survived".
 - Breakouts: Zelva (47.5k subs, 14.6M views, 23 videos since 17 Nov), Seven Story (30 s, first person, 0.8-3.8M),
   Lore Konnect spy (5.0M), Lumiveils (4.5M), Emu Radium Girls (2.6M), Clunkworks "Why a Soldier Spat..." (715k).
@@ -19,3 +19,6 @@
 2. Title hides the outcome (question or paradox), no "and Survived".
 3. First 15 s: action, conflict, open question; no date/name/job. Target > 0.85 at 15 s.
 4. Test a 30-45 s cut against the 90 s format.
+## Ann Hodges check (candidate Day 2)
+- 13 Shorts found (top by views): 4k-822k, median ~33k; 11 of 13 are 45 s or shorter. "Got Sued for Being Hit" = 65k in 2 days.
+- So the story is common but it travels; lead with the landlady/lawsuit, not the survival.
