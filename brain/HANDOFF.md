@@ -269,3 +269,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - Voice: Chatterbox (MIT) via qwen_voice.yml ("engine": "chatterbox" in qwen.json), run 14 -> release qwen-day02-hodges-14.
 - Builder a4c71532014bce8e5 makes build/share/day02-hodges-v1.mp4 (captions ~104 px). Alkemade v3 stays saved. Day 3 next = Laura Buxton.
 - Send to owner, wait for OK. Nothing posted.
+- 22 Dec: owner picked the VOICE = Kokoro am_michael ("1 is good and let it talk a little bit faster and make the video"): speed 1.12, gap 0.22, via pipeline/voice/kokoro_voice.py + episode kokoro.json. Use it for the new videos. Word timing: release qwen-day02-hodges-15. Full render started.
