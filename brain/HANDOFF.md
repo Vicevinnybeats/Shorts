@@ -349,3 +349,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 23 Dec ~13:40 UTC: five-02-sea v2 checked + SENT (use v2; bags closed, cream string). five-05-raft started = all seven are now built or in progress. Running: ice, balloon, button, raft.
 - 23 Dec ~14:15 UTC: five-06-ice v1 (40.4 s) checked + SENT. Cleared re-renderable frames of buxton, hodges v2, hudson, roy, whale, apollo (mp4s kept). Running: balloon, button, raft.
 - 23 Dec ~14:20 UTC: five-04-balloon v1 (40.4 s) checked + SENT. Left: button (video exists, builder checking), raft.
+- 23 Dec ~14:25 UTC: five-07-button v1 (44.5 s) checked + SENT. Only the raft is left (mp4 exists, builder checking).
