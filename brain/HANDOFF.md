@@ -352,3 +352,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 23 Dec ~14:25 UTC: five-07-button v1 (44.5 s) checked + SENT. Only the raft is left (mp4 exists, builder checking).
 - 23 Dec ~14:30 UTC: five-05-raft v1 (39.1 s) SENT; v2 running (no red on lips, arm, rain drops). ALL SEVEN sent. Code of all seven merged + pushed on claude/gallant-keller-9v6twk.
   PROPOSED plan (NO OK YET), Buffer, 24 h + 5 min apart, Brussels: Sat 26 21:05 ice | Sun 27 21:10 sea v2 | Mon 28 21:15 button | Tue 29 21:20 prints | Wed 30 21:25 bus | Thu 31 21:30 balloon | Fri 1 Jan 21:35 raft v2. Post texts in episodes/five-0N-*/post.txt. Cable car film Sun 27 18:00 also waits for OK + thumbnail.
+- 23 Dec ~14:35 UTC: five-05-raft v2 checked + SENT (use v2), code merged + pushed. All seven final; waiting for the owner OK on the plan above.
