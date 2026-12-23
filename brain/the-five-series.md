@@ -6,7 +6,7 @@ We do NOT copy its characters, names or scenes. Checked by YouTube search 23 Dec
 ## Cast = the five from day04-elevator, always the same clothes and character
 - YOU: the hero (normal here: has a shadow, people look at him). Quick to judge, learns.
 - THE BOY: honest, fast, the best ideas. Nobody listens to him.
-- THE LADY WITH THE BAGS: never lets go of her two bags. RUNNING MYSTERY: what is in them is never shown or said. Bags are always CLOSED (nothing sticks out), unlike the elevator.
+- THE LADY WITH THE BAGS: never lets go of her two bags. RUNNING MYSTERY: what is in them is never shown or said. Bags are always CLOSED (nothing sticks out), unlike the elevator. Standard bag = five_01_bus zadd.js (rolled top, red + blue string); five-03 has a smaller tied one.
 - THE OLD MAN: grumpy, but he knows things.
 - THE WOMAN IN RED: quiet, everybody suspects her, she is always brave.
 
