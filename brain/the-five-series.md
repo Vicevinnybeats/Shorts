@@ -135,4 +135,4 @@ And then... the fifth door opens.
 Would you have stayed?
 (Room: round, five doors, one red button on a stand, a big clock. Never explained who built it.)
 
-## Order to build: 1, 2, 3 first, then 4-7. Each is sent to the owner for review. NOTHING is posted without OK.
+## Order to build: 1, 2, 3 first, then 6 (betrayal then rescue = the 3.6M pattern), 4, 7, 5 (5 last: its "it was you" twist is close to the elevator, so post them far apart). Each is sent to the owner for review. NOTHING is posted without OK.
