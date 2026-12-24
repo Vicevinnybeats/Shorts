@@ -39,3 +39,7 @@ Transcript/video still impossible: YouTube bot check blocks cloud computers. Do 
 - Top comments under the grandma film: love for grandma, he gives up the win to save 30 people. Feeling + heroic choice.
 ## Best direction for 2 Jan (nothing built): "one strange rule" film, 10-15 min, "you" + somebody you love, counter on screen, heroic choice at the end; Shorts from it that stop at the choice (vote).
 Own rule ideas (search for existing ones first): a town where nobody may say your name; every lie makes your house one step smaller; each morning one person forgets you.
+## OWNER 24 Dec: "keep the same video style but another topic and making shorts plus every 2-3 days a long form"
+Checked by YouTube search (10 results each; not proof). EXIST ALREADY, do not make: lies make house smaller, town/names, 100 words left, shadow one day ahead, lighthouse + tide. Not checked (timeout): one person forgets you.
+No same story found: train that never stops and loses one wagon every day (nearest: 60 days on a train, zombies); hotel you can only leave if somebody takes your room; house sinks one step every night (nearest: PlotCubed "Our House Is Sinking Dad Won't Tell Me Why").
+PROPOSED topic: "one place, one strange rule, you have to survive it" (fits Survived Anyway). Rhythm: 1 Short a day + 1 film every 3 days (8-12 min), the Shorts cut from / made for that film, each stops at a choice. Counter on screen. First film proposed: the train. Waiting for owner's go; nothing built.
