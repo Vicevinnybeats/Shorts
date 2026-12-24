@@ -16,3 +16,13 @@ B. Vote story: Shorts that stop at a choice, result opens the next, all parts be
 C. Wordless 60 s life lesson, own story.
 Recommendation: A + B together. First test is already planned: cable car film (you, 100 days) 27 Dec.
 Owner said wait until after 1 Jan: build nothing.
+## Pictures checked 24 Dec (owner allowed www.youtube.com + i.ytimg.com; 1 thumbnail + 3 stills per video, NOT the moving video; no sound)
+Transcript/video still impossible: YouTube bot check blocks cloud computers. Do not use cookies or proxies. Needs the owner to paste the transcript or send the file.
+- Miko, Stick Story, IF Animations, What If Survival: a small COUNTER stays on screen (DAY 90 / AGE 4 MONTHS / NIGHT 100, +1,000,000 years / DAY 100). Our films have none = easiest thing to copy.
+- Very simple character: round white or black head, big eyes, one colour of clothes. Same person on every thumbnail.
+- Thumbnail = one strange picture, 0-3 words or one number (100x, TOO EASY, I CAN'T TALK!).
+- Split-screen choice: "$100,000,000" against "A little boy's life" (Lore Tales, 1.75M) = our hard choice shown in one picture.
+- Captions small and short, 2-4 words, or none. One big word/number at key moments.
+- Simply Wordless: grey world + ONE red thing (phones, blindfolds, strings), one white hero against a crowd, last shot = message ("Look up, live your life") + share icon. Asks for a SHARE, not a like. Our Shorts have 0 shares.
+- Tutorial: thumbnail claims 18M/26M/38M views; the 1,000-pound film I found (Miko) has 8.75M, the 38M not confirmed.
+- Add to idea A+B: counter on screen, one choice as split screen, one colour that stands out, end on something people want to send to a friend.
