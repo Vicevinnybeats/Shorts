@@ -26,3 +26,16 @@ Transcript/video still impossible: YouTube bot check blocks cloud computers. Do 
 - Simply Wordless: grey world + ONE red thing (phones, blindfolds, strings), one white hero against a crowd, last shot = message ("Look up, live your life") + share icon. Asks for a SHARE, not a like. Our Shorts have 0 shares.
 - Tutorial: thumbnail claims 18M/26M/38M views; the 1,000-pound film I found (Miko) has 8.75M, the 38M not confirmed.
 - Add to idea A+B: counter on screen, one choice as split screen, one colour that stands out, end on something people want to send to a friend.
+## Tutorial TEXT analysed 24 Dec (owner pasted the transcript; it stops where the CapCut editing starts, so editing/captions/thumbnail part missing)
+- Opening of the tutorial: 3 money numbers -> 3 proof channels growing in size -> "what are they doing?" -> "no coding, no money, 10 minutes" -> shows the RESULT -> then the steps. Result before explanation.
+- His example (8 clips x 4 s, 30 s, about 60 words, second person): "Imagine getting paid $1,000 for every hour of sleep you give up. You're broke, so you immediately accept. Within weeks ... mansion. But then, you start forgetting things. Turns out, the company was secretly buying your memories. And by the time you become a millionaire, you can't even remember who your daughter is."
+  FORMULA: strange offer -> yes at once -> big reward -> "But then" -> hidden price -> loses the thing the money was for.
+- Steps: prompt gives 10 ideas -> pick -> size -> length -> script, then clips, last frame of a clip = first of the next. We do not need the tools (our 3D kit keeps characters the same already). His clips are 360p AI video; ElevenLabs = never.
+- His ideas are used up: sold-sleep Shorts found: 1.0K-2.1K views each (Heemo 2,118, Stick Theory 1,658, Stickman Warrior 1,089, Stick-iky 1,036). Use the formula, not the idea.
+## TOI = UCcqqp3_AZAzB2Kj782s3_ww, FRENCH (country FR), since 6 Nov 2026, 382K subs, 135.7M views, 34 videos, one a day, 12-26 min
+- Grandma secretly trained you 10 years 33.3M (4 days), choose your speed each morning 21.9M, understand all languages 10.9M, breathe under water 7.1M, jump height 6.6M, body swap with violent father 6.4M, nobody ever saw your face 5.7M, city where SLEEP is forbidden 5.5M, city nobody walks on the ground 5.4M, city where EATING is forbidden 4.4M in <1 day.
+- First 2.5 weeks (crush, locked-in, mafia stories): 140K-860K, except "pay to BREATHE" 3.6M (29 Nov). From 9 Dec on almost all > 2.5M. So: ONE STRANGE RULE beats crush stories. Copy of Miko's weights film did only 827K there.
+- Comments in many languages; likely dubbed audio tracks (not verified).
+- Top comments under the grandma film: love for grandma, he gives up the win to save 30 people. Feeling + heroic choice.
+## Best direction for 2 Jan (nothing built): "one strange rule" film, 10-15 min, "you" + somebody you love, counter on screen, heroic choice at the end; Shorts from it that stop at the choice (vote).
+Own rule ideas (search for existing ones first): a town where nobody may say your name; every lie makes your house one step smaller; each morning one person forgets you.
