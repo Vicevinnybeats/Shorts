@@ -1,0 +1,14 @@
+# rule-01-train: first example of the new topic "one place, one strange rule, survive it" (owner 24 Dec: "Make one complete example of 1 video")
+Finished Short, 40-50 s, 1080x1920, 30 fps. NOT for upload. Worktree /home/user/wt-train, branch rule-01-train. Script: episodes/rule-01-train/lines.json (final; tiny changes only if the voice stumbles, report them).
+SAME LOOK as five-01-bus / day04-elevator, same five characters, same voice, captions and sound method. Read the-five-series.md rules first (all apply).
+## Truth of the story (every picture must fit)
+Night. A long old train (7 passenger wagons + locomotive) that never stops. Each midnight the last wagon is uncoupled and rolls to a stop on the track behind, lights on, people fine. Ahead the bridge is broken. THE WOMAN IN RED pulls the coupling pin every night to save people; nobody knows.
+CLUE 1 (never pointed at): at the first "Click" only a RED SLEEVE and hand pull the pin.
+CLUE 2: the lost wagon behind has its lights ON and stands upright, small and far, from the first night.
+YOU: the hero, in every shot possible, centred. Warm light inside, blue moonlit snow/hills outside.
+## Shots (hard cuts, new shot every 1-1.6 s, camera always gently moving)
+1 First frame, already moving: the whole train on a curve in the night, the last wagon coming loose behind it, YOU at its open door reaching. Whole idea in one picture. 2 wake up, wagon interior, big clock 23:59. 3 run through wagons, lamps swinging, others run too. 4 close: pin pulled (red sleeve), gap opens, YOU jump over, wagon falls back. 5 two quick repeats, each different angle. 6 all five squeeze through one small door, lady with both bags stuck. 7 old man sits down alone, smiles. 8 YOU shout at the door, he points back. 9 wide from the train on a curve: string of lit wagons standing on the track, tiny people waving. 10 YOU realise; the red sleeve again at the edge of the picture. 11 from the locomotive window: broken bridge ahead, gap over a river. No fall shown. 12 last wagon, warm, old man holds the door open. 13 long view through the open doors to the boy asleep at the front. 14 YOU between both doors, looking one way, then the other; split picture left = safe wagon, right = sleeping boy. Last frame should lead back into the first.
+## New here: COUNTER
+Small neat badge at the top inside the safe area (clear of the Shorts buttons and of captions): a little wagon icon and the number of wagons left: 7, then 6 at the first click, 5, 4 at the repeats, 3 at "every night", 2 from line 12. It flips with a small pop and tick sound. Never the same words/number as the caption at that moment.
+## Rules
+No gore, nobody hurt, no logos, flags or readable brands. Wheels on rails, people on the floor, hands and pins whole. No lines, cracks or marks on faces that look like blood. Captions as before. Free tools only, Kokoro am_michael 1.12. Loudness -14 LUFS, peak <= -1 dB, file < 100 MB.
