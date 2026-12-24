@@ -378,3 +378,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - Bridge film 16:52 UTC: all frames rendered, sound mixed, final encode running.
 - 24 Dec 17:10 UTC: bridge film v1 (8:53, 617 MB, -14.1 LUFS) checked + SENT with 3 thumbs (pick 1 TRAPPED suggested). WAITS FOR OK. Then: direct YouTube upload PRIVATE (lf05-bridge-v1.mp4 + srt, title/description in wt-bridge/episodes/lf05-bridge/post.txt), owner sets thumbnail, then public tonight. Code d322653 local on lf05-bridge.
 - 24 Dec 18:38 UTC: bridge film UPLOADED (owner OK 'upload the long form for tonight'): KUSbts_2bYY, private, publishAt 2026-12-24T19:15Z (20:15 Brussels). Never upload again. Owner sets thumbnail (1 TRAPPED suggested). Live check 19:19Z.
+- 24 Dec evening: owner says bridge thumbnail is set and 'i see everything for now' (answer to: is the lamp Short on TikTok in Buffer 2 Jan 21:40) -> treat TikTok lamp as scheduled, do NOT add again.
