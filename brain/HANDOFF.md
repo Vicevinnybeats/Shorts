@@ -365,3 +365,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 23 Dec, OWNER RULE: if views are not better after 1 January, find a NEW IDEA. On 2 Jan bring numbers + (if not better) 3 new ideas with proof. Better = at least one new Short over 3,000 views.
 - 24 Dec: call Short 1,853 views / 46 likes after 11 h = best ever. Owner sent a tutorial video, research for 2 Jan saved in brain/new-idea-research-2027-01-02.md (3 ideas, build nothing yet).
 - 24 Dec: owner allowed www.youtube.com + i.ytimg.com. Balloon film thumbnail seen live ("IT WENT OUT").
+- 24 Dec: free transcription works: cd /home/user/ext/asr && <scratchpad>/ytv/bin/python tr.py <video> <out.txt> (pip sherpa-onnx + Whisper base.en from GitHub releases k2-fsa/sherpa-onnx; 48 s video in 11 s; few small word errors). Tutorial -eaD_cDF6xs: YouTube bot check, tried twice, do not retry; waiting for transcript/screenshots/recording from the owner.
