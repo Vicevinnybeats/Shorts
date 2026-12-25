@@ -397,3 +397,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 2026-12-25T12:52Z: lf06 voice line fixed (commit ee6b3ad local), new review sent. Master in build/share is FINAL. Waiting for owner OK.
 
 - 2026-12-25T13:46Z: lf07-afraid v1 done (10:17, commit feb52ca local), looked at sheet/thumbs/first frame, review + 3 thumbs sent. NOT uploaded. Proposed: lf06 26 Dec 17:00Z, lf07 28 Dec 17:00Z; both wait for owner OK. Frames in wt-floor40/build/lf06 and wt-afraid/build/lf07 (~8 GB) can go after approval.
+
+- 2026-12-25T13:57Z: owner OK. UPLOADED + SCHEDULED on YouTube (NEVER upload again): lf06 elevator film 1TlhPyClKlg public 26 Dec 17:00Z; lf07 seven rooms film Mk2Twt_YqIo public 28 Dec 17:00Z. Captions uploaded (serving). Thumbnails: owner sets in Studio (picks: lf06 no.1, lf07 no.2). Reminders 26 + 28 Dec 17:08Z. Render frames of both deleted, masters kept.
