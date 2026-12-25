@@ -401,3 +401,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 2026-12-25T13:57Z: owner OK. UPLOADED + SCHEDULED on YouTube (NEVER upload again): lf06 elevator film 1TlhPyClKlg public 26 Dec 17:00Z; lf07 seven rooms film Mk2Twt_YqIo public 28 Dec 17:00Z. Captions uploaded (serving). Thumbnails: owner sets in Studio (picks: lf06 no.1, lf07 no.2). Reminders 26 + 28 Dec 17:08Z. Render frames of both deleted, masters kept.
 
 - 2026-12-25T14:01Z: owner: "If there is any short from now till sunday change them with a new one". Elevator Short now 22,530 views. Plan: vote-02-moms replaces SNOW (tonight 20:00Z), PLANE 26 Dec stays (it is already new), vote-03-moon replaces SEA (27 Dec 20:10Z). Builders started, wt-moms + wt-moon. Buffer items must be deleted by the owner AFTER approving, then new ones added. Not uploaded.
+
+- 2026-12-25T14:53Z: vote-02-moms v1 (56.2 s, 58 MB) checked + SENT, waits for OK. Slot tonight 20:00Z instead of snow; owner must delete snow x3 in Buffer first, then add moms. Truth: 4 is real (beauty spot side, breath).
