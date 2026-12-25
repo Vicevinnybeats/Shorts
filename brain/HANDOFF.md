@@ -403,3 +403,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 2026-12-25T14:01Z: owner: "If there is any short from now till sunday change them with a new one". Elevator Short now 22,530 views. Plan: vote-02-moms replaces SNOW (tonight 20:00Z), PLANE 26 Dec stays (it is already new), vote-03-moon replaces SEA (27 Dec 20:10Z). Builders started, wt-moms + wt-moon. Buffer items must be deleted by the owner AFTER approving, then new ones added. Not uploaded.
 
 - 2026-12-25T14:53Z: vote-02-moms v1 (56.2 s, 58 MB) checked + SENT, waits for OK. Slot tonight 20:00Z instead of snow; owner must delete snow x3 in Buffer first, then add moms. Truth: 4 is real (beauty spot side, breath).
+
+- 2026-12-25T14:57Z: vote-03-moon v1 (55.2 s, 57 MB) checked + SENT, waits for OK. Slot Sun 27 Dec 20:10Z instead of sea; owner deletes sea x3 first.
