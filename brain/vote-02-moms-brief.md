@@ -1,0 +1,12 @@
+# vote-02-moms "Your Mom Is at the Door. Four Times. Which One Is Real?" (invented; numbered vote like the elevator, now 22,530 views)
+Planned: Fri 25 Dec 20:00Z instead of the snow Short, only after the owner's OK. Reference for energy, GRID, clues: day04-elevator + vote-01-plane. 45-58 s, 1080x1920, 30 fps.
+Script: episodes/vote-02-moms/marks.txt (do not change words).
+## Cast, all NEW
+YOU: boy ~13, messy light-blond hair, green dinosaur pyjamas, big socks, phone in pocket. MOM x5 (this is the family/copy story, so the same face is right): ~40, round face, dark-red bob, long bright yellow coat, big warm smile, blue scarf. The four at the door differ only by what the script says: 1 shopping bag, 2 bunch of keys, 3 tears, 4 waves. Kitchen Mom (5): same face, no coat, white apron over a blue jumper, wooden spoon. Everyone clearly different from every earlier character.
+## Truth and clues (never pointed at, all must be visible)
+FOUR is the real one. Real Mom has a little dark beauty spot on HER LEFT cheek. The framed family photo in the hall (seen twice, early in frame 1-3 and when he walks to the door) shows it on that side. 1, 2, 3 and the kitchen Mom have it on the wrong side (mirrored copies). Never mirror/flip a model by accident; same viewpoint so the difference can be compared in the grid. Second clue: only four's breath makes a little cloud in the cold; kitchen Mom's pot has no steam and the stove is off. Kitchen Mom can be glimpsed far behind him early on, out of focus, back turned.
+## Shots (new shot every 1-1.8 s)
+Frame 1: warm hall, YOU centred, wide eyes, and in the open door window / door camera four identical Moms smiling, snow and night outside. Must be readable at phone size. Then peephole view, the four portraits 1-4 with numbers, GRID "Pick one. Now!" with ticks held through the pause. Answers: quick faces. Four's confession is funny and warm: little flashback of Mom, a ball and a broken window. Hand on the door handle, big. Behind him the kitchen doorway, Mom with spoon. Lock turns. Phone screen lights his face: message bubble "Honey. Who is that in our kitchen?" He slowly looks up; behind him she is still smiling, a little too big. Last: grid, then number 5 pops up in the middle. Loop back to the first picture.
+Spooky but friendly: no monster face, no blood, no violence, nobody hurt.
+## Post
+title "Your Mom Is at the Door. Four Times. Which One Is Real? 🚪 #shorts"; TikTok exactly 5 hashtags; invented story noted.

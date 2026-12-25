@@ -1,0 +1,11 @@
+# vote-03-moon "One Seat Left on the Moon. Who Gets It?" (invented; numbered vote, funny twist)
+Planned: Sun 27 Dec 20:10Z instead of the sea Short, only after the owner's OK. Reference for energy, GRID, clues: day04-elevator + vote-01-plane. 45-58 s, 1080x1920, 30 fps.
+Script: episodes/vote-03-moon/marks.txt (do not change words).
+## Cast, all NEW (each a strong own colour, tiny picture must be readable)
+YOU: young woman ~25, orange moon suit, short curly black hair, tan skin, tablet in hand. 1 DOCTOR: woman ~50, white-and-green suit, brown skin, grey plait, stethoscope. 2 GRANDPA: ~80, purple suit, bald, long white beard, small telescope under his arm. 3 RICH MAN: ~45, shiny gold suit, slick black side parting, thin moustache, silver suitcase held tight. 4 GIRL: ~9, pink suit, two red pigtails, round grey cat inside a glass helmet ball. PILOT: helmet with dark visor until the twist, then a calm woman with a police cap. No real agency, flag, logo or brand.
+## Truth and clues (never pointed at, all must be visible)
+Three was the right pick: he is a thief. Clues: a corner of a banknote sticks out of the suitcase from his first shot; a poster with his face (no words, only a big "?" and his moustache) hangs behind him in the base; handcuffs on the pilot's belt in the first rocket shot; a blinking light of the big rocket behind the hill in the wide shot.
+## Shots (new shot every 1-1.8 s)
+Frame 1: YOU centred, big eyes, big air clock 4:00 in red, behind her through the window the little rocket with ONE empty glowing seat, Earth in a black sky. Bright, colourful base inside. Then the four portraits 1-4, GRID "Pick one. Now!" with ticks held through the pause. Doctor, girl (cat looks out of its ball), grandpa each a warm quick moment. Rich man already buckled in, grin. Rocket leaves, four in a row from behind holding hands, Earth ahead: calm beautiful picture. Radio crackles; big round friendly rocket rises behind the hill, 20 lit windows. Then inside the small one: pilot turns, click, handcuffs, suitcase pops open, banknotes float everywhere (moon gravity). Last: grid, tick jumps to 3. Loop back to the first picture. Everyone is saved, nobody in distress for long. Air clock counts down consistently.
+## Post
+title "One Seat Left on the Moon. Who Gets It? 🚀 #shorts"; TikTok exactly 5 hashtags; invented story noted.
