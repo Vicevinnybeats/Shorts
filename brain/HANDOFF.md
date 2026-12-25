@@ -381,3 +381,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 24 Dec evening: owner says bridge thumbnail is set and 'i see everything for now' (answer to: is the lamp Short on TikTok in Buffer 2 Jan 21:40) -> treat TikTok lamp as scheduled, do NOT add again.
 - 24 Dec 19:20 UTC: bridge film KUSbts_2bYY LIVE since 19:15:17Z, HD, subtitles on, custom thumbnail served. Link sent to owner.
 - 24 Dec 19:58 UTC: elevator Short LIVE on YouTube 0qz0G5578WY (19:46:02Z), once. Call Short now 2,171 views / 48 likes (best ever, past the old ~1.2K ceiling). Bridge film 0 views after 40 min, balloon film 7.
+- 25 Dec 06:38 UTC: ELEVATOR SHORT BREAKTHROUGH 0qz0G5578WY: 9,124 views / 170 likes / 4 comments (all '4' = woman in red, wrong pick) in ~11 h. Passes the owner's 3,000 mark for the current theme. What it did: numbered 1-4 pick grid at the start + twist it was YOU. Call Short 2,276. Reuse the numbered vote.
