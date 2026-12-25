@@ -391,3 +391,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 25 Dec ~09:03 UTC OWNER: 'Post the reply' -> posted ONCE under thread UgweJnlIPTic6I9bIb94AaABAg (the viewer who solved the elevator).
 - 25 Dec OWNER pasted example text for next long film -> lessons + own idea in brain/long-film-lessons-2026-12-25.md. Waiting: link of that video, owner's go for the idea.
 - 25 Dec ~09:20 UTC OWNER: 'Make the next long form video for tommorow' -> lf07-afraid (brain/lf07-afraid-brief.md, own script; 2 searches found no same film), builder running next to lf06-floor40. Neither may be uploaded without OK. Proposed: floor 40 Sat 26 Dec 17:00Z if ready and approved; afraid film next free day.
+
+- 2026-12-25T12:19Z: lf06-floor40 v1 done (8:53, commit c495b03 local), looked at sheet/thumbs/first frame, review + 3 thumbs sent to owner. One voice line being changed ("His face is black" -> "There is soot all over his face", same agent). NOT uploaded, waiting for owner OK (proposal 26 Dec 17:00Z). lf07 still rendering.
