@@ -395,3 +395,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 2026-12-25T12:19Z: lf06-floor40 v1 done (8:53, commit c495b03 local), looked at sheet/thumbs/first frame, review + 3 thumbs sent to owner. One voice line being changed ("His face is black" -> "There is soot all over his face", same agent). NOT uploaded, waiting for owner OK (proposal 26 Dec 17:00Z). lf07 still rendering.
 
 - 2026-12-25T12:52Z: lf06 voice line fixed (commit ee6b3ad local), new review sent. Master in build/share is FINAL. Waiting for owner OK.
+
+- 2026-12-25T13:46Z: lf07-afraid v1 done (10:17, commit feb52ca local), looked at sheet/thumbs/first frame, review + 3 thumbs sent. NOT uploaded. Proposed: lf06 26 Dec 17:00Z, lf07 28 Dec 17:00Z; both wait for owner OK. Frames in wt-floor40/build/lf06 and wt-afraid/build/lf07 (~8 GB) can go after approval.
