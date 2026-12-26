@@ -417,3 +417,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 26 Dec 10:47Z OWNER: "Can you make the video of the 28th" -> vote-04-camp (brain/vote-04-camp-brief.md), builder running in wt-camp. Hook line changed: five at the fire, only four came. Slot Mon 28 Dec 20:15Z instead of BUTTON (owner deletes button x3 AFTER approving). Lesson used: elevator hit has 32 cuts/48 s, moms 42/56 s, plane 52/58 s. Frames of moms + moon deleted (mp4 kept).
 
 - 26 Dec 11:43Z: vote-04-camp v1 built (51.7 s, 54 MB), looked at sheet + first frame: good. ONE change asked before sending: dog in the arrival shot was too obvious -> small in the car window. Elevator 29,596, moms 1,193 (16 h). Encoder note: use -b:a 256k -aac_pns 0 -aac_tns 0 (192k added peaks).
+
+- 26 Dec 11:48Z: vote-04-camp v1 (dog hidden in car window, commit 89f5a9c local) checked + SENT, waits for OK. Slot Mon 28 Dec 20:15Z; owner deletes BUTTON x3 first. Frames ~1 GB in wt-camp/build/camp, delete after OK.
