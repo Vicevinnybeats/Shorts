@@ -425,3 +425,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 26 Dec: owner: "Wait for the numbers" -> babysitter Short NOT started. Check planned 27 Dec 08:00Z (plane vs elevator vs moms), then recommend.
 
 - 26 Dec 17:09Z: ELEVATOR FILM 1TlhPyClKlg LIVE (17:00:25Z), HD, captions, custom thumbnail. Elevator Short 29,558 (stopped growing), moms 1,188, island film 4 after 24 h.
+
+- 26 Dec 20:09Z: PLANE Short LIVE on YouTube TTulGf3Z1V0 (20:05:39Z). Owner reports Buffer posting ERRORS (platform + text unknown, asked for screenshot). YouTube is fine, so probably IG and/or TikTok. File format same as the elevator Short, which posted fine. Do not re-queue before the owner shows the error.
