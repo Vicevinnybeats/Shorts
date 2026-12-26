@@ -413,3 +413,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 25 Dec 20:13Z: MOMS Short LIVE dGbCpjbdj8I (20:00:57Z), once, snow did not go out on YouTube. Elevator Short 28,042 / 393 likes. Island film 3 views after 3 h.
 
 - 26 Dec 05:35Z OWNER: "Start making the new topics as new shorts from sunday not yet the videos" -> wrote 7 topics + scripts (brain/new-topic-shorts.md: camping dog, babysitter 5th kid, hotel, zoo, four doors, shop, grandpa boxes), sent. NO VIDEOS before OK. Sunday = moon (queued). Proposed Mon 28 Dec - Sun 3 Jan instead of button, prints, bus, balloon, raft, lamp, ice. Numbers 05:31Z: elevator 29,497 / 396 likes / 13 comments; MOMS only 1,163 / 14 likes / 1 comment after 9.5 h (elevator had 9,124 after 11 h); island film 4.
+
+- 26 Dec 10:47Z OWNER: "Can you make the video of the 28th" -> vote-04-camp (brain/vote-04-camp-brief.md), builder running in wt-camp. Hook line changed: five at the fire, only four came. Slot Mon 28 Dec 20:15Z instead of BUTTON (owner deletes button x3 AFTER approving). Lesson used: elevator hit has 32 cuts/48 s, moms 42/56 s, plane 52/58 s. Frames of moms + moon deleted (mp4 kept).
