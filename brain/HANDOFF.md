@@ -421,3 +421,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 26 Dec 11:48Z: vote-04-camp v1 (dog hidden in car window, commit 89f5a9c local) checked + SENT, waits for OK. Slot Mon 28 Dec 20:15Z; owner deletes BUTTON x3 first. Frames ~1 GB in wt-camp/build/camp, delete after OK.
 
 - 26 Dec 13:45Z: owner deleted BUTTON and OKed. QUEUED (never re-add): CAMP 28 Dec 20:15Z YT 6b2fc4a2543d6f48820874fe, IG 6b2fc4ad386afe16fe0d6453, TT 6b2fc4b69df7da25bb0fb60c (Drive 1VQTYlV-BBqWJZsPwyyLZls70XTpYsPuz). Button unposted, file kept. Frames deleted. Next script in line: babysitter (29 Dec, now PRINTS in Buffer), only when the owner asks.
+
+- 26 Dec: owner: "Wait for the numbers" -> babysitter Short NOT started. Check planned 27 Dec 08:00Z (plane vs elevator vs moms), then recommend.
