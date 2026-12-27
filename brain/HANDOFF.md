@@ -429,3 +429,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 26 Dec 20:09Z: PLANE Short LIVE on YouTube TTulGf3Z1V0 (20:05:39Z). Owner reports Buffer posting ERRORS (platform + text unknown, asked for screenshot). YouTube is fine, so probably IG and/or TikTok. File format same as the elevator Short, which posted fine. Do not re-queue before the owner shows the error.
 
 - 27 Dec 04:12Z: owner linked itsmarinasid.pages.dev -> look test done, see brain/look-ink/README.md; before/after picture SENT, waits for OK to use it on the babysitter Short (still on hold for the numbers).
+
+- 27 Dec 04:50Z: owner: keep MY style, improve MOVEMENT, make every video better from his own YouTube numbers. Detailed analysis done -> brain/acting-rules.md (rules for every new video). Ink look NOT used. Building vote-05-sitter (Tue 29 Dec) with the new acting: brain/vote-05-sitter-brief.md, worktree /home/user/wt-sitter.

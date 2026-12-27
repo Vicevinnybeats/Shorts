@@ -1,0 +1,29 @@
+# Acting + retention rules (27 Dec 2026, from the owner's own YouTube numbers). Use for EVERY new video.
+Owner 27 Dec: "Keep my style but improve movements if possible and try to make it better everytime by analyzing my YouTube videos in detail."
+=> LOOK STAYS (outlines, colours, yellow Poppins captions, kit). The ink look (look-ink/) is NOT used. Movement gets better. Before every new video: read the newest Analytics first, add one lesson here.
+
+## What the numbers say (Analytics rows up to ~25 Dec; small channel, few videos, so hints, not proof)
+- Average watched: call 109 %, elevator 91 %, Yamaguchi 92 %, landlady 63 %, Titanic 57 %, Vesna 56 %, Okene 55 %. No rows yet for moms, plane.
+- ELEVATOR (watch ratio): 1.62 at 0 s -> 1.01 at 10 s = the big loss is the slow line-up of four people standing still. Then flat 0.97 -> 0.83 from 12 to 41 s (the count-down story holds). Then 0.80 -> 0.61 from 43 s = people leave as soon as "It was you" is said.
+- CALL: 0.70 still there at 98 % of the film. No explanation at the end, the last line runs straight into the first = most replays. Small dip at 24-26 s = the "Who would you believe?" wait.
+- COMMENTS elevator: nearly all "4" = there was ONE obvious suspect (woman in red, back turned). Moms/plane/moon had no obvious suspect. A viewer who found a clue (no shadow) started the only discussion.
+- Shares are ~0. New subscribers: elevator 26, everything else 0-5.
+- MOVEMENT (6 pictures per second looked at): inside a shot our main person holds one pose while the camera pushes in; the reference changes pose + face + lean every ~0.5 s and others react.
+
+## Story rules
+1. Strange thing said and shown in the first 2 s. The pick is asked by 9 s. Each suspect max ~0.9 s and each one DOES something.
+2. One obvious suspect.
+3. The big reveal sits in the last 3-4 s. Nothing is explained after it. The last sentence is finished by the first sentence (loop).
+4. Two or three fair clues, never pointed at.
+5. 42-50 s, one place.
+
+## Acting rules
+1. The main person never holds the same pose + face longer than 0.5 s (listening shots 0.8 s). Each shot has at least 2 acting beats on spoken words.
+2. A beat = small wind-up the other way (3-4 frames), fast move (3-5 frames), 10-15 % past the target, settle (6-8 frames). Never a linear slide.
+3. Order: eyes, then head (2-3 frames later), then body lean 4-8 degrees, then arms; hair, sleeves, props arrive last.
+4. Faces change on the word: brows, lids, mouth. Squash 4-6 % on a shock, stretch on a jump.
+5. Everyone else in the picture reacts 3-6 frames later, never all together.
+6. People walk in, turn, point, duck, pull, hold on to things. Feet stay planted.
+7. The camera does less: slow push, one snap on the key word. Movement comes from people.
+8. Calm is allowed as contrast: at most one deliberate freeze, before the twist.
+9. Always: main person centred, captions never on a face, natural pauses in the voice, new characters.
