@@ -433,3 +433,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 27 Dec 04:50Z: owner: keep MY style, improve MOVEMENT, make every video better from his own YouTube numbers. Detailed analysis done -> brain/acting-rules.md (rules for every new video). Ink look NOT used. Building vote-05-sitter (Tue 29 Dec) with the new acting: brain/vote-05-sitter-brief.md, worktree /home/user/wt-sitter.
 
 - 27 Dec 04:50Z: owner screenshot: INSTAGRAM (livedanyway) in Buffer "lost authorization to post on your behalf, refresh your channel". Moms reel 25 Dec 20:00Z NOT posted on Instagram; plane probably the same. Fix = owner refreshes the channel in Buffer (cannot be done from here), then reschedules the red posts. YouTube fine; TikTok unknown. Never re-add from here (would double). Owner: "make the other video after" -> babysitter build goes on.
+
+- 27 Dec 05:15Z: vote-05-sitter v1 built (49.0 s, 51 MB, longest hold 0.40 s vs 2.0 s in camp). Looked at the whole video at 2.5 fps: very good. ONE fix before sending: raincoat girl was the only pale kid next to a dark-skinned family -> same skin range. Owner says Instagram is reconnected in Buffer.

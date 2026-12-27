@@ -27,3 +27,6 @@ Owner 27 Dec: "Keep my style but improve movements if possible and try to make i
 7. The camera does less: slow push, one snap on the key word. Movement comes from people.
 8. Calm is allowed as contrast: at most one deliberate freeze, before the twist.
 9. Always: main person centred, captions never on a face, natural pauses in the voice, new characters.
+
+## Cast rule (27 Dec)
+In "who doesn't belong here" stories skin colour must never be what separates the odd one out. Clothes, props and behaviour are the clues. Mix skin tones across both sides, or give suspects the same range.
