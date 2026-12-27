@@ -443,3 +443,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 27 Dec 08:49Z: owner deleted PRINTS x3 and OKd the babysitter Short. SCHEDULED Tue 29 Dec 20:20Z (21:20 Brussels) on all 3, NEVER re-add: YT 6b30d0b6625c2c7297064142, IG 6b30d0c02a6bdd7ab2010797, TT 6b30d0c9eb45c326b80341c2. Drive copy 1TwDf1iZhiox6DbaLJxMgOu90WZOg_ThX. Next planned topic: hotel, Wed 30 Dec 21:25 (bus Short is there now), not approved yet.
 
 - 27 Dec 17:09Z: cable car film LzRWlkNYLSc PUBLIC since 17:00:27Z, once, HD, 11:38, English captions serving. NEVER upload again. Hotel Short: asked, no answer yet.
+
+- 27 Dec 20:23Z: moon Short LIVE on YouTube rZUgsQtrJUY since 20:10:31Z, once; sea did not go out. IG/TikTok must be checked by the owner. Numbers: plane 1,265, moms 1,203, elevator 29,587, cable car film 0. Hotel Short: no answer yet.
