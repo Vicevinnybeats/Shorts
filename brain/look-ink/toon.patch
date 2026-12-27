@@ -1,0 +1,27 @@
+--- /home/user/kit/src/ricksclips-style/projects/vote04camp/web/toon.js	2026-12-26 11:42:01.749064966 +0000
++++ /home/user/kit/src/ricksclips-style/projects/looktest/web/toon.js	2026-12-27 04:06:59.951461389 +0000
+@@ -2729,14 +2729,21 @@
+ // Ink caricatures: near-natural body, big honest face, flat matte fills with ONE hard-edged shadow tone,
+ // dot pupils in white almonds, big separate nose shape, round blush, freckle dots, short ink tick marks.
+ // Same call signature as rick() so the shot plan needs no change.
+-const ZI = "#141012";                                   // ink
+-const ZINKW = 5.5;
++const ZI = "#26121f";                                   // ink
++const ZINKW = 8.5;
+ const mixc = (a, b, t) => { const A = parseInt(a.slice(1), 16), B = parseInt(b.slice(1), 16);
+   const c = [16, 8, 0].map((s) => Math.round(((A >> s) & 255) * (1 - t) + ((B >> s) & 255) * t));
+   return "#" + c.map((v) => v.toString(16).padStart(2, "0")).join(""); };
+ const zshade = (c) => mixc(mixc(c, "#2c4d87", 0.3), "#000000", 0.08);         // blue shadow tone
+ const zline = (g, pts, w = ZINKW, col = ZI) => line(g, pts, w, col);
+-const zfill = (g, pts, fill, w = ZINKW) => { P(g, pts); fillLine(g, fill, w, ZI); };
++const zfill = (g, pts, fill, w = ZINKW) => { P(g, pts); fillLine(g, fill, w, ZI);
++  if (typeof fill !== "string" || fill[0] !== "#" || !w) return;
++  let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; for (const [x, y] of pts) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
++  const bw = x1 - x0, bh = y1 - y0; let ar = 0; for (let i = 0; i < pts.length; i++) { const A = pts[i], B = pts[(i + 1) % pts.length]; ar += A[0] * B[1] - B[0] * A[1]; } if (Math.min(bw, bh) < 34 || Math.abs(ar / 2) < .42 * bw * bh) return;
++  clip(g, pts, () => { const gr = g.createLinearGradient(x0 + bw * .15, y0, x0 + bw * .75, y1);
++    gr.addColorStop(0, "rgba(255,240,205,.30)"); gr.addColorStop(.42, "rgba(255,240,205,0)"); gr.addColorStop(.58, "rgba(70,24,84,0)"); gr.addColorStop(1, "rgba(70,24,84,.40)");
++    g.fillStyle = gr; g.fillRect(x0, y0, bw, bh); g.translate(w * .95, w * .95); P(g, pts); g.lineWidth = Math.max(3, w * .6); g.strokeStyle = "rgba(255,246,224,.42)"; g.stroke(); });
++  P(g, pts); fillLine(g, null, w, ZI); };
+ const ztick = (g, x, y, a, len, w = 2.6, col = ZI) => zline(g, [[x, y], [x + Math.cos(a) * len, y + Math.sin(a) * len]], w, col);
+ const zrand = (i) => { const s = Math.sin(i * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
+ 

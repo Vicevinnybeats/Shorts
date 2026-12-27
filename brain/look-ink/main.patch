@@ -1,0 +1,58 @@
+--- /home/user/kit/src/ricksclips-style/projects/vote04camp/web/main.js	2026-12-26 11:42:01.766295569 +0000
++++ /home/user/kit/src/ricksclips-style/projects/looktest/web/main.js	2026-12-27 04:06:59.952393561 +0000
+@@ -181,6 +181,15 @@
+ const CW = 1200, CH = 2000, CM = 2.25; // canvas px, card height in metres (design 600x1000 -> 2.25 m)
+ const cardGeo = new THREE.PlaneGeometry(CM * 0.6, CM); cardGeo.translate(0, CM / 2 - CM * 0.025, 0);
+ const blobTex = P.tex(P.radial('20,14,30', 0.6));
++// whole figure: soft light from the top left, violet towards the bottom right, then one heavy outer line around everything
++const siC = document.createElement('canvas'); siC.width = CW; siC.height = CH; const siG = siC.getContext('2d');
++const lookPerson = (c, g) => {
++  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-atop';
++  let gr = g.createLinearGradient(CW * .3, CH * .2, CW * .72, CH); gr.addColorStop(0, 'rgba(255,236,200,.20)'); gr.addColorStop(.35, 'rgba(255,236,200,0)'); gr.addColorStop(.5, 'rgba(60,20,80,0)'); gr.addColorStop(1, 'rgba(60,20,80,.42)');
++  g.fillStyle = gr; g.fillRect(0, 0, CW, CH);
++  siG.globalCompositeOperation = 'copy'; siG.drawImage(c, 0, 0); siG.globalCompositeOperation = 'source-in'; siG.fillStyle = '#26121f'; siG.fillRect(0, 0, CW, CH);
++  g.globalCompositeOperation = 'destination-over'; const R = CW / 600 * 5.5; for (let i = 0; i < 20; i++) g.drawImage(siC, R * Math.cos(i * .31416), R * Math.sin(i * .31416));
++  g.restore(); };
+ class Card {
+   constructor(scale = 1) {
+     [this.c, this.g] = (() => { const c = document.createElement('canvas'); c.width = CW; c.height = CH; return [c, c.getContext('2d')]; })();
+@@ -192,10 +201,10 @@
+     this.blob.rotation.x = -Math.PI / 2; this.blob.userData.ndSkip = true; this.blob.renderOrder = 1;
+     scene.add(this.mesh); scene.add(this.blob); this.key = ''; this.mesh.visible = this.blob.visible = false;
+   }
+-  draw(key, fn) {
++  draw(key, fn, person) {
+     if (key === this.key) return; this.key = key;
+     const g = this.g; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, CW, CH); g.setTransform(CW / 600, 0, 0, CH / 1000, 0, 0);
+-    const p = new T.Pen(g); fn(p); this.t.needsUpdate = true;
++    const p = new T.Pen(g); fn(p); if (person) lookPerson(this.c, g); this.t.needsUpdate = true;
+   }
+ }
+ const cards = []; const getCard = (i) => cards[i] || (cards[i] = new Card());
+@@ -233,7 +242,7 @@
+     if (flash < -0.5) c = vec3(e);
+     float l = dot(c, vec3(.299,.587,.114)); c = mix(vec3(l), c, sat);
+     c = c*gain + lift;
+-    vec2 q = vUv-.5; c *= 1. - vig*dot(q*vec2(1.,.75), q*vec2(1.,.75))*2.2;
++    vec2 q = vUv-.5; c = mix(c, c*vec3(.34,.16,.40), clamp(vig*1.5*smoothstep(.10,.62,dot(q*vec2(1.,.9), q*vec2(1.,.9))*1.7), 0., 1.));
+     c = mix(c, vec3(1.), flash);
+     { float lz = clamp(dot(c, vec3(.299,.587,.114)), 0., 1.);
+       c = mix(c, c*vec3(.86,.92,1.12), (1.-lz)*.4);
+@@ -310,7 +319,7 @@
+   cards.forEach((c) => { c.mesh.visible = c.blob.visible = false; });
+   list.forEach((a, i) => {
+     const c = getCard(i);
+-    c.draw(a.key, a.draw);
++    c.draw(a.key, a.draw, !a.thing);
+     c.mesh.visible = true; const up = 0; c.mesh.position.set(a.x, a.y + up, a.z);   // the paths of MD and TR lie 3.5 cm above the grass
+     const s = a.s || 1; c.mesh.scale.set(s * (a.sx ?? 1), s * (a.sy ?? 1), s); c.rip.value.set(a.rip || 0, f_ * 0.45);
+     const yaw = a.yawAbs != null ? a.yawAbs : Math.atan2(cam.position.x - a.x, cam.position.z - a.z) + (a.yaw || 0);
+@@ -352,7 +361,7 @@
+     scene.fog = fog; renderer.shadowMap.enabled = sm; renderer.shadowMap.autoUpdate = true;
+   }
+   const D = dofAt(f), h = holeAt(f);
+-  inkU.px.value = 2.5 * SCL; inkU.flash.value = (C0.flash || 0); inkU.vig.value = L0.vig ?? 0.16; inkU.seed.value = (f * 7) % 101; inkU.split.value = S.split ? 1 : 0;
++  inkU.px.value = 3.6 * SCL; inkU.flash.value = (C0.flash || 0); inkU.vig.value = (L0.vig ?? 0.16) + .34; inkU.seed.value = (f * 7) % 101; inkU.split.value = S.split ? 1 : 0;
+   renderer.setRenderTarget(rtInk); renderer.render(inkScene, fsCam);
+   dofU.focus.value = D.focus; dofU.cinf.value = D.cinf; dofU.near.value = D.near ?? 1; dofU.hole.value.set(...(h || [0.5, 0.5, 0, 0]));
+   renderer.setRenderTarget(null); renderer.render(dofScene, fsCam);
