@@ -439,3 +439,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 27 Dec 05:38Z: vote-05-sitter v1 (final colours, commit f2b2213 local, 49.0 s, 51360261 bytes) checked + SENT, waits for OK. Slot Tue 29 Dec 20:20Z; owner deletes PRINTS x3 in Buffer first. Reusable acting helper: wt-sitter/pipeline/kit/acting/act.js + actcheck.mjs = use for every new video.
 
 - 27 Dec 08:01Z numbers: plane 1,257 / 15 / 0 (12 h), moms 1,199 / 14 / 1, elevator 29,587 / 392 / 13 (stopped growing, +1 since 04:20Z), elevator film 3 views, call 2,332 / 57. Plane + moms stopped at the usual first test of ~1.2K. No Analytics rows for moms/plane yet, so WHY is unknown = no new lesson. Cable car film still private, publishAt 17:00Z. Sitter waits for: owner deletes footprints (PRINTS) x3.
+
+- 27 Dec 08:49Z: owner deleted PRINTS x3 and OKd the babysitter Short. SCHEDULED Tue 29 Dec 20:20Z (21:20 Brussels) on all 3, NEVER re-add: YT 6b30d0b6625c2c7297064142, IG 6b30d0c02a6bdd7ab2010797, TT 6b30d0c9eb45c326b80341c2. Drive copy 1TwDf1iZhiox6DbaLJxMgOu90WZOg_ThX. Next planned topic: hotel, Wed 30 Dec 21:25 (bus Short is there now), not approved yet.
