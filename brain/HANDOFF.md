@@ -431,3 +431,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 27 Dec 04:12Z: owner linked itsmarinasid.pages.dev -> look test done, see brain/look-ink/README.md; before/after picture SENT, waits for OK to use it on the babysitter Short (still on hold for the numbers).
 
 - 27 Dec 04:50Z: owner: keep MY style, improve MOVEMENT, make every video better from his own YouTube numbers. Detailed analysis done -> brain/acting-rules.md (rules for every new video). Ink look NOT used. Building vote-05-sitter (Tue 29 Dec) with the new acting: brain/vote-05-sitter-brief.md, worktree /home/user/wt-sitter.
+
+- 27 Dec 04:50Z: owner screenshot: INSTAGRAM (livedanyway) in Buffer "lost authorization to post on your behalf, refresh your channel". Moms reel 25 Dec 20:00Z NOT posted on Instagram; plane probably the same. Fix = owner refreshes the channel in Buffer (cannot be done from here), then reschedules the red posts. YouTube fine; TikTok unknown. Never re-add from here (would double). Owner: "make the other video after" -> babysitter build goes on.
