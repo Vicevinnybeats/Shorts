@@ -465,3 +465,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 08:02Z: round 2 test 3 (pastel toy house, x4test/g3/v2) checked + SENT. Whole-house vote with 4 lit rooms is very clear, camera dives in. Weak: tiny people = soft hook, empty upper half in desk scene. Tests 4 + 5 v2 still running.
 
 - 28 Dec 08:10Z: round 2 test 4 (living notebook, x4test/g4/v2) checked + SENT. Funniest one: ragdolls, tipping page, ballot vote, pages flip back to NIGHT 1. Weak: chaotic 5-7 s, thin lines, much empty paper. Remotion is free only up to 3 employees (fine for the owner alone). Test 5 v2 file exists, builder still running.
+
+- 28 Dec 08:12Z: round 2 test 5 (glossy monsters, x4test/g5/v2, own C++ CPU renderer, ~22 min render) checked + SENT. ALL FIVE v2 SENT. My ranking: 5 monsters (strongest first second, faces, vote with tongues), 4 notebook (funniest), 2 shapes (cheapest, clear vote), 1 stickmen (most beautiful, dark/small), 3 toy house (tiny people). Risk of 5: looks like kids content (made-for-kids = no comments = no votes). Waiting for the owner to pick; old style stays default.
