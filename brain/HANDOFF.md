@@ -447,3 +447,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 27 Dec 20:23Z: moon Short LIVE on YouTube rZUgsQtrJUY since 20:10:31Z, once; sea did not go out. IG/TikTok must be checked by the owner. Numbers: plane 1,265, moms 1,203, elevator 29,587, cable car film 0. Hotel Short: no answer yet.
 
 - 28 Dec 06:40Z: owner sent x.com/Nik7517 post (16 free repos in 4 groups of 4) + itsmarinasid.pages.dev and asks: test 1 Short per group of 4, plus one with the marina link = FIVE test Shorts. Same story (hotel, short 33 s version), same voice. Folder /home/user/x4test (BRIEF.md, shared/, g1..g5, out/). Five builders running. Only tests, nothing to post without OK. x.com + api.fxtwitter.com + cdn.syndication.twimg.com were allowed by the owner. Clones: doorlessai, i-amraj, atharv01h, krishnagoswami52 in /home/user (delete later to free disk).
+
+- 28 Dec 07:01Z: test 1 (cartoons) checked + SENT. Very good, close to the owner style, lively, whole build only ~3 min (own 2D canvas puppet on the stickman-skill engine; g1/film/cast.js reusable). Tests 2-5 still running.
