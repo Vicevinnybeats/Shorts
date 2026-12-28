@@ -495,3 +495,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 17:05Z: owner: "Deleted, schedule it". STEPS 2.5D scheduled 28 Dec 20:15Z (21:15 Brussels) on all 3: YT 6b3295f14df59f261e0e54fa, IG 6b3295fcd858275fad0b5f1d, TT 6b32960901e2f607ea07e4e6. Drive copy 163o-dvAjrIoE41FU91AFIrKKYTEOk8ty (original 16Ujt51i1obdw8HNLJtibXp3GXax47vo-). CAMP was deleted by him in Buffer: free again, film wt-camp, do not post without OK. Never add steps again.
 
 - 28 Dec: MARATHON 12 stills ready (x4test/out/marathon-stills.jpg), viewed, SENT to owner. Builder does fixes + draft; FINAL waits for his answer. Steps plates may be deleted.
+
+- 28 Dec 17:10Z: SEVEN ROOMS film Mk2Twt_YqIo is PUBLIC since 17:00Z (10:18, processed, English captions + custom thumbnail). Owner told.
