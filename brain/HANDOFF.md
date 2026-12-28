@@ -453,3 +453,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 07:02Z: test 5 (marina playbooks, own Canvas 2D engine in x4test/g5) checked + SENT. Strongest faces/hands so far, whip pans, clean loop. Weak: YOU at the left edge next to the clerk, no lip sync. Tests 2-4 still running.
 
 - 28 Dec 07:09Z: test 2 (2D: konva, two.js, gsap, anime.js; x4test/g2) checked + SENT. Rubber arms, spring pass for hair/props (reusable), clearest twist (slippers + suitcase 1). Weak: YOU small at the edge at the key grab, guests flee in 1 s. Test 3 file exists (checking), 4 running.
+
+- 28 Dec 07:15Z: test 3 (2.5D: zdog people, three.js room, own lottie effects, motion canvas sign + grid; x4test/g3) checked + SENT. Heads really turn (side/back views), depth, light. Weak: clerk side hair looks like headphones, not a perfect loop. Only test 4 left.
