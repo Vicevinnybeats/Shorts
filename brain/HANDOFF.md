@@ -451,3 +451,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 07:01Z: test 1 (cartoons) checked + SENT. Very good, close to the owner style, lively, whole build only ~3 min (own 2D canvas puppet on the stickman-skill engine; g1/film/cast.js reusable). Tests 2-5 still running.
 
 - 28 Dec 07:02Z: test 5 (marina playbooks, own Canvas 2D engine in x4test/g5) checked + SENT. Strongest faces/hands so far, whip pans, clean loop. Weak: YOU at the left edge next to the clerk, no lip sync. Tests 2-4 still running.
+
+- 28 Dec 07:09Z: test 2 (2D: konva, two.js, gsap, anime.js; x4test/g2) checked + SENT. Rubber arms, spring pass for hair/props (reusable), clearest twist (slippers + suitcase 1). Weak: YOU small at the edge at the key grab, guests flee in 1 s. Test 3 file exists (checking), 4 running.
