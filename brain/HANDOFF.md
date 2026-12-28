@@ -509,3 +509,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 18:50Z: owner: "Make the wrong car for after 3 jan". Voice done (40.0 s, x4test/wrongcar), plan + BRIEF.md written, builder a539e8704dbca3e08 after the marathon, stills to owner first. Planned for Mon 4 Jan evening, schedule ONLY after his OK on the finished film.
 
 - 28 Dec 18:55Z: marathon draft sheet checked by me: OK, no stop needed. Final rendering since 18:02Z, 1 of 15 scenes finished, builder estimates render end 01:30-03:00Z, then sound/captions/cover/qa. Small weak spot: shoes touch the caption area at the start line. 2.8 GB disk free.
+
+- 28 Dec 20:30Z: steps Short FAILED on YouTube in Buffer ("over daily posting limit", owner screenshot, item shows 21:25), although the last Buffer Short (moon) was 27 Dec 20:10:31Z = just over 24 h. Cause not proven; the 5 min margin is NOT safe. NOT on YouTube (playlist checked). Asked owner to delete the red YouTube post, then direct upload by API on his OK (same way as Day 2 on 22 Dec). IG/TikTok not confirmed yet.
