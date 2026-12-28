@@ -30,3 +30,6 @@ Owner 27 Dec: "Keep my style but improve movements if possible and try to make i
 
 ## Cast rule (27 Dec)
 In "who doesn't belong here" stories skin colour must never be what separates the odd one out. Clothes, props and behaviour are the clues. Mix skin tones across both sides, or give suspects the same range.
+
+## Style memory (28 Dec)
+The OLD STYLE = channel default = kit toon look + acting helper as in vote-05-sitter (big heads, thick outlines, warm rooms, yellow Poppins captions). Owner: "remember the old style". Other looks are tests until he picks one. When testing tools: never force them all into the channel look.

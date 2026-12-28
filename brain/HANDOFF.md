@@ -455,3 +455,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 07:09Z: test 2 (2D: konva, two.js, gsap, anime.js; x4test/g2) checked + SENT. Rubber arms, spring pass for hair/props (reusable), clearest twist (slippers + suitcase 1). Weak: YOU small at the edge at the key grab, guests flee in 1 s. Test 3 file exists (checking), 4 running.
 
 - 28 Dec 07:15Z: test 3 (2.5D: zdog people, three.js room, own lottie effects, motion canvas sign + grid; x4test/g3) checked + SENT. Heads really turn (side/back views), depth, light. Weak: clerk side hair looks like headphones, not a perfect loop. Only test 4 left.
+
+- 28 Dec 07:25Z: owner about the 5 tests: "They look all the same all 5 of them so remake them exactly with those prompt that i gave before just remember the old style". My mistake: BRIEF.md forced the channel look. ROUND 2 (x4test/BRIEF2.md): 1 real stickmen at dusk, 2 flat motion graphics in one take, 3 isometric toy house, 4 living notebook with ragdolls, 5 glossy monsters. OLD STYLE = REMEMBER: the channel look (kit + acting helper as in vote-05-sitter) stays the default for normal videos; round 1 files stay in x4test/out.
