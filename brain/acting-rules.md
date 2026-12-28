@@ -33,3 +33,6 @@ In "who doesn't belong here" stories skin colour must never be what separates th
 
 ## Style memory (28 Dec)
 The OLD STYLE = channel default = kit toon look + acting helper as in vote-05-sitter (big heads, thick outlines, warm rooms, yellow Poppins captions). Owner: "remember the old style". Other looks are tests until he picks one. When testing tools: never force them all into the channel look.
+
+## Lesson 28 Dec (numbers at 08:36Z)
+Top 2 Shorts both open with an everyday SCREEN that says something impossible (elevator 29.6K, call 2.3K). Vote alone is not enough: moms 1.2K, plane 1.27K, moon 284 after 12 h, although moms is watched 96 % (elevator 91 %). First 6 %: elevator 0.75 vs similar Shorts, moms 0.69 falling to 0.63. RULE: impossible number on a screen, seen and heard within 2 s; no slow introductions of the people; real clues from frame 1.
