@@ -487,3 +487,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 12:40Z: owner: "Keep the text like my youtube videos and remake the new story for today and make it smooth". RULE for all looks: captions always his yellow Poppins style (caps.py), final always 30 real pictures per second. When sending a draft, warn first that it jumps (he asked "Why is it lagging like this?"). Steps 2.5D film has priority over the pigs final.
 
 - 28 Dec 14:20Z: owner pasted the @fuckscales article (2.5D cartoon prompt): "Can you make one video with this prompt but dont look at the 30 to 60 Seconds" = length free. Story: 1904 St. Louis marathon (Fred by car, Felix with peaches, Len + dogs, Thomas), TRUE, new for us. x4test/marathon (BRIEF.md, plan, SOURCES with open rechecks: waved, for life, 32, feet). Voice done 78.6 s. Build by a539e8704dbca3e08 AFTER the steps film, before the pigs final; stills to owner first, final overnight. Do not post without OK.
+
+- 28 Dec: owner: "Story and voice are good" (marathon film). Next: 12 stills after the steps film, send them to him, then draft + overnight final.
