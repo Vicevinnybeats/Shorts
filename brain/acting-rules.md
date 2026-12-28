@@ -36,3 +36,6 @@ The OLD STYLE = channel default = kit toon look + acting helper as in vote-05-si
 
 ## Lesson 28 Dec (numbers at 08:36Z)
 Top 2 Shorts both open with an everyday SCREEN that says something impossible (elevator 29.6K, call 2.3K). Vote alone is not enough: moms 1.2K, plane 1.27K, moon 284 after 12 h, although moms is watched 96 % (elevator 91 %). First 6 %: elevator 0.75 vs similar Shorts, moms 0.69 falling to 0.63. RULE: impossible number on a screen, seen and heard within 2 s; no slow introductions of the people; real clues from frame 1.
+
+### Moms retention (28 Dec 09:11Z, 57 s, average watched 96 %)
+Steepest loss 8-12 % = 4.6-6.8 s = "Same coat. Same smile." (1.34 -> 1.18): three lines that say the same thing. Slow loss until 19 s (introductions + vote), then almost flat 0.93 -> 0.86 until 53 s: once the story runs, people stay. RULE: after the hook every line within the first 10 s must bring something NEW (no "same, same, same" lists). Plane: still no rows. Stats: moon 284 views/3 likes at 13 h (weak), plane 1268, moms 1203, elevator 29584, cable car film 9.
