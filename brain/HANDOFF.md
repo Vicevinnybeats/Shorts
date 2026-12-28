@@ -497,3 +497,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec: MARATHON 12 stills ready (x4test/out/marathon-stills.jpg), viewed, SENT to owner. Builder does fixes + draft; FINAL waits for his answer. Steps plates may be deleted.
 
 - 28 Dec 17:10Z: SEVEN ROOMS film Mk2Twt_YqIo is PUBLIC since 17:00Z (10:18, processed, English captions + custom thumbnail). Owner told.
+
+- 28 Dec evening: owner: "Scenes good, render it" (marathon). Builder a539e8704dbca3e08: fixes -> draft -> final overnight without waiting. Not scheduled; day to be chosen by him. Cover for steps Short sent (build/share/steps-cover.jpg).
