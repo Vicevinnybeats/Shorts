@@ -463,3 +463,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 07:57Z: round 2 test 1 (stickmen at dusk, x4test/g1/v2) checked + SENT. Cinema mood, reflections, vote under 4 lamps, very good loop (clerk now behind the glass). Weak: small people, dark, small captions. Tests 3, 4, 5 v2 still running.
 
 - 28 Dec 08:02Z: round 2 test 3 (pastel toy house, x4test/g3/v2) checked + SENT. Whole-house vote with 4 lit rooms is very clear, camera dives in. Weak: tiny people = soft hook, empty upper half in desk scene. Tests 4 + 5 v2 still running.
+
+- 28 Dec 08:10Z: round 2 test 4 (living notebook, x4test/g4/v2) checked + SENT. Funniest one: ragdolls, tipping page, ballot vote, pages flip back to NIGHT 1. Weak: chaotic 5-7 s, thin lines, much empty paper. Remotion is free only up to 3 employees (fine for the owner alone). Test 5 v2 file exists, builder still running.
