@@ -501,3 +501,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec evening: owner: "Scenes good, render it" (marathon). Builder a539e8704dbca3e08: fixes -> draft -> final overnight without waiting. Not scheduled; day to be chosen by him. Cover for steps Short sent (build/share/steps-cover.jpg).
 
 - 28 Dec evening: owner wants a NEW STYLE if videos do not get views; then: "Lets do after 3 January". Research + 4 ideas in brain/new-style-after-3-jan.md. Nothing to build. Numbers check moved from 2 Jan to 4 Jan (trig_01X58g7Am7ViFEMboaZFPvHo).
+
+- 28 Dec 18:25Z: owner asks about Toi-style films in English: advice + fresh numbers in brain/new-style-after-3-jan.md. Test film after 3 Jan, waiting for his go to write the script.

@@ -19,3 +19,12 @@ C. ONE STRANGE RULE, "you", counter on screen (see new-idea-research-2027-01-02.
 D. NO WORDS, one life lesson, one red thing (Simply Wordless 22M).
 ## Decision on 4 Jan
 Compare 48 h views of: steps (B, 2.5D), marathon (A, 2.5D, if posted), sitter + the old-style ones. Winner gets 7 videos in a row.
+
+## Owner 28 Dec evening: "Should i post videos like this i just found a french channel but mine should be in english" (+ full tutorial transcript, same Mark AI Guy film as 24 Dec, now with editing + thumbnail part: CapCut auto captions, background music low, thumbnail from the same chat; nothing new for us)
+YouTube API, 28 Dec 18:20Z:
+- TOI (French, since 6 Nov): 662K subs, 210.6M views, 39 videos. Last 6 (21-22 min): forbidden to EAT 7.4M, mother trained you 20 years 11.7M, weak but strongest 10.8M, mafia boss as student 9.7M, understands babies 4.7M, 1 $ per step 1.6M on day 1.
+- Miko (English): 195K subs, 55.1M; 100x gravity 8.3M (19 min), 100 years training 3.7M.
+- NEW ENGLISH channels that work: What If Hours (since 4 Dec, 22 videos, 3.0M views, 7.3K subs; mafia teacher 646K in 1 day), Unique Ability (24 Oct, 3.0M, 1D world 518K), BarelyInfinite (19 Dec, 8 videos, 309K, mostly copies of Toi titles).
+- REALITY CHECK, 19 English stickman films found by date (18-26 Dec): 1-248 views, middle one 11. So the format alone does nothing.
+- Pay risk: a tool maker found 28 stickman channels that publicly lost monetization (of 1,077 looked at); YouTube refuses pay for templated near-identical videos (July 2026 rules).
+ADVICE GIVEN: yes, but as LONG film (12-20 min), own story, one strange rule + someone you love, own characters, English; 1 real test film after 3 Jan, Shorts from it. Not the 30 s AI clips, no copied titles.
