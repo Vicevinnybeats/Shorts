@@ -491,3 +491,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec: owner: "Story and voice are good" (marathon film). Next: 12 stills after the steps film, send them to him, then draft + overnight final.
 
 - 28 Dec 16:40Z: STEPS 2.5D film ready (x4test/out/steps-25d.mp4 = build/share/steps-25d.mp4, 47.8 s, 54.6 MB, -14.2 LUFS, -1.7 dBTP, 0 duplicate frames), sheets viewed, SENT to owner. If he approves AND deleted the 3 camp posts: schedule 28 Dec 20:15Z on YT/IG/TT with wt-steps post.txt, change camp reminder trig_01MDtLJYG2kqCmPC3kmFUvt5. Weak: very fast swing between vote boxes, WOOF cut off. Marathon stills started.
+
+- 28 Dec 17:05Z: owner: "Deleted, schedule it". STEPS 2.5D scheduled 28 Dec 20:15Z (21:15 Brussels) on all 3: YT 6b3295f14df59f261e0e54fa, IG 6b3295fcd858275fad0b5f1d, TT 6b32960901e2f607ea07e4e6. Drive copy 163o-dvAjrIoE41FU91AFIrKKYTEOk8ty (original 16Ujt51i1obdw8HNLJtibXp3GXax47vo-). CAMP was deleted by him in Buffer: free again, film wt-camp, do not post without OK. Never add steps again.
