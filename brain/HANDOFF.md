@@ -459,3 +459,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 07:25Z: owner about the 5 tests: "They look all the same all 5 of them so remake them exactly with those prompt that i gave before just remember the old style". My mistake: BRIEF.md forced the channel look. ROUND 2 (x4test/BRIEF2.md): 1 real stickmen at dusk, 2 flat motion graphics in one take, 3 isometric toy house, 4 living notebook with ragdolls, 5 glossy monsters. OLD STYLE = REMEMBER: the channel look (kit + acting helper as in vote-05-sitter) stays the default for normal videos; round 1 files stay in x4test/out.
 
 - 28 Dec 07:53Z: round 2 test 2 (motion graphics, x4test/g2/v2) checked + SENT. Really different, poster look, one take, renders in ~75 s. Files of 1 and 3 v2 exist, waiting for their builders to finish.
+
+- 28 Dec 07:57Z: round 2 test 1 (stickmen at dusk, x4test/g1/v2) checked + SENT. Cinema mood, reflections, vote under 4 lamps, very good loop (clerk now behind the glass). Weak: small people, dark, small captions. Tests 3, 4, 5 v2 still running.
