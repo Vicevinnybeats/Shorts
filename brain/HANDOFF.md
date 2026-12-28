@@ -505,3 +505,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 18:25Z: owner asks about Toi-style films in English: advice + fresh numbers in brain/new-style-after-3-jan.md. Test film after 3 Jan, waiting for his go to write the script.
 
 - 28 Dec 18:30Z: owner meant a funny "what to do if" guide script (not Toi). Strongest idea so far, numbers + own script "The wrong car" in brain/new-style-after-3-jan.md. Waiting: test after the marathon, or after 3 Jan.
+
+- 28 Dec 18:50Z: owner: "Make the wrong car for after 3 jan". Voice done (40.0 s, x4test/wrongcar), plan + BRIEF.md written, builder a539e8704dbca3e08 after the marathon, stills to owner first. Planned for Mon 4 Jan evening, schedule ONLY after his OK on the finished film.
