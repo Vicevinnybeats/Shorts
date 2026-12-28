@@ -28,3 +28,14 @@ YouTube API, 28 Dec 18:20Z:
 - REALITY CHECK, 19 English stickman films found by date (18-26 Dec): 1-248 views, middle one 11. So the format alone does nothing.
 - Pay risk: a tool maker found 28 stickman channels that publicly lost monetization (of 1,077 looked at); YouTube refuses pay for templated near-identical videos (July 2026 rules).
 ADVICE GIVEN: yes, but as LONG film (12-20 min), own story, one strange rule + someone you love, own characters, English; 1 real test film after 3 Jan, Shorts from it. Not the 30 s AI clips, no copied titles.
+
+## NEW TOP IDEA (28 Dec 18:30Z): the DEAD-SERIOUS STUPID GUIDE ("What to do if...")
+Owner pasted a script he liked (French channel, wants it in English): somebody does not flush -> 3 steps on all fours -> last word "because" runs into the first sentence (endless loop). THAT TEXT IS SOMEBODY ELSE'S; the same story exists in English (Paper Motion h1gglsApNBA, 61K). Never copy it.
+Form: everyday awkward moment -> "most people do X. That's a mistake." -> three steps, each more insane, calm voice -> last line loops into the first. 25-45 s. 3D cartoon.
+- Winners: Absurd Brian (since 23 Nov, 32 videos, 34.0M, 45.9K subs; trip and fall 9.3M, salesperson 4.7M), Oddly Crucial (29 Sep, 73, 44.6M), Clean Getaway Guide (15 Oct, 24, 20.7M).
+- Small: Dukoup3D (French, 16 Dec, 14 videos, 350K, 789 subs; middle ~23K). Paper Motion (316 subs; its 15 guides: middle ~16K). Dead Serious Facts (56 subs) 29-30K each on 2.
+- FAIR COUNT, 20 videos on two worn-out situations (goodbye + same way, "you too" to the waiter), not sorted by views: middle ~1.4K, 5 of 20 above 15K, best 35K. So a used situation = our normal 1.2K; needs an OWN situation + better pictures.
+- TAKEN: trip, salesperson, chair, chewing, fart, bus doors, phone peeker, bathroom, wrong friend, wave, nice shirt, clap, wrong meeting, holding door, happy birthday, forgot name, cat stares, password, bite, snore, fly, bird poop, sleeps on shoulder, baby stares, seat kicker, queue, pizza slice, slow walkers, goodbye same way, waiter, doorbell.
+- Nothing found in one search (not proof): sitting down in the WRONG CAR; the neighbour's dog likes you more.
+### Own script 1: THE WRONG CAR (~40 s, made up)
+If you get into the wrong car, most people say sorry and get out. But that's a mistake. Now you're the weird one. There are three steps. First, put on your seat belt. Move the mirror. Sigh. This is your car now. Second, look at the driver and say, you're late. If there's a grandma in the back, hold her hand. She's on your side. Third, let him drive home. Eat his soup. Say it needs salt. And the next morning, sit in your own car and wait. Sooner or later, he will open the door, sit down, and freeze. Don't say a word. Just give him the soup. He knows the rules, because... (loop)
