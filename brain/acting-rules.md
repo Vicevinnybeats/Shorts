@@ -39,3 +39,5 @@ Top 2 Shorts both open with an everyday SCREEN that says something impossible (e
 
 ### Moms retention (28 Dec 09:11Z, 57 s, average watched 96 %)
 Steepest loss 8-12 % = 4.6-6.8 s = "Same coat. Same smile." (1.34 -> 1.18): three lines that say the same thing. Slow loss until 19 s (introductions + vote), then almost flat 0.93 -> 0.86 until 53 s: once the story runs, people stay. RULE: after the hook every line within the first 10 s must bring something NEW (no "same, same, same" lists). Plane: still no rows. Stats: moon 284 views/3 likes at 13 h (weak), plane 1268, moms 1203, elevator 29584, cable car film 9.
+
+## VOICE RULE (owner, 29 Dec): always bm_george, speed 1.28, lang en-gb, human pauses. Old voice am_michael only in films made before.
