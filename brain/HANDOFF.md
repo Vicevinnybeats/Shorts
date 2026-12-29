@@ -549,3 +549,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - Numbers 12:00Z: cable car film jumped to 165 views (others 5-28); elevator Short 29.6K.
 
 - 29 Dec 12:10Z owner: "Are you sure its like the last script i sended to you? In this style?" -> NOT close enough (too sweet, things happened to YOU). SCRIPT v2 written: calm insane orders, YOU obey seriously, roles swap, ends on "Because..." into the first line. LESSON: guide type = orders, YOU are the crazy one, max one warm line, loop word at the end.
+
+- 29 Dec 12:20Z owner: "And the shorts also from now in this style" = RULE: all new Shorts are GUIDE Shorts, see brain/guide-shorts.md (4 new scripts written: new year too early 31 Dec, you have arrived 1 Jan, sock 2 Jan, pigeon 3 Jan; wrong car 4 Jan). Queued old-type Shorts 31 Dec balloon, 1 Jan raft, 2 Jan lamp, 3 Jan ice would have to be deleted by him. Waiting for OK on the scripts.
