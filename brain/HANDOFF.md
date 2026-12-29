@@ -511,3 +511,9 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 28 Dec 18:55Z: marathon draft sheet checked by me: OK, no stop needed. Final rendering since 18:02Z, 1 of 15 scenes finished, builder estimates render end 01:30-03:00Z, then sound/captions/cover/qa. Small weak spot: shoes touch the caption area at the start line. 2.8 GB disk free.
 
 - 28 Dec 20:30Z: steps Short FAILED on YouTube in Buffer ("over daily posting limit", owner screenshot, item shows 21:25), although the last Buffer Short (moon) was 27 Dec 20:10:31Z = just over 24 h. Cause not proven; the 5 min margin is NOT safe. NOT on YouTube (playlist checked). Asked owner to delete the red YouTube post, then direct upload by API on his OK (same way as Day 2 on 22 Dec). IG/TikTok not confirmed yet.
+
+## 29 Dec 00:45Z: marathon film (1904) final is ready
+- /home/user/x4test/out/marathon-25d.mp4 (78.6 s, 82.7 MB, 30 different pictures per second, -14.1 LUFS, every line heard in the transcription) + marathon-25d-cover.png. Post text: /home/user/x4test/marathon/post.txt. Sent to the owner, NOT scheduled, he picks the day.
+- Nobody has watched it moving with sound yet. Facts read from search extracts only; "ban lifted" stands in the post text.
+- Steps Short still not on YouTube: waiting for the owner (delete the red Buffer post, then OK for one direct upload).
+- Builder goes on with the wrong car stills, then pigs. Marathon frames (1.5 GB) stay until the owner approves the film.
