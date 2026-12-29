@@ -1,25 +1,25 @@
 # Brain Scan - shorts  (2026-12-29)
 
 ## Corpus Check
-- 442 files · ~1,843,754 words
+- 442 files · ~1,843,903 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 98 file(s) not represented in the graph (top: .glb 75, (none) 18, .patch 2)
 
 ## Summary
-- 3260 neurons · 8582 synapses · 237 lobes (143 shown, 94 thin omitted)
+- 3261 neurons · 8583 synapses · 232 lobes (138 shown, 94 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 116 edges (avg confidence: 0.9)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `63cd19b3`
+- Built from commit: `8c521bb5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `mybrain update .` after code changes (no API cost).
 
 ## Lobes (Navigation)
 - sys
-- EpisodeShort.tsx
+- react
 - render-stills.mjs
-- goalkeeper-still/story.tsx
+- person.tsx
 - ant-kitchen/story.tsx
 - dependencies
 - compilerOptions
@@ -57,7 +57,7 @@
 - lift-button/story.tsx
 - Google Drive (via Zapier)
 - slow-queue/RESEARCH.md
-- Box
+- stick3d/kit.tsx
 - _lib.py
 - wi-gta-healing/story.tsx
 - wi-gta-leonida/story.tsx
@@ -88,32 +88,32 @@
 - "The Five": 7 Shorts, invented stories (owner 23 Dec 2026: "7 more shorts, dont upload yet, better stories than small fast channels, not the same")
 - silent/story.tsx
 - Playbook: true-story videos that keep people watching (reusable for any project)
-- r2
+- build
 - build
 - render.mjs
-- army.tsx
+- square.tsx
 - gamenight.tsx
-- build
+- r2
 - arrive
 - PersonPart
 - The workflow
 - Acting + retention rules (27 Dec 2026, from the owner's own YouTube numbers). Use for EVERY new video.
 - GUIDE SHORTS = the Shorts style from now on (owner 29 Dec 2026: "And the shorts also from now in this style")
-- remotion
+- r2
 - parachute.py
 - banner.tsx
 - New idea for 2 January (research 24 Dec 2026, YouTube API: numbers, titles, descriptions, comments)
 - log_run.py
 - New Shorts: "One strange rule. Pick 1, 2, 3 or 4."
-- r2
+- clamp01
 - HANDOFF - where we left off (2026-11-21 16:05 UTC) - read this FIRST in a new chat (owner wants: brain, not chat history)
-- cam.ts
+- deg
 - Style rules (and why)
 - MASTER PROMPT — "Stick-in-3D" video factory (9:16, locked)
 - card.ts
 - column
 - Style bible - TheLittleEpic (keep every video identical in look and sound)
-- channel.ts
+- scripts
 - Long-form 1: Joe Simpson, Siula Grande, Peru 1985 (16:9, target 10-12 min)
 - gl3d.js
 - motion-check.mjs
@@ -209,7 +209,7 @@
 - vote-04-camp "Five Friends at the Campfire. Only Four Came. Who's the Extra One?" (invented)
 - vote-05-sitter: "You Put 3 Kids to Bed. At Midnight There Are 4." (invented story, 42-50 s)
 - win-01-lamp "He Looks At Your Window Every Night" (current theme: invented survival story with a twist; started 24 Dec)
-- AntScene
+- PerspectiveRoad
 - lf05-bridge "Both Ends of the Bridge Fell. You're in the Middle." (invented; owner 24 Dec ~15:00 Brussels: "Also make a long form video for tonight")
 - Long-form research, 22 Dec 2026 (YouTube API numbers read that day)
 - Niche research, 22 Dec 2026 (YouTube Data + Analytics API; I saw titles/stats/comments, NOT the competitor videos)
@@ -222,12 +222,9 @@
 - Zelva camera v3: HOW it moves (20 Dec 2026, owner: "analyze zelva studio again, camera movements only")
 - Asset index
 - Tools research 19 Dec 2026 (owner: "do a deep research for tools or skill that could help fixing that ... and a better free voice")
-- cueTime
-- ShotView
 - Scripts in the owner's type, for the 2.5D look (29 Dec 2026)
 - Zelva music, measured 2026-12-14 (5 private study shorts, audio analysis only, text notes)
 - KaiTable
-- globeTex
 - Day 30 - Thai cave rescue 2018 (facts) - builder A, 2026-12-15
 - Lessons for the NEXT long film (owner pasted a transcript 25 Dec: tournament film, hero with "no style"; channel/link/views unknown)
 - ep04b-anna-facts.md
@@ -251,8 +248,6 @@
 - look-ink/README.md
 - small-channels-2026-12-23.md
 - tubelab-method.md
-- WHAT IF style - "Golden Neon" (owner look, 2026-11-21)
-- Office
 
 ## Core Neurons (most connected - your core abstractions)
 1. `clamp()` - 93 synapses
@@ -269,39 +264,39 @@
 ## Surprising Connections (you probably didn't know these)
 - `5. PUPPET / ENGINE FACTS LEARNED (avoid these bugs)` --references--> `WallDoor()`  [INFERRED]
   brain/stick3d/MASTER-PROMPT.reference.md → library/stick3d/props.tsx
-- `Added in nvidia-v4 (engine/src/style/extra.tsx + puppet.ts)` --references--> `FaceGroup()`  [INFERRED]
-  brain/stick3d/ACTION-LIBRARY.md → library/stick3d/extra.tsx
-- `Added in nvidia-v4 (engine/src/style/extra.tsx + puppet.ts)` --references--> `hand()`  [INFERRED]
-  brain/stick3d/ACTION-LIBRARY.md → library/stick3d/extra.tsx
 - `Look` --references--> `NeonFigure()`  [INFERRED]
   brain/style-whatif.md → library/whatif/figure.tsx
-- `Components (kit.tsx)` --references--> `NeonDefs()`  [INFERRED]
+- `Components (kit.tsx)` --references--> `camDrift()`  [INFERRED]
+  brain/style-whatif.md → library/whatif/kit.tsx
+- `Components (kit.tsx)` --references--> `camKick()`  [INFERRED]
+  brain/style-whatif.md → library/whatif/kit.tsx
+- `Components (kit.tsx)` --references--> `StrokeWord()`  [INFERRED]
   brain/style-whatif.md → library/whatif/kit.tsx
 
 ## Import Cycles
 - None detected.
 
-## Lobes (237 total, 94 thin omitted)
+## Lobes (232 total, 94 thin omitted)
 
 ### Lobe 0 - "sys"
 Cohesion: 0.13
 Neurons (9): j(), main(), main(), main(), trim(), tts(), main(), map_script() (+1 more)
 
-### Lobe 1 - "EpisodeShort.tsx"
-Cohesion: 0.21
-Neurons (17): @fontsource/montserrat, @remotion/fonts, Captions(), Group, groupWords(), Word, episodeMetadata(), EpisodeProps (+9 more)
+### Lobe 1 - "react"
+Cohesion: 0.11
+Neurons (27): react, remotion, Captions(), Group, groupWords(), Word, cache, loaded (+19 more)
 
 ### Lobe 2 - "render-stills.mjs"
 Cohesion: 0.22
 Neurons (5): chromiumOptions, [id, prefix, frames, scale = "0.5", props = "{}"], inputProps, list, t0
 
-### Lobe 3 - "goalkeeper-still/story.tsx"
+### Lobe 3 - "person.tsx"
 Cohesion: 0.08
-Neurons (48): Burst(), Diver(), ease, k(), LAMPS, Leo(), OTHER_KEEPERS, PLACE (+40 more)
+Neurons (30): cache, CrowdImg(), loaded, pending, poseFrame(), Props, Crowd(), CrowdMood (+22 more)
 
 ### Lobe 4 - "ant-kitchen/story.tsx"
-Cohesion: 0.19
-Neurons (13): AntState, buildScent(), buildSlipper(), buildTrail(), buildWorld(), Ctx, ShotOut, SHOTS (+5 more)
+Cohesion: 0.15
+Neurons (29): AntScene(), AntState, blinkAt(), buildScent(), buildSlipper(), buildTrail(), buildWorld(), Ctx (+21 more)
 
 ### Lobe 5 - "dependencies"
 Cohesion: 0.13
@@ -356,76 +351,76 @@ Cohesion: 0.40
 Neurons (4): 2026-12-14 Ink-painted characters (owner: "i prefer ink painted characters so remake them all"), 2026-12-14 owner picked ink style B (strong), 2026-12-15 Zelva body parts on our characters (person.js, code commit 333d4ed), Style decisions
 
 ### Lobe 30 - "slow-queue/story.tsx"
-Cohesion: 0.10
-Neurons (39): camOn(), COUPON_LADY, CROSSED, ease, FACEPALM, k(), Lane(), LANE_PEOPLE() (+31 more)
+Cohesion: 0.06
+Neurons (74): ShotView(), Burst(), Diver(), ease, k(), LAMPS, Leo(), OTHER_KEEPERS (+66 more)
 
 ### Lobe 31 - "kitchen.ts"
 Cohesion: 0.26
 Neurons (10): buildKitchen(), cabinet(), crumb(), crumbTex(), Kitchen, lam(), TILE, tiles() (+2 more)
 
 ### Lobe 32 - "package.json"
-Cohesion: 0.09
-Neurons (21): description, devDependencies, @types/react, @types/three, typescript, name, private, scripts (+13 more)
+Cohesion: 0.10
+Neurons (19): description, devDependencies, @types/react, @types/three, typescript, name, private, type (+11 more)
 
 ### Lobe 33 - "After all 31 videos are done (owner, 2026-12-15)"
 Cohesion: 0.07
 Neurons (29): 16 Dec 19:44 UTC daily analytics run (first run), 19 Dec 08:35 UTC: DAY 4 REPLACED (owner: Roy is boring, make a brand-new topic), 19 Dec 12:00 UTC: 3-day reminder (pinned comments + Days 1-7 compilation), 1. Channel name (ideas, owner picks; check that the name and @handle are free on YouTube, TikTok, Instagram), 2. Upload automation (free), 3. Analytics loop (where people stop watching), After all 31 videos are done (owner, 2026-12-15), Channel art (2026-12-16) (+21 more)
 
 ### Lobe 35 - "react"
-Cohesion: 0.10
-Neurons (35): ease, headOf(), HOLD_UP, k(), Kitchen(), LEO, MOODS, PLACE (+27 more)
+Cohesion: 0.12
+Neurons (28): ease, headOf(), HOLD_UP, k(), Kitchen(), LEO, MOODS, PLACE (+20 more)
 
 ### Lobe 37 - "gta-ufo/story.tsx"
 Cohesion: 0.07
-Neurons (45): blinkOf(), Brain(), Branch(), build(), Camp(), cueAt(), drifted(), FIRE (+37 more)
+Neurons (46): blinkOf(), Brain(), Branch(), build(), Camp(), cueAt(), drifted(), FIRE (+38 more)
 
 ### Lobe 38 - "lift-button/story.tsx"
-Cohesion: 0.10
-Neurons (34): Scene(), AVA, avaHead, ease, FIRE, FOLDER, JAB(), k() (+26 more)
+Cohesion: 0.09
+Neurons (37): Scene(), Scene(), Scene(), AVA, avaHead, ease, FIRE, FOLDER (+29 more)
 
 ### Lobe 39 - "Google Drive (via Zapier)"
 Cohesion: 0.50
 Neurons (3): Google Drive (via Zapier), MAIN folder (owner, 2026-11-15): TheLittleEpic Drive, folder "Shorts" id 1-uCqfGVyoJBbyNCT8zVw0PvM1xXqFMlh, UNBELIEVABLE LUCK folder (owner, 2026-12-13): "Unbelievable Luck - Shorts" id 1YEB0M-8xNapliuDjuRkxJrXCiY1bOWiw
 
-### Lobe 41 - "Box"
-Cohesion: 0.06
-Neurons (71): Added in nvidia-v4 (engine/src/style/extra.tsx + puppet.ts), Watch(), Bush(), Palm(), HoloCoin(), Pad(), Snacks(), Manatee() (+63 more)
+### Lobe 41 - "stick3d/kit.tsx"
+Cohesion: 0.08
+Neurons (32): Hero(), Hero(), Hero(), done, pending, ramp, useGlb(), Calendar() (+24 more)
 
 ### Lobe 42 - "_lib.py"
 Cohesion: 0.05
 Neurons (55): build(), build(), build(), build(), build(), build(), build(), build() (+47 more)
 
 ### Lobe 43 - "wi-gta-healing/story.tsx"
-Cohesion: 0.05
-Neurons (88): DropShadow(), Hero(), Diver(), DropShadow(), Ghost(), Hero(), Jacket(), BG (+80 more)
+Cohesion: 0.06
+Neurons (60): CrescentShade(), DropShadow(), Diver(), Ghost(), BG, build(), CamPose, cueLocal() (+52 more)
 
 ### Lobe 44 - "wi-gta-leonida/story.tsx"
 Cohesion: 0.07
-Neurons (53): Move(), shotE(), BG, BrightCouch(), build(), CamPose, CamSpec, cueLocal() (+45 more)
+Neurons (52): BG, BrightCouch(), build(), Bush(), CamPose, CamSpec, cueLocal(), DEF (+44 more)
 
 ### Lobe 45 - "disp"
-Cohesion: 0.18
-Neurons (57): DesertWorld(), TempleWorld(), ColdWorld(), PierWorld(), PoolBasin(), PoolWorld(), ClinicWorld(), DonorWorld() (+49 more)
+Cohesion: 0.16
+Neurons (61): DesertWorld(), EclipseSky(), GroveWorld(), TempleWorld(), ColdWorld(), PierWorld(), PoolBasin(), PoolWorld() (+53 more)
 
 ### Lobe 46 - "wi-gta-respawn/story.tsx"
-Cohesion: 0.06
-Neurons (53): ANT_LL, Beam(), BG, build(), CamPose, CITIES, CITY_LL, CONT (+45 more)
+Cohesion: 0.05
+Neurons (68): 2026-11-21 wi-gta-nosleep REMAKE in Stick3D + Golden Neon (stills only, local, not pushed/published), ANT_LL, Beam(), BG, blob(), build(), CamPose, CITIES (+60 more)
 
 ### Lobe 47 - "wi-gta-snow/story.tsx"
 Cohesion: 0.06
-Neurons (54): BG, Breath(), build(), Calendar(), CamPose, clockText(), cueLocal(), DEF (+46 more)
+Neurons (51): BG, build(), Calendar(), CamPose, clockText(), cueLocal(), DEF, DEFS (+43 more)
 
 ### Lobe 48 - "wi-gta-npc/story.tsx"
-Cohesion: 0.06
-Neurons (59): ang(), arc(), BG, BRANCH(), build(), CamPose, cueLocal(), DayHud() (+51 more)
+Cohesion: 0.05
+Neurons (57): ang(), arc(), BG, BRANCH(), build(), CamPose, cueLocal(), DayHud() (+49 more)
 
 ### Lobe 49 - "toast/story.tsx"
 Cohesion: 0.08
-Neurons (56): Badge(), Cafe(), cafeToast(), Check(), cueAt(), dirOf(), Drip(), ease (+48 more)
+Neurons (55): Badge(), Cafe(), cafeToast(), Check(), cueAt(), dirOf(), Drip(), ease (+47 more)
 
 ### Lobe 50 - "wi-gta-breath/story.tsx"
-Cohesion: 0.07
-Neurons (52): BG, BreathTimer(), BUDDY, build(), CamPose, CHAIR, cueLocal(), DEF (+44 more)
+Cohesion: 0.06
+Neurons (44): BG, BUDDY, CamPose, CHAIR, cueLocal(), DEF, DEFS, dollyZoom() (+36 more)
 
 ### Lobe 51 - "os"
 Cohesion: 0.05
@@ -433,11 +428,11 @@ Neurons (26): build(), build(), build(), build(), build(), build(), build(), bui
 
 ### Lobe 52 - "wi-gta-money/story.tsx"
 Cohesion: 0.07
-Neurons (51): BG, BillIcon(), Brick(), build(), CamPose, CarriedBag(), cueLocal(), DEF (+43 more)
+Neurons (47): BG, BillIcon(), Brick(), build(), CamPose, cueLocal(), DEF, DEFS (+39 more)
 
 ### Lobe 53 - "gta-radio/story.tsx"
 Cohesion: 0.09
-Neurons (48): Lab(), blinkOf(), Bubble(), build(), COUNTS, cueAt(), Eye(), FrontCar() (+40 more)
+Neurons (47): Lab(), blinkOf(), Bubble(), build(), COUNTS, cueAt(), Eye(), FrontCar() (+39 more)
 
 ### Lobe 54 - "tickle/story.tsx"
 Cohesion: 0.08
@@ -449,51 +444,51 @@ Neurons (43): AreaCounter(), Arrowhead(), BOX_W, boxDims(), BoxSize, boxStackSte
 
 ### Lobe 56 - "gta-redlight/story.tsx"
 Cohesion: 0.08
-Neurons (39): blinkOf(), Bowl(), build(), CB_A, CB_B, Cereal(), cueAt(), Cupboard() (+31 more)
+Neurons (37): blinkOf(), Bowl(), build(), CB_A, CB_B, Cereal(), cueAt(), Cupboard() (+29 more)
 
 ### Lobe 57 - "wi-eclipse-2027/story.tsx"
-Cohesion: 0.06
-Neurons (66): BG, Bird(), build(), CamPose, ClockIcon(), CrescentShade(), Cue, cueLocal() (+58 more)
+Cohesion: 0.05
+Neurons (72): cueAt(), cueAt(), BG, Bird(), build(), CamPose, ClockIcon(), Cue (+64 more)
 
 ### Lobe 58 - "wi-gta-physics/story.tsx"
-Cohesion: 0.06
-Neurons (47): BG, build(), CamPose, Cone(), cueLocal(), DEF, DEFS, dollyZoom() (+39 more)
+Cohesion: 0.05
+Neurons (64): Splash(), SkinBlock(), Pad(), BG, build(), CamPose, Cone(), cueLocal() (+56 more)
 
 ### Lobe 59 - "wi-gta-nosleep/story.tsx"
-Cohesion: 0.08
-Neurons (55): Home(), BG, build(), ck(), Couch(), CouchBox(), cueLocal(), DEF (+47 more)
+Cohesion: 0.05
+Neurons (98): Added in nvidia-v4 (engine/src/style/extra.tsx + puppet.ts), Jacket(), Watch(), Cast(), Home(), Palm(), CarriedBag(), DeskClock() (+90 more)
 
 ### Lobe 60 - "numpy"
 Cohesion: 0.11
 Neurons (21): env(), filt(), find(), load(), main(), onset(), repitch(), tail_end() (+13 more)
 
 ### Lobe 61 - "gta-army/story.tsx"
-Cohesion: 0.09
-Neurons (34): BlankPass(), build(), Bulb(), CashStack(), cueAt(), DumbbellIcon(), GRID, Item (+26 more)
+Cohesion: 0.05
+Neurons (72): environments25/army.tsx (episode gta-army, 2026-11-20) - generic military office, park run, university gym, BlankPass(), blinkOf(), build(), Bulb(), CashStack(), DeskSet(), DumbbellIcon() (+64 more)
 
 ### Lobe 62 - "whatif/kit.tsx"
-Cohesion: 0.10
-Neurons (61): WHAT IF series - Golden Neon kit (2026-11-21), Components (kit.tsx), Look, Motion fixes 2026-11-21 (owner: "some animations are wrong", found in wi-gta-nosleep's render; fixed in the kit), RespawnIcon(), Chars(), EXPRS, Kit() (+53 more)
+Cohesion: 0.09
+Neurons (68): WHAT IF series - Golden Neon kit (2026-11-21), Components (kit.tsx), Look, Motion fixes 2026-11-21 (owner: "some animations are wrong", found in wi-gta-nosleep's render; fixed in the kit), SunDisc(), IconCards(), RespawnIcon(), Chars() (+60 more)
 
 ### Lobe 63 - "first-offer/story.tsx"
-Cohesion: 0.07
-Neurons (36): blinkOf(), cueAt(), GuitarPos, HELD, HELD2, Item, KAI_STALL, KaiP() (+28 more)
+Cohesion: 0.06
+Neurons (36): blinkOf(), GuitarPos, HELD, HELD2, Item, KAI_STALL, KaiP(), KB (+28 more)
 
 ### Lobe 64 - "winner/story.tsx"
-Cohesion: 0.07
-Neurons (29): AUCP, BEN_AISLE, BLOCK, CROWD, cueAt(), G, GD, GUESSES (+21 more)
+Cohesion: 0.08
+Neurons (25): AUCP, BEN_AISLE, BLOCK, CROWD, G, GD, GUESSES, Item (+17 more)
 
 ### Lobe 65 - "auction.tsx"
 Cohesion: 0.08
-Neurons (42): AUCTION, BangLines(), behindPodium(), behindTable(), CeilingLamp(), COIN_COLS, coinFace(), CoinJar() (+34 more)
+Neurons (33): AUCTION, Auctioneer(), BangLines(), Blazer(), BowTie(), CeilingLamp(), COIN_COLS, Confetti() (+25 more)
 
 ### Lobe 66 - "drawOn"
 Cohesion: 0.09
-Neurons (34): AirBar(), IconTile(), leaveO(), TestTracker(), HealthBar(), IconTile(), leaveO(), MonthCells() (+26 more)
+Neurons (47): AirBar(), BreathTimer(), build(), Digits(), HudText(), IconTile(), leaveO(), Move() (+39 more)
 
 ### Lobe 67 - "pole/story.tsx"
-Cohesion: 0.04
-Neurons (101): BENCH, BIRDS, Body, Burst(), Check(), Clock(), cueAt(), ease (+93 more)
+Cohesion: 0.07
+Neurons (39): BENCH, BIRDS, Body, Burst(), Check(), Clock(), cueAt(), ease (+31 more)
 
 ### Lobe 68 - "sitPose"
 Cohesion: 0.28
@@ -505,43 +500,43 @@ Neurons (11): 1. five-01-bus "Everyone Yelled at Her to Drop the Bags", 2. five-
 
 ### Lobe 70 - "silent/story.tsx"
 Cohesion: 0.07
-Neurons (47): at(), BigBar(), Bridge(), Check(), ColorCard(), dirOf(), ease, frameOf() (+39 more)
+Neurons (48): at(), BigBar(), Bridge(), Check(), ColorCard(), cueAt(), dirOf(), ease (+40 more)
 
 ### Lobe 71 - "Playbook: true-story videos that keep people watching (reusable for any project)"
 Cohesion: 0.18
 Neurons (10): 1. Story loop (the "dopamine loop"), 2. Story rules (channel), 3. Picture, 4. Sound, 5. Export quality, 6. Re-hook remakes without re-rendering everything, 7. Posting + automation (free), 8. Money facts (checked 16 Dec 2026, re-check before relying on them) (+2 more)
 
-### Lobe 72 - "r2"
-Cohesion: 0.22
-Neurons (18): auctioneerBang(), BarTrio(), BidSlider(), clamp01(), crowdPose(), CrowdRows(), ease(), easeIn() (+10 more)
+### Lobe 72 - "build"
+Cohesion: 0.18
+Neurons (18): blinkOf(), build(), k(), on(), PaddlePerson(), pop(), toS(), txt() (+10 more)
 
 ### Lobe 73 - "build"
-Cohesion: 0.13
-Neurons (18): Bubble(), build(), Check(), HandDot(), k(), lerpG(), on(), pop() (+10 more)
+Cohesion: 0.12
+Neurons (20): Bubble(), build(), Check(), HandDot(), k(), lerpG(), on(), pop() (+12 more)
 
 ### Lobe 74 - "render.mjs"
 Cohesion: 0.10
 Neurons (16): ALPHA, argv, AUDIO, chrome, ev(), GPU, page, pend (+8 more)
 
-### Lobe 75 - "army.tsx"
-Cohesion: 0.11
-Neurons (30): Signer(), ARMY, Audiobook(), backOut(), BlankForm(), Calendar(), clamp01(), Contract() (+22 more)
+### Lobe 75 - "square.tsx"
+Cohesion: 0.10
+Neurons (27): Square(), Bench(), BENCH_SEAT, BikeProps, FarFountain(), Fountain(), G, House (+19 more)
 
 ### Lobe 76 - "gamenight.tsx"
 Cohesion: 0.09
-Neurons (28): blinkOf(), Room(), TP(), JAR_AT, Expr, Chair(), Board(), BULBS (+20 more)
+Neurons (28): blinkOf(), Room(), TP(), JAR_AT, Chair(), Board(), BULBS, Card() (+20 more)
 
-### Lobe 77 - "build"
-Cohesion: 0.21
-Neurons (13): blinkOf(), build(), k(), on(), PaddlePerson(), pop(), toS(), txt() (+5 more)
+### Lobe 77 - "r2"
+Cohesion: 0.20
+Neurons (14): behindPodium(), behindTable(), coinFace(), CoinJar(), CoinPile(), CoinStack(), crowdLayout(), crowdRowCount() (+6 more)
 
 ### Lobe 78 - "arrive"
 Cohesion: 0.21
 Neurons (19): ArrowLabel(), CardLabel(), CountCard(), CardLabel(), CountCard(), CardLabel(), CountCard(), CardLabel() (+11 more)
 
 ### Lobe 79 - "PersonPart"
-Cohesion: 0.18
-Neurons (13): environments25/army.tsx (episode gta-army, 2026-11-20) - generic military office, park run, university gym, blinkOf(), DeskSet(), NeckPhones(), Soldier(), CamoShirt(), Desk(), Headphones() (+5 more)
+Cohesion: 0.21
+Neurons (13): NeckPhones(), Gramps(), MilaFoot(), Rider(), Headphones(), PersonPart(), ChefApron(), ChefHat() (+5 more)
 
 ### Lobe 80 - "The workflow"
 Cohesion: 0.11
@@ -555,9 +550,9 @@ Neurons (9): Acting + retention rules (27 Dec 2026, from the owner's own YouTube
 Cohesion: 0.20
 Neurons (9): 1. HAPPY NEW YEAR, TOO EARLY (for Thu 31 Dec), nothing found in two searches, 3. THE STRANGER'S SOCK (Fri 1 Jan), nothing found in one search, 4. THE PIGEON WANTS A CHIP (Sat 2 Jan), nothing found in one search, 4b. WALKED INTO A STRANGER'S PHOTO (Sun 3 Jan), nothing the same found in two searches, 5. THE WRONG CAR (finished, planned Mon 4 Jan), 5b. WATCH MY BAG (Wed 30 Dec; then 31 new year, 1 Jan pigeon, 2 Jan photo, 3 Jan sock). No guide Short with this found in two searches (HELM + others have serious/scary bag stories), GUIDE SHORTS = the Shorts style from now on (owner 29 Dec 2026: "And the shorts also from now in this style"), LESSON from the owner's 2nd example (salesperson, 29 Dec; its story is taken, never copy) (+1 more)
 
-### Lobe 83 - "remotion"
-Cohesion: 0.23
-Neurons (9): remotion, @remotion/three, HEALTH_DEFAULT, HEALTH_FRAMES, HealthCard(), healthMetadata(), HealthProps, Spin() (+1 more)
+### Lobe 83 - "r2"
+Cohesion: 0.13
+Neurons (22): holdSaddle(), riderOf(), Bicycle(), bikeFrame(), bikePoints(), BonkStars(), crankOf(), facepalmPose() (+14 more)
 
 ### Lobe 84 - "parachute.py"
 Cohesion: 0.19
@@ -579,17 +574,17 @@ Neurons (5): build(), build(), main(), run_jobs(), ts()
 Cohesion: 0.20
 Neurons (9): 1. Five friends go camping. Only four came. 🏕️, 2. You babysit four kids. At midnight there are five. 👶, 3. The hotel you can't leave 🏨, 4. Zoo at night: which cage do you hide in? 🦁, 5. Four doors. One goes home. 🚪, 6. The shop where you don't pay with money 🛒, 7. Grandpa's four boxes 🎁, Checked (+1 more)
 
-### Lobe 89 - "r2"
-Cohesion: 0.27
-Neurons (14): clamp01(), fit(), fmtPrice(), GuessBar(), MarketGround(), OfferCard(), PriceLine(), priceRangeCenter() (+6 more)
+### Lobe 89 - "clamp01"
+Cohesion: 0.33
+Neurons (11): auctioneerBang(), BarTrio(), clamp01(), ease(), easeIn(), fit(), gavelBang(), GuessDots() (+3 more)
 
 ### Lobe 90 - "HANDOFF - where we left off (2026-11-21 16:05 UTC) - read this FIRST in a new chat (owner wants: brain, not chat history)"
 Cohesion: 0.07
 Neurons (29): 1. Where things live, 2026-12-04 16:31 UTC - lighthouse v2 full video started, 2026-12-04 20:40 UTC, 2026-12-05 00:31 UTC, 2026-12-05 04:35 UTC, 2026-12-05 owner picked "Unbelievable Luck" (31 videos, brain/series-unbelievable-luck.md). Waiting for his Zelva-look improvement list before episode 1 (Yamaguchi). Cat re-render + 05-baker parked., 2026-12-14 remake queue (owner: "remake all of them; continue when the limit hits and my computer is off"), 22 Dec ~11:25 UTC: Day 2 v3 sent to owner (+21 more)
 
-### Lobe 91 - "cam.ts"
-Cohesion: 0.36
-Neurons (10): shot(), CamState, clamp01(), creep(), easeOut(), glide(), lerp(), lerp3() (+2 more)
+### Lobe 91 - "deg"
+Cohesion: 0.40
+Neurons (5): deg(), PullArrows(), roadPts(), TopRoad(), topRoadPoint()
 
 ### Lobe 92 - "Style rules (and why)"
 Cohesion: 0.18
@@ -600,8 +595,8 @@ Cohesion: 0.20
 Neurons (9): 0. FIRST MESSAGE BEHAVIOUR (do this immediately, no questions first), 1. LOCKED SPEC, 2. WHAT "TOP TIER" MEANS HERE (non-negotiable quality), 3. CREATIVE FREEDOM (anti-template), 4. WHAT EXISTS (reuse, do not rewrite), 5. PUPPET / ENGINE FACTS LEARNED (avoid these bugs), 6. PIPELINE PER VIDEO, 7. HONEST LIMITS (state them, never over-promise) (+1 more)
 
 ### Lobe 94 - "card.ts"
-Cohesion: 0.22
-Neurons (3): blobTex, Card, Draw
+Cohesion: 0.20
+Neurons (4): three, blobTex, Card, Draw
 
 ### Lobe 95 - "column"
 Cohesion: 0.31
@@ -611,9 +606,9 @@ Neurons (4): build(), build(), column(), lintel()
 Cohesion: 0.22
 Neurons (8): Faces and bodies (characters25/Person - the only character rig), First measurement (2026-11-16, picture holds over 3 s, captions band excluded), Motion rules (adopted 2026-11-16 from motion-director, github.com/sharbelxyz/motion-director, MIT), Settings used so far (each new video gets a new setting in the same style), Style bible - TheLittleEpic (keep every video identical in look and sound), Text and captions, Textures and drawing, Voice
 
-### Lobe 97 - "channel.ts"
-Cohesion: 0.18
-Neurons (11): POSES, keys, Sheet(), CAPTIONS, CAST, EXTRAS, HAIR, LAB (+3 more)
+### Lobe 97 - "scripts"
+Cohesion: 0.40
+Neurons (5): scripts, skill, stills, studio, typecheck
 
 ### Lobe 98 - "Long-form 1: Joe Simpson, Siula Grande, Peru 1985 (16:9, target 10-12 min)"
 Cohesion: 0.22
@@ -625,7 +620,7 @@ Neurons (7): fd, [file, maxHold = "3"], holds, out, sig, ymax, ymin
 
 ### Lobe 101 - "Post.tsx"
 Cohesion: 0.25
-Neurons (6): postprocessing, @react-three/postprocessing, msaa(), PostChain(), PostState, usePost()
+Neurons (6): postprocessing, @react-three/fiber, @react-three/postprocessing, msaa(), PostChain(), PostState
 
 ### Lobe 102 - "look.ts"
 Cohesion: 0.25
@@ -668,8 +663,8 @@ Cohesion: 0.48
 Neurons (7): dirOf(), frameOf(), gPt(), handAt(), rad(), reach(), rosaWithGuitar()
 
 ### Lobe 112 - "market.tsx"
-Cohesion: 0.13
-Neurons (23): Market(), Anchor(), AWNINGS, Bunting, Crate(), FarStall(), guitarOnStand(), Handshake() (+15 more)
+Cohesion: 0.14
+Neurons (32): Market(), Bunting, clamp01(), Crate(), FarStall(), fit(), fmtPrice(), GuessBar() (+24 more)
 
 ### Lobe 113 - "lf07-afraid "You're Afraid of Everything. That's Why You're Still Alive." (invented; owner 25 Dec: "Make the next long form video for tommorow")"
 Cohesion: 0.22
@@ -680,8 +675,8 @@ Cohesion: 0.22
 Neurons (8): Always on screen, Best pictures, spend the time here, Cast (ALL NEW, compare with every earlier cast; adults), lf08-dog "There's a Dog in Your Kitchen. You Don't Have a Dog." (invented, funny, warm; owner 29 Dec: "Make also a new long form video for today with the new type of story"), Motion / picture rules, Order and times (owner wants it TODAY; target: finished film by 17:00 UTC), SCRIPT v2 (29 Dec 12:10Z, replaces the first one; the owner asked if it is really in the style of his example), Sound
 
 ### Lobe 115 - "ant.ts"
-Cohesion: 0.33
-Neurons (5): AntExpr, AntPose, drawAnt(), ell(), P2
+Cohesion: 0.29
+Neurons (6): AntExpr, antKey(), AntPose, drawAnt(), ell(), P2
 
 ### Lobe 116 - "gen-registry.mjs"
 Cohesion: 0.29
@@ -700,16 +695,16 @@ Cohesion: 0.22
 Neurons (8): Decision on 4 Jan, Ideas, best first, New style decision: AFTER 3 January 2027 (owner 28 Dec: "If by 2 january other videos dont pop i have to find a new style that attract more viewers, can you make new ideas" -> "Lets do after 3 January"), NEW TOP IDEA (28 Dec 18:30Z): the DEAD-SERIOUS STUPID GUIDE ("What to do if..."), Own numbers (1-28 Dec), Own script 1: THE WRONG CAR (~40 s, made up), Owner 28 Dec evening: "Should i post videos like this i just found a french channel but mine should be in english" (+ full tutorial transcript, same Mark AI Guy film as 24 Dec, now with editing + thumbnail part: CapCut auto captions, background music low, thumbnail from the same chat; nothing new for us), Small/new channels that work NOW
 
 ### Lobe 120 - "THE STYLE THE OWNER WANTS (29 Dec 2026). READ THIS FIRST, BEFORE EVERY NEW VIDEO, SHORT OR LONG"
-Cohesion: 0.29
-Neurons (6): 1. LOOK = 2.5D, exactly like THE WRONG CAR (x4test/out/wrongcar-25d.mp4, YouTube KirkgvfqR6M), 2. SCRIPT TYPE: the two scripts he pasted (somebody else's stories: learn the FORM, never copy the story), 3. VOICE: calm British man (bm_george, speed 1.28, en-gb), human pauses., 4. BEFORE SENDING HIM ANYTHING: put a picture of the new video next to a picture of The Wrong Car, and the script next to the two examples. If either looks different: do not send it., THE STYLE THE OWNER WANTS (29 Dec 2026). READ THIS FIRST, BEFORE EVERY NEW VIDEO, SHORT OR LONG, What every script of ours must have (tick all before recording a voice)
+Cohesion: 0.25
+Neurons (7): 1. LOOK = 2.5D, exactly like THE WRONG CAR (x4test/out/wrongcar-25d.mp4, YouTube KirkgvfqR6M), 2. SCRIPT TYPE: the two scripts he pasted (somebody else's stories: learn the FORM, never copy the story), 3. VOICE: calm British man (bm_george, speed 1.28, en-gb), human pauses., 3b. MOVEMENT MUST BE FUNNY (owner, 29 Dec: "it has to be funny the movements like on the youtube short that i pasted the last scripts"), 4. BEFORE SENDING HIM ANYTHING: put a picture of the new video next to a picture of The Wrong Car, and the script next to the two examples. If either looks different: do not send it., THE STYLE THE OWNER WANTS (29 Dec 2026). READ THIS FIRST, BEFORE EVERY NEW VIDEO, SHORT OR LONG, What every script of ours must have (tick all before recording a voice)
 
 ### Lobe 121 - "vote-06-steps: "Your Watch Says 10,000 Steps. You Were Asleep." (invented story, 46-52 s) FOR TONIGHT"
 Cohesion: 0.22
 Neurons (8): Must be measured (as vote-05): actcheck, centre, captions, sync, -14 LUFS, transcript, no black or frozen frames, 6 pictures per second sheets of all shots looked at, encoder -b:a 256k -aac_pns 0 -aac_tns 0, under 95 MB. Main person always in shot and centred., People: this IS a family story, so they look related (own new family, different from sitter/moms families), Places, Script (marks.txt; [x] = seconds of silence; small changes only if the voice needs it), The truth (never said or written in title/post), vote-06-steps: "Your Watch Says 10,000 Steps. You Were Asleep." (invented story, 46-52 s) FOR TONIGHT, Way of working, What is improved, from his own numbers
 
 ### Lobe 122 - "figure.tsx"
-Cohesion: 0.21
-Neurons (12): Arms, circ(), FACE, FigExpr, FigLook, FigPose, line(), LOOKS (+4 more)
+Cohesion: 0.13
+Neurons (16): Do / don't, Motion rules (on top of brain/style-bible.md motion rules), Palette (`NEON`), WHAT IF style - "Golden Neon" (owner look, 2026-11-21), Arms, circ(), FACE, FigExpr (+8 more)
 
 ### Lobe 123 - "Notes from the owner's "zelva-story-video" skill zip (Warden AI), read 2026-12-06"
 Cohesion: 0.40
@@ -771,9 +766,9 @@ Neurons (6): Must be measured, People (all new, clearly different from vote-01..
 Cohesion: 0.29
 Neurons (6): New cast, Rules, Shots (new shot every 1-1.8 s, camera gently moving), Truth of the story, TWO NEW OWNER RULES (all next videos), win-01-lamp "He Looks At Your Window Every Night" (current theme: invented survival story with a twist; started 24 Dec)
 
-### Lobe 193 - "AntScene"
-Cohesion: 0.38
-Neurons (7): AntScene(), blinkAt(), pose(), step(), walking(), antKey(), kick()
+### Lobe 193 - "PerspectiveRoad"
+Cohesion: 0.67
+Neurons (3): persp(), PerspectiveRoad(), perspectiveTangent()
 
 ### Lobe 194 - "lf05-bridge "Both Ends of the Bridge Fell. You're in the Middle." (invented; owner 24 Dec ~15:00 Brussels: "Also make a long form video for tonight")"
 Cohesion: 0.33
@@ -823,14 +818,6 @@ Neurons (11): Asset index, Day 10 sets and rigs (2026-12-15) - LittleEpicShorts 
 Cohesion: 0.40
 Neurons (4): A. Picture: tools (all free, open source), B. Voice: free options (Gemini TTS risk: forum reports in Nov 2026 the free tier of newer Gemini TTS models was cut, Owner-suggested repos (evaluated 19 Dec, read-only, no code run), Tools research 19 Dec 2026 (owner: "do a deep research for tools or skill that could help fixing that ... and a better free voice")
 
-### Lobe 206 - "cueTime"
-Cohesion: 0.22
-Neurons (9): cueAt(), cueAbs(), cueLocal(), makeWhatIfScene(), NeonDefs(), Stage(), WiShot(), cueTime() (+1 more)
-
-### Lobe 207 - "ShotView"
-Cohesion: 0.29
-Neurons (7): cueLocal(), morph(), MorphPres(), renderDpr(), Scene(), ShadowSetup(), ShotView()
-
 ### Lobe 208 - "Scripts in the owner's type, for the 2.5D look (29 Dec 2026)"
 Cohesion: 0.25
 Neurons (7): A. HAPPY NEW YEAR TOO EARLY v2 (Thu 31 Dec 21:30), B. NOT MY DOG v2 (long film, about 3.5-4 min, 1920x1080), C. WATCH MY BAG (Wed 30 Dec 21:25): script stays as in guide-shorts.md 5b (right type), new British voice, 2.5D look, D. THE PIGEON v2 (Fri 1 Jan), E. THE STRANGER'S PHOTO v2 (Sat 2 Jan), F. THE STRANGER'S SOCK v2 (Sun 3 Jan), Scripts in the owner's type, for the 2.5D look (29 Dec 2026)
@@ -843,37 +830,25 @@ Neurons (3): Findings, Targets for our mix (voice at -15 LUFS), Zelva music, mea
 Cohesion: 0.50
 Neurons (4): KaiTable(), Coins(), Guitar, GuitarStand()
 
-### Lobe 211 - "globeTex"
-Cohesion: 0.50
-Neurons (5): 2026-11-21 wi-gta-nosleep REMAKE in Stick3D + Golden Neon (stills only, local, not pushed/published), blob(), Earth(), globeTex(), llxy()
-
-### Lobe 235 - "WHAT IF style - "Golden Neon" (owner look, 2026-11-21)"
-Cohesion: 0.40
-Neurons (4): Do / don't, Motion rules (on top of brain/style-bible.md motion rules), Palette (`NEON`), WHAT IF style - "Golden Neon" (owner look, 2026-11-21)
-
-### Lobe 236 - "Office"
-Cohesion: 0.67
-Neurons (3): Office(), WallFix(), CounselorOffice()
-
 ## Knowledge Gaps
 - **6 isolated node(s):** `mybrain-mcp`, `@remotion/bundler`, `@remotion/renderer`, `@types/react`, `@types/three` (+1 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1470 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1471 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **94 thin communities (<3 nodes) omitted from report** — run `mybrain query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `Box` to `EpisodeShort.tsx`, `goalkeeper-still/story.tsx`, `ant-kitchen/story.tsx`, `slow-queue/story.tsx`, `package.json`, `react`, `gta-ufo/story.tsx`, `lift-button/story.tsx`, `wi-gta-healing/story.tsx`, `wi-gta-leonida/story.tsx`, `wi-gta-respawn/story.tsx`, `wi-gta-snow/story.tsx`, `wi-gta-npc/story.tsx`, `toast/story.tsx`, `wi-gta-breath/story.tsx`, `wi-gta-money/story.tsx`, `gta-radio/story.tsx`, `tickle/story.tsx`, `pizzeria.tsx`, `gta-redlight/story.tsx`, `wi-eclipse-2027/story.tsx`, `wi-gta-physics/story.tsx`, `wi-gta-nosleep/story.tsx`, `gta-army/story.tsx`, `whatif/kit.tsx`, `first-offer/story.tsx`, `winner/story.tsx`, `auction.tsx`, `pole/story.tsx`, `silent/story.tsx`, `army.tsx`, `gamenight.tsx`, `arrive`, `remotion`, `banner.tsx`, `channel.ts`, `Post.tsx`, `market.tsx`, `figure.tsx`?**
+- **Why does `react` connect `react` to `person.tsx`, `ant-kitchen/story.tsx`, `slow-queue/story.tsx`, `package.json`, `react`, `gta-ufo/story.tsx`, `lift-button/story.tsx`, `stick3d/kit.tsx`, `wi-gta-healing/story.tsx`, `wi-gta-leonida/story.tsx`, `disp`, `wi-gta-respawn/story.tsx`, `wi-gta-snow/story.tsx`, `wi-gta-npc/story.tsx`, `toast/story.tsx`, `wi-gta-breath/story.tsx`, `wi-gta-money/story.tsx`, `gta-radio/story.tsx`, `tickle/story.tsx`, `pizzeria.tsx`, `gta-redlight/story.tsx`, `wi-eclipse-2027/story.tsx`, `wi-gta-physics/story.tsx`, `wi-gta-nosleep/story.tsx`, `gta-army/story.tsx`, `whatif/kit.tsx`, `first-offer/story.tsx`, `winner/story.tsx`, `auction.tsx`, `pole/story.tsx`, `silent/story.tsx`, `square.tsx`, `gamenight.tsx`, `arrive`, `banner.tsx`, `Post.tsx`, `market.tsx`, `figure.tsx`?**
   _High betweenness centrality (0.074) - this node is a cross-community bridge._
 - **What connects `mybrain-mcp`, `@remotion/bundler`, `@remotion/renderer` to the rest of the system?**
   _6 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sys` be split into smaller, more focused modules?**
   _Cohesion score 0.13109243697478992 - nodes in this community are weakly interconnected._
-- **Why does `remotion` connect `remotion` to `EpisodeShort.tsx`, `goalkeeper-still/story.tsx`, `ant-kitchen/story.tsx`, `slow-queue/story.tsx`, `package.json`, `react`, `gta-ufo/story.tsx`, `lift-button/story.tsx`, `Box`, `wi-gta-healing/story.tsx`, `wi-gta-leonida/story.tsx`, `wi-gta-respawn/story.tsx`, `wi-gta-snow/story.tsx`, `wi-gta-npc/story.tsx`, `toast/story.tsx`, `wi-gta-breath/story.tsx`, `wi-gta-money/story.tsx`, `gta-radio/story.tsx`, `tickle/story.tsx`, `gta-redlight/story.tsx`, `wi-eclipse-2027/story.tsx`, `wi-gta-physics/story.tsx`, `wi-gta-nosleep/story.tsx`, `gta-army/story.tsx`, `whatif/kit.tsx`, `first-offer/story.tsx`, `winner/story.tsx`, `pole/story.tsx`, `silent/story.tsx`, `arrive`, `Post.tsx`?**
+- **Why does `remotion` connect `react` to `person.tsx`, `ant-kitchen/story.tsx`, `slow-queue/story.tsx`, `package.json`, `react`, `gta-ufo/story.tsx`, `lift-button/story.tsx`, `stick3d/kit.tsx`, `wi-gta-healing/story.tsx`, `wi-gta-leonida/story.tsx`, `wi-gta-respawn/story.tsx`, `wi-gta-snow/story.tsx`, `wi-gta-npc/story.tsx`, `toast/story.tsx`, `wi-gta-breath/story.tsx`, `wi-gta-money/story.tsx`, `gta-radio/story.tsx`, `tickle/story.tsx`, `gta-redlight/story.tsx`, `wi-eclipse-2027/story.tsx`, `wi-gta-physics/story.tsx`, `wi-gta-nosleep/story.tsx`, `gta-army/story.tsx`, `whatif/kit.tsx`, `first-offer/story.tsx`, `winner/story.tsx`, `pole/story.tsx`, `silent/story.tsx`, `arrive`, `Post.tsx`?**
   _High betweenness centrality (0.022) - this node is a cross-community bridge._
-- **Should `goalkeeper-still/story.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.07918552036199095 - nodes in this community are weakly interconnected._
-- **Why does `cueTime()` connect `cueTime` to `EpisodeShort.tsx`, `goalkeeper-still/story.tsx`, `ant-kitchen/story.tsx`, `slow-queue/story.tsx`, `gta-ufo/story.tsx`, `lift-button/story.tsx`, `wi-gta-healing/story.tsx`, `wi-gta-leonida/story.tsx`, `wi-gta-respawn/story.tsx`, `wi-gta-snow/story.tsx`, `wi-gta-npc/story.tsx`, `toast/story.tsx`, `wi-gta-breath/story.tsx`, `wi-gta-money/story.tsx`, `gta-radio/story.tsx`, `gta-redlight/story.tsx`, `wi-eclipse-2027/story.tsx`, `wi-gta-physics/story.tsx`, `wi-gta-nosleep/story.tsx`, `gta-army/story.tsx`, `whatif/kit.tsx`, `first-offer/story.tsx`, `winner/story.tsx`, `AntScene`, `pole/story.tsx`, `silent/story.tsx`, `ShotView`?**
+- **Should `react` be split into smaller, more focused modules?**
+  _Cohesion score 0.11428571428571428 - nodes in this community are weakly interconnected._
+- **Why does `cueTime()` connect `wi-eclipse-2027/story.tsx` to `react`, `ant-kitchen/story.tsx`, `slow-queue/story.tsx`, `gta-ufo/story.tsx`, `lift-button/story.tsx`, `wi-gta-healing/story.tsx`, `wi-gta-leonida/story.tsx`, `wi-gta-respawn/story.tsx`, `wi-gta-snow/story.tsx`, `wi-gta-npc/story.tsx`, `toast/story.tsx`, `wi-gta-breath/story.tsx`, `wi-gta-money/story.tsx`, `gta-radio/story.tsx`, `gta-redlight/story.tsx`, `wi-gta-physics/story.tsx`, `wi-gta-nosleep/story.tsx`, `gta-army/story.tsx`, `whatif/kit.tsx`, `first-offer/story.tsx`, `winner/story.tsx`, `pole/story.tsx`, `silent/story.tsx`?**
   _High betweenness centrality (0.020) - this node is a cross-community bridge._
-- **Should `dependencies` be split into smaller, more focused modules?**
-  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
+- **Should `person.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.0784313725490196 - nodes in this community are weakly interconnected._

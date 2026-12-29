@@ -22,4 +22,12 @@ The two full texts (someone who does not flush; a salesperson who follows you) a
 7. Last word "because", which runs into the first sentence.
 8. About 150-175 words for a Short. Own situation, checked on YouTube first. Nobody hurt. New characters.
 ## 3. VOICE: calm British man (bm_george, speed 1.28, en-gb), human pauses.
+## 3b. MOVEMENT MUST BE FUNNY (owner, 29 Dec: "it has to be funny the movements like on the youtube short that i pasted the last scripts")
+References: Absurd Brian pDKdZfTIYp8 (salesperson), Paper Motion h1gglsApNBA (flush). Only stills seen (i.ytimg.com), the films can't be opened from here. Learn, never copy.
+1. Every order is really DONE with the whole body: run, jump, crawl on all fours, climb, slide. Feet visible.
+2. Bodies far out of balance (lean 20-35 degrees), loose arms, high knees, sudden dead stop.
+3. The other one copies it half a second later, glued to YOU, no personal space.
+4. Face: deadly serious, or one much too big smile held too long. Nothing in between.
+5. Undignified poses done seriously; big height difference (one stands, one on the floor).
+6. TEST: sound and text off. Every step must still be funny. If not, do not render.
 ## 4. BEFORE SENDING HIM ANYTHING: put a picture of the new video next to a picture of The Wrong Car, and the script next to the two examples. If either looks different: do not send it.
