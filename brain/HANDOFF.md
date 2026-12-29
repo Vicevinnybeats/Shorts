@@ -524,3 +524,8 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 
 ## 29 Dec: owner: "Make the next video complete" = GO for The Wrong Car
 - Builder a539e8704dbca3e08 pauses pigs, makes own draft check, then the final /home/user/x4test/out/wrongcar-25d.mp4 + sheet + cover. Afterwards pigs resumes. Scheduling only after the owner has seen the finished film (proposed Mon 4 Jan evening).
+
+## 29 Dec 06:55Z: The Wrong Car is finished and sent
+- /home/user/x4test/out/wrongcar-25d.mp4 (40.0 s, 36.6 MB, 1200 different pictures, -14.2 LUFS, every line heard, loop closes) + wrongcar-25d-cover.png. Post text: /home/user/x4test/wrongcar/post.txt. NOT scheduled, needs the owner's OK (proposed Mon 4 Jan evening).
+- Weak spots: yellow text on a yellow car (readable by its outline), hand-holding is a small gesture, seasons go by fast.
+- Pigs: all scenes rendered, being joined.
