@@ -561,3 +561,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 29 Dec 12:55Z owner sent TubeLabHQ/youtube-research-skills: read, useful METHOD without the paid data, see brain/tubelab-method.md. Use it for the January plan (4 Jan). Vary titles of the guide Shorts.
 
 - 29 Dec 13:00Z owner sent a 2nd example (salesperson) "i want a video" in this style -> own script WATCH MY BAG (guide-shorts.md 5b), given to the guide builder as number 2 (Fri 1 Jan); sock moves to Mon 4 Jan.
+
+- 29 Dec ~13:10Z owner: "Replace also the video for 30 decemeber then in the same topic" -> WATCH MY BAG planned for Wed 30 Dec 20:25Z instead of the marathon. NEW PLAN: 30 bag, 31 new year, 1 Jan pigeon, 2 Jan photo, 3 Jan sock, 4 Jan open. Marathon stays scheduled as the safety net until the bag is finished AND approved. Then: YouTube cYYl-V0wzBQ take the publishAt off (stay private, do not delete), owner deletes IG + TT marathon in Buffer, then schedule the bag. Reminder trig_01SrWT2cNEoJdYZZ92Msa129 (30 Dec 20:32Z) then checks the bag.
