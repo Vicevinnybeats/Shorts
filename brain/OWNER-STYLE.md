@@ -5,6 +5,7 @@ Owner again, 29 Dec: "Just make remake the dog video and the other shorts that y
 
 ## 1. LOOK = 2.5D, exactly like THE WRONG CAR (x4test/out/wrongcar-25d.mp4, YouTube KirkgvfqR6M)
 - Real depth: soft textured sets, blur in the distance, soft light and shadows, big round heads with fine outlines, moving camera with parallax.
+- APPROVED by the owner 29 Dec ("Yes"): x4test/bag25/stills/bag25-stills.jpg = second model picture.
 - Made with the 2.5D engine: /home/user/x4test/pigs (engine), /home/user/x4test/wrongcar (best example), x4test/BRIEF5-steps-25d.md.
 - NOT ALLOWED any more: the flat cartoon kit look (stick-style kit, flat walls, thick outlines everywhere). He calls that "the old style". Examples of WRONG: guide-1-newyear-v1, lf08-dog-v1, guide-5b-bag, balloon, raft, lamp, ice.
 - This replaces the older note "old style = channel default" in acting-rules.md.
