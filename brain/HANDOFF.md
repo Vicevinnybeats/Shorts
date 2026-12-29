@@ -529,3 +529,7 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - /home/user/x4test/out/wrongcar-25d.mp4 (40.0 s, 36.6 MB, 1200 different pictures, -14.2 LUFS, every line heard, loop closes) + wrongcar-25d-cover.png. Post text: /home/user/x4test/wrongcar/post.txt. NOT scheduled, needs the owner's OK (proposed Mon 4 Jan evening).
 - Weak spots: yellow text on a yellow car (readable by its outline), hand-holding is a small gesture, seasons go by fast.
 - Pigs: all scenes rendered, being joined.
+
+## 29 Dec 07:20Z: pigs film finished and sent
+- /home/user/x4test/out/pigs-25d.mp4 (33.9 s, 42.8 MB, -14.1 LUFS). Post text /home/user/x4test/pigs/post.txt, no cover yet. NOT scheduled. "A million visitors" = one paper only.
+- Waiting for the owner: marathon (OK + day), wrong car (OK for 4 Jan), pigs (OK + day), steps on YouTube (delete the red post + OK). After an approval the builder may delete that film's frames (1.6 GB free now).
