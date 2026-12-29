@@ -38,3 +38,13 @@ First, go back in. [0.4] Stand between the grandparents. [0.4] Put your arms aro
 Second, learn the names. [0.3] Quickly. [0.4] The small one is Leo. [0.4] Say: Leo, you've grown. [0.4] He'll check. [0.4] He has. [0.8]
 Third, when they go home, go home with them. [0.4] Sit in the middle. [0.6] In the evening, they'll look at the photo, and somebody will ask: who is that? [0.5] Point at the father. [0.9]
 Now everybody looks at the father. [0.7] Next summer, he's the one who takes the picture. [0.5] And one day, a stranger walks into it, and ducks. [0.5] Don't let him. [0.4] Say: come here. [0.4] You're one of us, because... (loop)
+
+## 5b. WATCH MY BAG (Fri 1 Jan, made right after New Year; sock moves to Mon 4 Jan). No guide Short with this found in two searches (HELM + others have serious/scary bag stories)
+If a stranger at the station asks: can you watch my bag for a minute? [0.3] Most people say: sure, no problem. [0.4] And then they look at their phone. [0.4] But that's a mistake. [0.4] You see... [0.3] the bag knows. [0.5] There are three steps. [0.6]
+First, watch it. [0.4] Really watch it. [0.4] Don't blink. [0.4] It has wheels. [0.3] It's waiting for that. [0.5] When it rolls, you run. [0.3] Down the stairs. [0.3] Through the fountain. [0.4] Sit on it. [0.4] Good. [0.8]
+Second, count to sixty. [0.6] He's not back. [0.4] Then it's your bag. [0.4] Put on his coat. [0.3] Take his train. [0.3] Get off where he lives. [0.4] Hug his mother. [0.4] She'll say you've lost weight. [0.4] Say thank you. [0.8]
+Third, eat his soup. [0.3] Sleep in his bed. [0.5] In the middle of the night, the doorbell rings. [0.5] It's him. [0.3] He ran the whole way. [0.5] Don't say sorry. [0.4] Look him straight in the eyes. [0.4] Put his mother's hand in his hand... [0.4] and say: can you watch her for a minute? [0.8] Take the bag. [0.3] And go. [0.6] He'll say: sure, no problem. [0.6] Because... (loop)
+
+## LESSON from the owner's 2nd example (salesperson, 29 Dec; its story is taken, never copy)
+Two everyday sentences are said at the start by the normal people and come back at the end from the OTHER mouth. YOU do to him what he did to you. Short physical orders (faster, jump, run), he copies you, "he is very professional". New scripts: always a sentence that comes back + a chase or another body gag.
+TAKEN too: "make yourself at home" (10+), on hold / "your call is important" (many), stranger asks to take a photo, mistaking a stranger for a friend, trip and fall, dog barks.
