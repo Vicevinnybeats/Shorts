@@ -577,3 +577,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 29 Dec ~16:00Z OWNER: remake New Year AND the dog film in the look of The Wrong Car + new script type. Dog upload CANCELLED, nothing on YouTube (do not upload lf08-dog-v1; copy in his Drive). Guide builder stopped (pigeon flat render), voices of pigeon/photo/sock reusable. New scripts: brain/style25-scripts.md. Owner then: "Just make remake the dog video and the other shorts that you made" = remake ALL. Order by date: bag (30 Dec), New Year (31 Dec), dog film, pigeon, photo, sock. Marathon stays scheduled 30 Dec as backup. Builder a539e8704dbca3e08 (2.5D).
 
 - 29 Dec ~16:30Z OWNER APPROVED THE STYLE ("Yes") on x4test/bag25/stills/bag25-stills.jpg: this is the look for ALL new Shorts + the dog film. Finished films still need his OK before scheduling.
+
+- 29 Dec ~17:00Z 2.5D plan (builder measured 4.0 s/frame, plans 5-6): bag final due ~20:30Z tonight; New Year ~30 Dec 05Z; pigeon ~13Z; dog (~3:15) ~31 Dec early morning; photo, sock 31 Dec evening. New Year script cut by 3 lines to keep voice speed 1.28.

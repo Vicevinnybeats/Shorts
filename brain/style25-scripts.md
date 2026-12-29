@@ -2,9 +2,9 @@
 ## A. HAPPY NEW YEAR TOO EARLY v2 (Thu 31 Dec 21:30)
 If you shout happy new year too early, most people laugh and say: sorry, my watch is fast. [0.4] But that's a mistake. [0.4] You see... [0.3] now everybody thinks you can't count. [0.5] There are three steps. [0.6]
 First, don't stop. [0.3] Hug everybody. [0.3] Hug the lamp. [0.4] If somebody says it's ten to twelve, look at him with pity. [0.4] He still lives in last year. [0.7]
-Second, fix the clocks. [0.3] All of them. [0.3] Run to the neighbour. [0.3] Climb in through the window. [0.3] Put his clock on midnight, and shout. [0.4] He shouts too. [0.3] He's a good neighbour. [0.4] Now run together. [0.3] Next house. [0.3] Jump over the cat. [0.3] The cat comes too. [0.7]
-Third, climb up the church tower. [0.3] Hang on the big hand, and pull, until it's twelve. [0.4] The bells ring. [0.3] The fireworks start. [0.3] Everybody cries. [0.4] Nobody asks. [0.7]
-Then, at the real midnight, one man steps onto his balcony, and shouts: happy new year. [0.5] The whole street looks at him. [0.4] Stand next to him. [0.3] Look him straight in the eyes, and whisper: [0.3] sorry, your watch is slow. [0.6] He'll laugh, and sit down. [0.4] But that's a mistake, because... (loop)
+Second, fix the clocks. [0.3] All of them. [0.3] Run to the neighbour. [0.3] Climb in through the window. [0.3] Put his clock on midnight, and shout. [0.4] He shouts too. [0.3] He's a good neighbour. [0.4] Now run together. [0.3] Jump over the cat. [0.3] The cat comes too. [0.7]
+Third, climb up the church tower. [0.3] Hang on the big hand, and pull, until it's twelve. [0.4] The bells ring. [0.3] The fireworks start. [0.4] Nobody asks. [0.7]
+Then, at the real midnight, one man steps onto his balcony, and shouts: happy new year. [0.5] The whole street looks at him. [0.3] Look him straight in the eyes, and whisper: [0.3] sorry, your watch is slow. [0.6] He'll laugh, and sit down. [0.4] But that's a mistake, because... (loop)
 
 ## B. NOT MY DOG v2 (long film, about 3.5-4 min, 1920x1080)
 If a dog that isn't yours is sitting in your kitchen, most people say aww, and give him a biscuit. [0.5] But that's a mistake. [0.5] You see... [0.4] now he works here. [0.8] There are seven steps. [0.8]
