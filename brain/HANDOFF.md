@@ -537,3 +537,6 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 ## 29 Dec 11:45Z: owner screenshot (12:43): steps Short still red on YouTube in Buffer, item now shows 06:24 today
 - So it was tried again at 06:24 Brussels (about 33 h after the last Buffer Short) and failed again; the exact error text of this try is not known. The simple "24 h + 5 min" explanation is therefore doubtful. Playlist checked: NOT on YouTube. Babysitter tonight 21:20 may fail too -> check at 20:32Z, backup = direct upload on the owner's OK.
 - Red post not deleted yet; asked again for delete + OK.
+
+## 29 Dec 11:46Z: steps Short UPLOADED directly to YouTube (owner deleted the red post)
+- video id zWFGapl2g5I, public, https://youtube.com/shorts/zWFGapl2g5I . NEVER upload it again. IG/TikTok of this Short not confirmed by the owner yet.
