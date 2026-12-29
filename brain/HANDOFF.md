@@ -540,3 +540,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 
 ## 29 Dec 11:46Z: steps Short UPLOADED directly to YouTube (owner deleted the red post)
 - video id zWFGapl2g5I, public, https://youtube.com/shorts/zWFGapl2g5I . NEVER upload it again. IG/TikTok of this Short not confirmed by the owner yet.
+
+- 29 Dec ~11:50Z owner: "Replace the video for 30 december with a new one you made here" (= the BUS Short, Wed 30 Dec 21:25). I proposed the MARATHON; waiting: he deletes the 3 bus posts + confirms. Then YouTube directly (private + publishAt 2026-12-30T20:25:00Z, not via Buffer), IG + TikTok via Buffer.
