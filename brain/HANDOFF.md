@@ -581,3 +581,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 29 Dec ~17:00Z 2.5D plan (builder measured 4.0 s/frame, plans 5-6): bag final due ~20:30Z tonight; New Year ~30 Dec 05Z; pigeon ~13Z; dog (~3:15) ~31 Dec early morning; photo, sock 31 Dec evening. New Year script cut by 3 lines to keep voice speed 1.28.
 
 - 29 Dec 20:32Z THE WRONG CAR LIVE on YouTube KirkgvfqR6M (20:20:24Z), once; 196 views / 4 likes after 12 min. Steps zWFGapl2g5I 1,127 / 6 after 8 h 46 min. IG/TT: owner checks under Sent. Bag 2.5D final still rendering.
+
+- 29 Dec ~21:20Z BAG 2.5D finished: build/share/bag-25d.mp4 (59.4 s, 1782 frames, 64 MB, -14.3 LUFS, -3.0 dBTP, words + pictures checked), cover bag-25d-cover.png, text x4test/bag25/post.txt. SENT to owner. After OK + marathon deleted on IG + TT in Buffer: take publishAt off YouTube cYYl-V0wzBQ, schedule bag 30 Dec 20:25Z (YouTube direct, IG + TT Buffer), update trig_01SrWT2cNEoJdYZZ92Msa129. New Year final running (~00:15Z).
