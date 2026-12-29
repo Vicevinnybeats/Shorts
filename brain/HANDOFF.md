@@ -542,3 +542,8 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - video id zWFGapl2g5I, public, https://youtube.com/shorts/zWFGapl2g5I . NEVER upload it again. IG/TikTok of this Short not confirmed by the owner yet.
 
 - 29 Dec ~11:50Z owner: "Replace the video for 30 december with a new one you made here" (= the BUS Short, Wed 30 Dec 21:25). I proposed the MARATHON; waiting: he deletes the 3 bus posts + confirms. Then YouTube directly (private + publishAt 2026-12-30T20:25:00Z, not via Buffer), IG + TikTok via Buffer.
+
+## 29 Dec 12:05Z
+- MARATHON replaces the bus Short, Wed 30 Dec 20:25Z (21:25 Brussels). Owner deleted the 3 bus posts. NEVER re-add: YouTube cYYl-V0wzBQ (direct upload, private + publishAt, not via Buffer), IG 6b339eb61f0b823c0206f2cb, TT 6b339ec35e1ebdebd3052f87, Drive copy 1sp-VkhM6zSjHW1CKF_m3UCCRtLkZg99r. Its render frames deleted (master kept).
+- Owner: "Make also a new long form video for today with the new type of story" -> lf08-dog "There's a Dog in Your Kitchen. You Don't Have a Dog." (guide type). Script brain/lf08-dog-script.txt, brief brain/lf08-dog-brief.md, worktree wt-dog. First idea ("said yes to a question you didn't hear") was taken (3 Shorts this week). NOT to be uploaded before the owner's OK. Target 17:00Z.
+- Numbers 12:00Z: cable car film jumped to 165 views (others 5-28); elevator Short 29.6K.
