@@ -533,3 +533,7 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 ## 29 Dec 07:20Z: pigs film finished and sent
 - /home/user/x4test/out/pigs-25d.mp4 (33.9 s, 42.8 MB, -14.1 LUFS). Post text /home/user/x4test/pigs/post.txt, no cover yet. NOT scheduled. "A million visitors" = one paper only.
 - Waiting for the owner: marathon (OK + day), wrong car (OK for 4 Jan), pigs (OK + day), steps on YouTube (delete the red post + OK). After an approval the builder may delete that film's frames (1.6 GB free now).
+
+## 29 Dec 11:45Z: owner screenshot (12:43): steps Short still red on YouTube in Buffer, item now shows 06:24 today
+- So it was tried again at 06:24 Brussels (about 33 h after the last Buffer Short) and failed again; the exact error text of this try is not known. The simple "24 h + 5 min" explanation is therefore doubtful. Playlist checked: NOT on YouTube. Babysitter tonight 21:20 may fail too -> check at 20:32Z, backup = direct upload on the owner's OK.
+- Red post not deleted yet; asked again for delete + OK.
