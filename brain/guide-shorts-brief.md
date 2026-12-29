@@ -1,3 +1,5 @@
+> **NEWEST STYLE RULE: brain/OWNER-STYLE.md (29 Dec, 2.5D look of The Wrong Car + the two pasted scripts). It wins over everything older in this file.**
+
 # GUIDE SHORTS, one after another (owner 29 Dec: "Make all them from 29 today till jan 3 but one by one", in the "dead-serious guide" style)
 Scripts: /home/user/shorts/brain/guide-shorts.md. ORDER: 1 New Year too early (31 Dec) -> 3 the sock (1 Jan) -> 4 the pigeon (2 Jan) -> 4b the stranger's photo (3 Jan). NOT number X. The text is final; change a word only if the voice cannot say it. "(loop)" = the last word runs into the first sentence, last frame = first frame.
 Finish one completely (film, checks, cover, post text, report) before you start the next.

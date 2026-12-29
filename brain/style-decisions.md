@@ -1,3 +1,5 @@
+> **NEWEST STYLE RULE: brain/OWNER-STYLE.md (29 Dec, 2.5D look of The Wrong Car + the two pasted scripts). It wins over everything older in this file.**
+
 # Style decisions
 
 | Date | Decision | Why |

@@ -1,3 +1,5 @@
+> **NEWEST STYLE RULE: brain/OWNER-STYLE.md (29 Dec, 2.5D look of The Wrong Car + the two pasted scripts). It wins over everything older in this file.**
+
 # GUIDE SHORTS = the Shorts style from now on (owner 29 Dec 2026: "And the shorts also from now in this style")
 VOICE from 1 Jan on: bm_george, speed 1.28, en-gb (owner rule 29 Dec).
 Form (from the owner's example; never copy that story): everyday awkward moment -> "most people do X. But that's a mistake. You see, now ..." -> three steps, calm ORDERS, YOU obey with a straight face, each order more insane -> last word "because..." runs into the first sentence. 30-45 s, max one warm line, YOU are the crazy one. Pictures play it 100 % seriously. Own situation, new characters every time, pauses, big yellow Poppins captions, truly 30 fps, labelled as a joke/fiction.

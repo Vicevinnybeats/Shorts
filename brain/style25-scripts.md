@@ -1,0 +1,39 @@
+# Scripts in the owner's type, for the 2.5D look (29 Dec 2026)
+## A. HAPPY NEW YEAR TOO EARLY v2 (Thu 31 Dec 21:30)
+If you shout happy new year too early, most people laugh and say: sorry, my watch is fast. [0.4] But that's a mistake. [0.4] You see... [0.3] now everybody thinks you can't count. [0.5] There are three steps. [0.6]
+First, don't stop. [0.3] Hug everybody. [0.3] Hug the lamp. [0.4] If somebody says it's ten to twelve, look at him with pity. [0.4] He still lives in last year. [0.7]
+Second, fix the clocks. [0.3] All of them. [0.3] Run to the neighbour. [0.3] Climb in through the window. [0.3] Put his clock on midnight, and shout. [0.4] He shouts too. [0.3] He's a good neighbour. [0.4] Now run together. [0.3] Next house. [0.3] Jump over the cat. [0.3] The cat comes too. [0.7]
+Third, climb up the church tower. [0.3] Hang on the big hand, and pull, until it's twelve. [0.4] The bells ring. [0.3] The fireworks start. [0.3] Everybody cries. [0.4] Nobody asks. [0.7]
+Then, at the real midnight, one man steps onto his balcony, and shouts: happy new year. [0.5] The whole street looks at him. [0.4] Stand next to him. [0.3] Look him straight in the eyes, and whisper: [0.3] sorry, your watch is slow. [0.6] He'll laugh, and sit down. [0.4] But that's a mistake, because... (loop)
+
+## B. NOT MY DOG v2 (long film, about 3.5-4 min, 1920x1080)
+If a dog that isn't yours is sitting in your kitchen, most people say aww, and give him a biscuit. [0.5] But that's a mistake. [0.5] You see... [0.4] now he works here. [0.8] There are seven steps. [0.8]
+First, say it. [0.3] Not my dog. [0.4] Say it to the dog. [0.3] Say it to the fridge. [0.4] The dog nods. [0.3] He knows. [0.9]
+Second, bring him back. [0.4] Don't use a rope. [0.3] A rope means he's yours. [0.4] Take his paw, and walk to number eleven, like two businessmen. [0.5] Ring the bell. [0.4] Look the old man straight in the eyes, and say: I believe this belongs to you. [0.5] Shake hands with the old man. [0.3] Shake hands with the dog. [0.4] Then run. [0.4] Lock the door. [0.3] Lock the window. [0.3] Push the sofa against the door. [0.5] Now turn around. [0.6] He's sitting on the sofa. [1.0]
+Third, bring him back faster. [0.4] Carry him. [0.3] He weighs as much as a washing machine. [0.4] Put him down, and sprint. [0.4] He sprints too. [0.3] He thinks it's training. [0.4] Jump over the hedge. [0.3] He jumps. [0.3] Jump over the postman. [0.3] He jumps. [0.3] The postman jumps too. [0.5] Now there are three of you in your kitchen. [0.5] Give the postman a biscuit. [0.4] He can go. [1.0]
+Fourth, stop being you. [0.4] Put on a moustache. [0.4] Walk in, and say: good evening, I'm Klaus. [0.4] Klaus doesn't like dogs. [0.4] Klaus only came to read the electricity meter. [0.5] Read the electricity meter. [0.6] Now turn around. [0.6] The dog is also wearing a moustache. [0.5] Shake his hand. [0.4] He's better at this than you. [1.0]
+Fifth, leave the city. [0.4] Take three buses. [0.3] Walk through a river. [0.3] Backwards. [0.4] Sit down in a café, on the other side of town. [0.4] Order one coffee. [0.5] The man at the next table puts down his newspaper. [0.8] Don't say hello. [0.4] Pay for his coffee. [0.3] He came a long way. [0.6] On the bus home, the driver says to him: good evening, sir. [0.5] And to you: [0.3] ticket, please. [1.0]
+Sixth, if he wants to be you, be him. [0.5] Get on the floor. [0.3] Eat from the bowl. [0.4] Turn around three times, and lie down. [0.4] If the neighbours look through the window, keep chewing. [0.4] Look back. [0.4] Until they leave. [0.7] The dog comes in. [0.3] In your dressing gown. [0.5] He looks at you for a long time. [0.4] He doesn't say aww. [1.0]
+Seventh, at midnight, he takes your hand. [0.4] No rope. [0.4] He walks you to number eleven, like two businessmen. [0.5] He rings the bell. [0.5] The old man looks at you. [0.4] Then he looks at the dog, and says: I believe this belongs to me. [0.7] Go in. [0.3] There's soup. [0.4] There are two chairs. [0.5] There have been two chairs for a long time. [1.2]
+Now you live at number eleven. [0.4] And the dog lives in your house. [0.4] He pays the gas. [0.4] He looks tired. [0.9]
+One night, you'll miss your toast. [0.4] Go back. [0.3] The key is under the plant. [0.4] Don't turn on the light. [0.4] Sit down in the kitchen. [0.4] Be very, very quiet. [0.8] Somebody comes down the stairs. [0.6] He looks you straight in the eyes, and whispers: [0.4] not my man. [1.0] Then he says aww, and gives you a biscuit. [0.6] But that's a mistake, because... (loop)
+
+## C. WATCH MY BAG (Wed 30 Dec 21:25): script stays as in guide-shorts.md 5b (right type), new British voice, 2.5D look
+
+## D. THE PIGEON v2 (Fri 1 Jan)
+If a pigeon takes one of your chips, most people say: hey, that's mine. [0.4] But that's a mistake. [0.4] You see... [0.3] now he thinks you're sharing. [0.5] There are three steps. [0.6]
+First, get down on the ground. [0.3] Hands behind your back. [0.3] Pick up a crumb. [0.3] With your mouth. [0.4] He looks at you. [0.3] Nod. [0.3] He nods too. [0.3] Keep nodding. [0.4] You're in the group now. [0.7]
+Second, walk with them. [0.3] Small steps. [0.3] Head first. [0.4] If a child runs at you, fly. [0.3] They all fly. [0.4] You don't. [0.3] So run, and flap your arms. [0.3] Jump over the bench. [0.3] Jump on the statue. [0.4] Stand on his head. [0.3] He's used to it. [0.7]
+Third, wait until midnight, and climb up to his nest. [0.4] Sit down next to him. [0.4] He opens one eye. [0.4] Look him straight in the eyes, and take one chip. [0.6] He'll whisper: [0.3] hey, that's mine. [0.5] Don't say sorry. [0.4] Because... (loop)
+
+## E. THE STRANGER'S PHOTO v2 (Sat 2 Jan)
+If you walk into a stranger's photo, most people duck, and say: sorry, I'm not in it. [0.4] But that's a mistake. [0.4] You see... [0.3] now you're half a person, in their album, forever. [0.5] There are three steps. [0.6]
+First, go back in. [0.3] Stand between the grandparents. [0.3] Put your arms around them. [0.3] Smile, like you've known them for years. [0.4] Grandpa holds your ice cream. [0.3] He's a good man. [0.7]
+Second, when they walk on, walk on. [0.3] They walk faster. [0.3] Walk faster. [0.3] They run. [0.3] Run. [0.4] Every time somebody lifts a camera, slide in. [0.3] On your knees. [0.4] Through a wedding. [0.3] Now you're in that one too. [0.4] The groom slides along. [0.7]
+Third, be home before them. [0.4] Hang the photo over the sofa. [0.3] Sit under it. [0.3] Same smile. [0.5] At midnight, the father turns on the light. [0.4] Look him straight in the eyes, and point at the photo. [0.5] He held the camera. [0.5] He'll look for himself, for a long time. [0.4] Then he'll whisper: [0.3] sorry, I'm not in it. [0.5] Show him the door. [0.4] He needs his own photo, because... (loop)
+
+## F. THE STRANGER'S SOCK v2 (Sun 3 Jan)
+If you find a sock in your laundry that isn't yours, most people say: that's not mine, and throw it away. [0.4] But that's a mistake. [0.4] You see... [0.3] somewhere, somebody is wearing yours. [0.5] There are three steps. [0.6]
+First, put it on. [0.4] It's still warm. [0.4] That's not good. [0.4] Stand up, and let the foot decide. [0.3] It knows the way home. [0.7]
+Second, hop after it. [0.3] Down the stairs. [0.3] Over the wall. [0.3] Through the swimming pool. [0.4] A man with one bare foot hops along. [0.3] Don't ask. [0.3] He's looking too. [0.4] Hop faster. [0.7]
+Third, at midnight, the foot stops at a door. [0.4] Don't ring. [0.3] Crawl through the cat flap. [0.3] The cat holds it open. [0.4] Lie down at the other end of his bed. [0.3] Foot to foot. [0.5] When he wakes up, look him straight in the eyes, and wiggle your toes. [0.4] He'll wiggle his. [0.5] There it is. [0.4] Point at it. [0.5] He'll look down, and whisper: [0.3] that's not mine. [0.5] Wash them together. [0.4] In the morning, one will be gone, because... (loop)

@@ -1,3 +1,5 @@
+> **NEWEST STYLE RULE: brain/OWNER-STYLE.md (29 Dec, 2.5D look of The Wrong Car + the two pasted scripts). It wins over everything older in this file.**
+
 # HANDOFF - START HERE in a new chat (updated 2026-12-21 ~20:30 UTC, Day 1 recount)
 Read this block first, then channel-rules.md, feedback.md, mistakes.md, after-31-plan.md. Everything older below the line is history.
 
@@ -571,3 +573,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 29 Dec 15:30Z OWNER RULE: next videos ALWAYS with voice 1 = Kokoro bm_george (calm British man), SAME PACE as before: speed 1.28, lang en-gb (= am_michael 1.12, measured), pauses as marked. From the pigeon (1 Jan) on, also long films. New Year + bag were already made with am_michael.
 
 - 29 Dec: owner "Dog film is good for today" (OK; thumbnail A recommended, he did not name one). YouTube upload START refused 3x with 429 (15:37-15:42Z), reads work; nothing uploaded. Retry about 16:00Z; backup: full film to his Drive (folder 1Jt8...), he can upload by hand in Studio. Bag v2 (knees fixed, 59.3 s) checked + SENT, waits for OK + marathon deleted on IG + TT in Buffer; YouTube marathon cYYl-V0wzBQ: I take publishAt off.
+
+- 29 Dec ~16:00Z OWNER: remake New Year AND the dog film in the look of The Wrong Car + new script type. Dog upload CANCELLED, nothing on YouTube (do not upload lf08-dog-v1; copy in his Drive). Guide builder stopped (pigeon flat render), voices of pigeon/photo/sock reusable. New scripts: brain/style25-scripts.md. Owner then: "Just make remake the dog video and the other shorts that you made" = remake ALL. Order by date: bag (30 Dec), New Year (31 Dec), dog film, pigeon, photo, sock. Marathon stays scheduled 30 Dec as backup. Builder a539e8704dbca3e08 (2.5D).

@@ -1,3 +1,5 @@
+> **NEWEST STYLE RULE: brain/OWNER-STYLE.md (29 Dec, 2.5D look of The Wrong Car + the two pasted scripts). It wins over everything older in this file.**
+
 # Acting + retention rules (27 Dec 2026, from the owner's own YouTube numbers). Use for EVERY new video.
 Owner 27 Dec: "Keep my style but improve movements if possible and try to make it better everytime by analyzing my YouTube videos in detail."
 => LOOK STAYS (outlines, colours, yellow Poppins captions, kit). The ink look (look-ink/) is NOT used. Movement gets better. Before every new video: read the newest Analytics first, add one lesson here.

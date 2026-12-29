@@ -311,3 +311,5 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 - 19 Dec 18:27 UTC: queued Day 4 with a 180 MB file -> all 3 Buffer adds gave "Process exited" (same as Day 2 on 16 Dec
   with 225 MB). The lesson "keep Buffer/Zapier posting files under ~100 MB (7 Mbps max)" was in after-31-plan.md but not
   in the posting checklist. Rule: posting copy = crf 18 -maxrate 7M -bufsize 14M, check size < 100 MB BEFORE the Drive upload.
+
+- 29 Dec ~16:00Z: owner calls the flat kit look "the old style". New Year, dog film, bag were made in it although The Wrong Car (2.5D) was the approved look. MISTAKE: I kept "old style = channel default" from 27 Dec after he had moved on to 2.5D. FIX: OWNER-STYLE.md, compare picture + script before sending.
