@@ -32,4 +32,9 @@ From Monday, you work for him. [0.4] You stand on a roof. [0.3] You nod when you
 
 ## 5. THE WRONG CAR (finished, planned Mon 4 Jan)
 
-Sun 3 Jan: one more situation still to find.
+## 4b. WALKED INTO A STRANGER'S PHOTO (Sun 3 Jan), nothing the same found in two searches
+If you walk into a stranger's photo, most people duck and say sorry. [0.4] But that's a mistake. [0.4] You see... [0.3] now you're half a person. [0.4] In their album. [0.3] Forever. [0.5] There are three steps. [0.6]
+First, go back in. [0.4] Stand between the grandparents. [0.4] Put your arms around them. [0.4] Smile, like you've known them for years. [0.7]
+Second, learn the names. [0.3] Quickly. [0.4] The small one is Leo. [0.4] Say: Leo, you've grown. [0.4] He'll check. [0.4] He has. [0.8]
+Third, when they go home, go home with them. [0.4] Sit in the middle. [0.6] In the evening, they'll look at the photo, and somebody will ask: who is that? [0.5] Point at the father. [0.9]
+Now everybody looks at the father. [0.7] Next summer, he's the one who takes the picture. [0.5] And one day, a stranger walks into it, and ducks. [0.5] Don't let him. [0.4] Say: come here. [0.4] You're one of us, because... (loop)
