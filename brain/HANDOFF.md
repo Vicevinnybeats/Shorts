@@ -579,3 +579,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 29 Dec ~16:30Z OWNER APPROVED THE STYLE ("Yes") on x4test/bag25/stills/bag25-stills.jpg: this is the look for ALL new Shorts + the dog film. Finished films still need his OK before scheduling.
 
 - 29 Dec ~17:00Z 2.5D plan (builder measured 4.0 s/frame, plans 5-6): bag final due ~20:30Z tonight; New Year ~30 Dec 05Z; pigeon ~13Z; dog (~3:15) ~31 Dec early morning; photo, sock 31 Dec evening. New Year script cut by 3 lines to keep voice speed 1.28.
+
+- 29 Dec 20:32Z THE WRONG CAR LIVE on YouTube KirkgvfqR6M (20:20:24Z), once; 196 views / 4 likes after 12 min. Steps zWFGapl2g5I 1,127 / 6 after 8 h 46 min. IG/TT: owner checks under Sent. Bag 2.5D final still rendering.
