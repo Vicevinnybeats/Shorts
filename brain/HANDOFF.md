@@ -557,3 +557,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 29 Dec 12:35Z guide Shorts builder started (one by one: new year, sock, pigeon, stranger photo; brief brain/guide-shorts-brief.md, worktree wt-guides, first one due 30 Dec 16:00Z). Dog film goes first on the machine. Tonight: waiting for "deleted" (babysitter x3) to schedule the wrong car.
 
 - 29 Dec 12:37Z owner: "Babysitter is deleted" -> THE WRONG CAR SCHEDULED tonight 20:20Z (21:20 Brussels), NEVER re-add: YouTube KirkgvfqR6M (direct, private + publishAt, processed OK), IG 6b33a94f33217fe9ba060449, TT 6b33a958b3ac606d510176ed, Drive copy 1hyeaZP4iFpilbTgBAfbdxfbt6lzVcwgh. Babysitter unposted, file kept (wt-sitter/build/share). Reminder trig_01DwGbG4eLm2NAFHJibxWixT now checks the wrong car. Mon 4 Jan is open again.
+
+- 29 Dec 12:55Z owner sent TubeLabHQ/youtube-research-skills: read, useful METHOD without the paid data, see brain/tubelab-method.md. Use it for the January plan (4 Jan). Vary titles of the guide Shorts.
