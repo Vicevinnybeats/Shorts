@@ -521,3 +521,6 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 ## 29 Dec 01:05Z: wrong car stills sent to the owner
 - /home/user/x4test/out/wrongcar-stills.jpg (11 shots, 7 and 8 fixed: driver visible, grandma clear). Waiting for the owner's OK before the draft. Builder a539e8704dbca3e08 renders the pigs final meanwhile (stoppable, makes way for the wrong car; keep >= 1 GB disk free).
 - Marathon frames (/home/user/x4test/marathon/_final, 1.5 GB) may go only after the owner approves the marathon film.
+
+## 29 Dec: owner: "Make the next video complete" = GO for The Wrong Car
+- Builder a539e8704dbca3e08 pauses pigs, makes own draft check, then the final /home/user/x4test/out/wrongcar-25d.mp4 + sheet + cover. Afterwards pigs resumes. Scheduling only after the owner has seen the finished film (proposed Mon 4 Jan evening).
