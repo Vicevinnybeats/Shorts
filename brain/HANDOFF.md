@@ -592,3 +592,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 
 - 30 Dec 12:35Z owner: "I deleted the video of 1st jan and 31th December" = OK. SCHEDULED, NEVER re-add. NEW YEAR Thu 31 Dec 20:30Z (21:30 Brussels): YouTube Cg8wYmJvKN8 (private + publishAt, processed), IG 6b34f9dd678fa4d91704fe23, TT 6b34f9eae1f35234ac0fb2e6, Drive copy 192RiEbbUTTavxqRg8XG3P-hhkq2cDHvf. PIGEON Fri 1 Jan 20:35Z (21:35 Brussels): YouTube bvt9YS5D5tE (same), IG 6b34f9f4ce51654c47004988, TT 6b34f9ff3a46ad204702c4d4, Drive copy 1sQn97W8JAAbGyQOAccXyhpxGl9eYW_1T. Still in Buffer (old style): lamp x3 (2 Jan), ice x3 (3 Jan).
 - 30 Dec 12:31Z numbers: WRONG CAR 4,510 views / 28 likes after 16 h = best Short so far, first one far above the 1.2K ceiling (2.5D look + new script type works). Steps 1,164 / 6. MARATHON cYYl-V0wzBQ is PUBLIC since 29 Dec 23:18Z, not by us (publishAt was removed and checked at 21:3xZ), probably the owner in Studio: 75 views; asked owner, change nothing without OK.
+
+- 30 Dec owner confirmed: he put the marathon Short (cYYl-V0wzBQ) public himself. Leave it public.
