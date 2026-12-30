@@ -600,3 +600,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 30 Dec 12:41Z owner: "Upload it for 19:00". DOG FILM 2.5D UPLOADED directly to YouTube, NEVER upload again: oR0dSHWE_js, private + publishAt 2026-12-30T18:00:00Z (19:00 Brussels). Owner adds thumbnail A in Studio (API = 403). Chapters: "0:11 Say it to the dog" left out (YouTube needs 10 s per chapter).
 
 - 30 Dec 12:44Z owner: "dont start making them yet start making them on thursday 18:30". PHOTO + SOCK finals STOPPED; start Thu 31 Dec 17:30Z (18:30 Brussels), task trig_014pXhebXNquPcXxnHRZCrNZ wakes this session, then wake builder a539e8704dbca3e08. Everything prepared in x4test/photo25 + sock25, about 3.5 h each. Not earlier.
+
+- 30 Dec owner SAVED for Thu 31 Dec 17:30Z (18:30 Brussels), nothing before: make ONE example video with this link: https://kyscaling-ai-playbook.lovable.app/ (not opened yet; host not on the allowed list, may need his OK in the environment). In the same reminder trig_014pXhebXNquPcXxnHRZCrNZ as photo + sock. Dog film chapter fixed to 2:42 on YouTube.
