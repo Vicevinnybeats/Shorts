@@ -596,3 +596,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 30 Dec owner confirmed: he put the marathon Short (cYYl-V0wzBQ) public himself. Leave it public.
 
 - 30 Dec 12:38Z DOG FILM 2.5D finished, checked (183.5 s, 1920x1080, 24 fps, 266 MB, -14.1 LUFS, peak -3.1 dB, words + pictures OK, nothing black or frozen, sound not heard) and SENT as dog-25d-review.mp4 (81 MB) + thumbs A/B/C. Upload build/share/dog-25d.mp4 directly to YouTube after owner picks thumbnail + day (suggested A, today 18:00Z = 19:00 Brussels). Texts x4test/dog25/post.txt.
+
+- 30 Dec 12:41Z owner: "Upload it for 19:00". DOG FILM 2.5D UPLOADED directly to YouTube, NEVER upload again: oR0dSHWE_js, private + publishAt 2026-12-30T18:00:00Z (19:00 Brussels). Owner adds thumbnail A in Studio (API = 403). Chapters: "0:11 Say it to the dog" left out (YouTube needs 10 s per chapter).
