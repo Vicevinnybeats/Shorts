@@ -594,3 +594,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 30 Dec 12:31Z numbers: WRONG CAR 4,510 views / 28 likes after 16 h = best Short so far, first one far above the 1.2K ceiling (2.5D look + new script type works). Steps 1,164 / 6. MARATHON cYYl-V0wzBQ is PUBLIC since 29 Dec 23:18Z, not by us (publishAt was removed and checked at 21:3xZ), probably the owner in Studio: 75 views; asked owner, change nothing without OK.
 
 - 30 Dec owner confirmed: he put the marathon Short (cYYl-V0wzBQ) public himself. Leave it public.
+
+- 30 Dec 12:38Z DOG FILM 2.5D finished, checked (183.5 s, 1920x1080, 24 fps, 266 MB, -14.1 LUFS, peak -3.1 dB, words + pictures OK, nothing black or frozen, sound not heard) and SENT as dog-25d-review.mp4 (81 MB) + thumbs A/B/C. Upload build/share/dog-25d.mp4 directly to YouTube after owner picks thumbnail + day (suggested A, today 18:00Z = 19:00 Brussels). Texts x4test/dog25/post.txt.
