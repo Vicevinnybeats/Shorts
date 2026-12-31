@@ -620,3 +620,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 31 Dec ~18:30Z owner on the dinner stills: "Yes finish the video" = DINNER final approved as shown, no changes. Order stays photo, sock, dinner. Posting still needs its own OK.
 
 - 31 Dec 19:10Z numbers (YouTube): elevator 29,594/392, wrong car 4,609/29 (flat since 24 h), call 2,333/57, bag 1,289/13 after 23 h (flat since at least 17:30Z), plane 1,272, moms 1,205, steps 1,159, moon 298, marathon 105, dog film 33/0. 48 subscribers. Watched % for 29-31 Dec not available yet. LESSON: the new style alone does not lift views (bag = old level); wrong car did 3.5x. Photo render 1074/1795.
+
+- 31 Dec 20:30Z PHOTO FINISHED: build/share/photo-25d.mp4 (59.83 s, 1795 frames, 73,509,505 bytes, -14.2 LUFS, -3.2 dB) + cover + photo-25d-post.txt. Checked by me: words = script, grid good, no black/freeze. SENT to owner. Not scheduled: waits for his OK AND lamp x3 (2 Jan 21:40) deleted in Buffer. Then: YouTube direct private + publishAt 2027-01-02T20:40Z, IG + TT via Buffer same time. SOCK final started 20:26Z (about 23:15-23:45Z), DINNER after it (about 02:30-03:00Z).
