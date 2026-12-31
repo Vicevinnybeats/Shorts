@@ -624,3 +624,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 31 Dec 20:30Z PHOTO FINISHED: build/share/photo-25d.mp4 (59.83 s, 1795 frames, 73,509,505 bytes, -14.2 LUFS, -3.2 dB) + cover + photo-25d-post.txt. Checked by me: words = script, grid good, no black/freeze. SENT to owner. Not scheduled: waits for his OK AND lamp x3 (2 Jan 21:40) deleted in Buffer. Then: YouTube direct private + publishAt 2027-01-02T20:40Z, IG + TT via Buffer same time. SOCK final started 20:26Z (about 23:15-23:45Z), DINNER after it (about 02:30-03:00Z).
 
 - 31 Dec 20:42Z NEW YEAR LIVE on YouTube (public 20:30:29Z), 146 views / 4 likes after 12 min. IG + TT: owner asked to look. Bag 1,292/13 at 24 h, dog film 34/0. Pigeon still private, publishAt 1 Jan 20:35Z. Sock: first scene done.
+
+- 31 Dec 23:44Z: SOCK 2.5D finished and checked (56.2 s, 1686 frames, -14.3 LUFS, peak -3.2, no black/freeze, voice = script, sheet + cover looked at; sound measured, not heard). File build/share/sock-25d.mp4, post text sock-25d-post.txt. Sent to owner. NOT scheduled: needs OK, slot Sun 3 Jan 21:45 Brussels (20:45Z). Dinner final running since 23:43Z, expected 03:00-03:30Z.
