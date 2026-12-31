@@ -612,3 +612,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 30 Dec evening, owner: "both are online its fine now" = BAG is live on Instagram + TikTok (second add), YouTube since 21:25. Buffer connections work, so New Year (31 Dec 21:30) and pigeon (1 Jan 21:35) should go out. NEVER re-add the bag.
 
 - 31 Dec 17:29Z owner: "start". PHOTO final started 17:29:11Z (builder a539e8704dbca3e08), sock follows. Reminder trig_014pXhebXNquPcXxnHRZCrNZ switched off (done by hand). PLAYBOOK page read (host allowed by owner): no video and no style on it, only a 30-day task list; the 18 prompts are LOCKED behind 4 steps (follow @ky_scaling on X, sign up at an affiliate network via a referral link app.glitchy.com/?ref=3221, Discord, Telegram). Not signed up, not ticked, not bypassed. Asked owner for the X post/video he means (readable via api.fxtwitter.com). No example video started.
+
+- 31 Dec 17:32Z owner: "3 january is deleted for now on buffer" = ICE x3 gone from Buffer. 3 Jan 20:45Z (21:45 Brussels) is free for the SOCK, schedule only after he has seen it and said yes. Lamp x3 (2 Jan) still in Buffer until he has seen the photo Short.
