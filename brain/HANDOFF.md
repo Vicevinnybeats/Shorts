@@ -618,3 +618,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 31 Dec evening: DINNER stills sheet (build/share/dinner-25d-stills.jpg) checked by me and SENT to owner: look, cast, clue photos, ten feet, numbers 1-5 all as in the brief. 57.2 s. Movement only seen in 2D preview so far. Final starts after photo + sock; owner asked for changes before then. Pace now: photo about 20:35Z, sock about 23:15Z.
 
 - 31 Dec ~18:30Z owner on the dinner stills: "Yes finish the video" = DINNER final approved as shown, no changes. Order stays photo, sock, dinner. Posting still needs its own OK.
+
+- 31 Dec 19:10Z numbers (YouTube): elevator 29,594/392, wrong car 4,609/29 (flat since 24 h), call 2,333/57, bag 1,289/13 after 23 h (flat since at least 17:30Z), plane 1,272, moms 1,205, steps 1,159, moon 298, marathon 105, dog film 33/0. 48 subscribers. Watched % for 29-31 Dec not available yet. LESSON: the new style alone does not lift views (bag = old level); wrong car did 3.5x. Photo render 1074/1795.
