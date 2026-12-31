@@ -616,3 +616,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 31 Dec 17:32Z owner: "3 january is deleted for now on buffer" = ICE x3 gone from Buffer. 3 Jan 20:45Z (21:45 Brussels) is free for the SOCK, schedule only after he has seen it and said yes. Lamp x3 (2 Jan) still in Buffer until he has seen the photo Short.
 
 - 31 Dec evening: DINNER stills sheet (build/share/dinner-25d-stills.jpg) checked by me and SENT to owner: look, cast, clue photos, ten feet, numbers 1-5 all as in the brief. 57.2 s. Movement only seen in 2D preview so far. Final starts after photo + sock; owner asked for changes before then. Pace now: photo about 20:35Z, sock about 23:15Z.
+
+- 31 Dec ~18:30Z owner on the dinner stills: "Yes finish the video" = DINNER final approved as shown, no changes. Order stays photo, sock, dinner. Posting still needs its own OK.
