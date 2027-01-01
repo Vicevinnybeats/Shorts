@@ -642,3 +642,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 01 Jan 17:16Z OWNER: "Yes, finish the film" (lf09 shop, on the 16 stills). Finish only: upload still needs his OK on the finished film + thumbnail + day.
 
 - 1 Jan: shop film (lf09) draft checked as picture sheets by the builder and clean; FINAL render running since 18:17Z, measured 4.8 s/picture, pictures ready about 02:00-04:00Z on 2 Jan + about 30 min encoding/checks. Render pauses itself at 740 MB free and can resume. Nothing uploaded.
+
+- 1 Jan 20:47Z check: PIGEON public on YouTube since 20:35Z, 202 views / 2 likes after 12 min. NEW YEAR 24 h = 1,019 views / 10 likes (1,015 after 20 h, so it has stopped). Bag 1,294/13, Wrong Car 4,614/29 (same as at 16:15Z). Photo still private with publishAt 2 Jan 20:40Z. Owner asked to look at pigeon on IG + TikTok. Owner also asked: send film + 3 thumbnails when ready.
