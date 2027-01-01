@@ -636,3 +636,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
   - SOCK Sun 3 Jan 21:45 (20:45Z): YT MfRseVRc3xA, IG 6b37da9323e7e2ad6f08cbc5, TT 6b37da9e3d2b3616070d3d58, Drive copy 1RRb8_As8vjHN6o-3a-f8UMRz0KHzshSa
   - DINNER Mon 4 Jan 21:45 (20:45Z): YT glvgFQTsamw, IG 6b37daa911993e1ffd047d43, TT 6b37dab5a43a65054a0e05e5, Drive copy 1LcLbIc-gBzMFlf94OsJFl3fuyBNNFvq_
   New Year is no longer waiting in Buffer (IG/TT went out or failed: owner has not confirmed). Photo check set for 2 Jan 21:52 Brussels.
+
+- 01 Jan 17:14Z: lf09 shop film: 16 stills checked (very good, same look as The Wrong Car, secret works) and SENT to owner, no verdict yet. Builder goes on with draft, then final. Notes to builder: BRENDA label whole, same skin tone for the screw man.
