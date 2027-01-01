@@ -640,3 +640,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 01 Jan 17:14Z: lf09 shop film: 16 stills checked (very good, same look as The Wrong Car, secret works) and SENT to owner, no verdict yet. Builder goes on with draft, then final. Notes to builder: BRENDA label whole, same skin tone for the screw man.
 
 - 01 Jan 17:16Z OWNER: "Yes, finish the film" (lf09 shop, on the 16 stills). Finish only: upload still needs his OK on the finished film + thumbnail + day.
+
+- 1 Jan: shop film (lf09) draft checked as picture sheets by the builder and clean; FINAL render running since 18:17Z, measured 4.8 s/picture, pictures ready about 02:00-04:00Z on 2 Jan + about 30 min encoding/checks. Render pauses itself at 740 MB free and can resume. Nothing uploaded.
