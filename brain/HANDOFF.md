@@ -630,3 +630,9 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 01 Jan 02:51Z: DINNER 2.5D finished and checked (57.2 s, 1716 frames, -14.3 LUFS, peak -3.1, no black/freeze, voice = script, sheet + cover + two repaired spots looked at; sound measured, not heard). File build/share/dinner-25d.mp4; dinner-25d-post.txt starts with a warning line: drop it before posting. Cover shows the photos = small spoiler. Sent to owner. NOT scheduled: needs OK, slot Mon 4 Jan is free. No renders running; builder agent finished.
 
 - 01 Jan 16:23Z: owner: "Make a new long form video" -> lf09-shop "You Don't Work Here. It's Day 100." (brain/lf09-shop-brief.md + lf09-shop-script.txt), voice recorded 238.6 s, folder x4test/shop25, about 5,730 frames at 24 fps. NOT to be uploaded without OK. Owner also asked when the 2 other Shorts go up: told him photo Sat 21:40 (lamp x3 to delete first), sock Sun 21:45, dinner Mon 21:45, only after his OK.
+
+- 01 Jan 16:56Z OWNER: "Lamp is deleted, schedule all three". SCHEDULED, NEVER ADD OR UPLOAD AGAIN (lamp confirmed gone: queue was pigeon only, 4 posts per channel now = pigeon, photo, sock, dinner):
+  - PHOTO Sat 2 Jan 21:40 (20:40Z): YT Z2Spuken_wU, IG 6b37da7b105e639c51075f26, TT 6b37da873019dc3e32094548, Drive copy 1LvGXQmVAixZ3mAq4XGNbSMDy6RzOJ73y
+  - SOCK Sun 3 Jan 21:45 (20:45Z): YT MfRseVRc3xA, IG 6b37da9323e7e2ad6f08cbc5, TT 6b37da9e3d2b3616070d3d58, Drive copy 1RRb8_As8vjHN6o-3a-f8UMRz0KHzshSa
+  - DINNER Mon 4 Jan 21:45 (20:45Z): YT glvgFQTsamw, IG 6b37daa911993e1ffd047d43, TT 6b37dab5a43a65054a0e05e5, Drive copy 1LcLbIc-gBzMFlf94OsJFl3fuyBNNFvq_
+  New Year is no longer waiting in Buffer (IG/TT went out or failed: owner has not confirmed). Photo check set for 2 Jan 21:52 Brussels.
