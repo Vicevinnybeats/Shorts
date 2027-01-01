@@ -638,3 +638,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
   New Year is no longer waiting in Buffer (IG/TT went out or failed: owner has not confirmed). Photo check set for 2 Jan 21:52 Brussels.
 
 - 01 Jan 17:14Z: lf09 shop film: 16 stills checked (very good, same look as The Wrong Car, secret works) and SENT to owner, no verdict yet. Builder goes on with draft, then final. Notes to builder: BRENDA label whole, same skin tone for the screw man.
+
+- 01 Jan 17:16Z OWNER: "Yes, finish the film" (lf09 shop, on the 16 stills). Finish only: upload still needs his OK on the finished film + thumbnail + day.
