@@ -1,0 +1,21 @@
+# YOU DON'T WORK HERE. IT'S DAY 100. (long film, 1920x1080, voice bm_george 1.28, [x] = pause in seconds)
+## hook
+If a stranger in a shop asks you: excuse me, do you work here? [0.3] Most people say: no, sorry, I don't work here. [0.5] But that's a mistake. [0.5] You see... [0.4] now nobody works here. [0.7] So say yes. [0.6] There are eight steps. [0.4] It takes a hundred days. [0.9]
+## day 1 the lamp
+First, she wants a lamp. [0.4] You don't know where the lamps are. [0.4] Walk fast. [0.3] Left. [0.3] Left. [0.3] Left. [0.3] Left. [0.5] You're back where you started. [0.4] Say: here we are. [0.5] Now point at the ceiling. [0.4] Climb up. [0.3] Unscrew it. [0.5] It's dark at the back of the shop now. [0.4] She says thank you. [0.5] Nobody has ever thanked you like that. [0.5] Now turn around. [0.5] There's a queue. [1.0]
+## day 2 Brenda
+Second, don't come back. [0.7] You came back. [0.4] You forgot your coat. [0.4] Somebody bought it. [0.5] So take the vest from the hook. [0.4] There's a name on it. [0.4] Brenda. [0.5] You're Brenda now. [0.6] A man asks: where are the screws? [0.4] Look him straight in the eyes, and say: aisle nine. [0.6] There are eight aisles. [0.5] He says thank you, and goes. [0.5] You'll see him again. [1.0]
+## day 5 the staff room
+Third, have lunch. [0.4] In the staff room, five people look at you. [0.4] Don't sit down. [0.3] Walk to the fridge. [0.3] Take out a yoghurt. [0.4] Read the name on it. [0.3] Out loud. [0.4] Kevin. [0.6] Look around. [0.3] Slowly. [0.5] Put it back, and say: this is the last time, Kevin. [0.7] Kevin nods. [0.4] It was his yoghurt. [1.0]
+## day 12 the boss
+Fourth, the boss wants to see you. [0.4] He asks: who hired you? [0.5] Don't answer. [0.3] Lean over his desk. [0.4] Further. [0.5] And whisper: who hired you? [0.8] He thinks about it. [0.6] He thinks about it for a long time. [0.7] Then he packs his plant. [0.4] Hold the door for him. [0.4] Now you have an office. [1.0]
+## day 30 the new ones
+Fifth, train the new people. [0.4] Teach them everything you know. [0.4] Left. [0.3] Left. [0.3] Left. [0.3] Left. [0.5] Jump over the garden hose. [0.3] They jump. [0.3] Slide under the table. [0.3] They slide. [0.4] There's a duck. [0.4] He came in for the pond. [0.4] He slides too. [0.5] Give him a vest. [0.4] He's the best one you have. [1.0]
+## day 50 the bed
+Sixth, don't go home. [0.4] You live in the bed department now. [0.4] At nine o'clock, the customers come. [0.4] Lie still. [0.5] A couple lies down. [0.3] Left and right of you. [0.5] They bounce. [0.3] You bounce. [0.5] He says: it's a bit lumpy. [0.5] Don't take it personally. [0.6] They buy the bed. [0.7] You're delivered on Thursday. [0.8] Wait until they sleep. [0.4] Then carry the bed back. [0.4] The duck carries the pillow. [0.6] At the corner, a man stops you. [0.4] He has a beard now. [0.5] He asks: is it still far, to aisle nine? [0.5] Say: you're nearly there. [1.0]
+## day 80 Brenda comes back
+Seventh, a woman walks in, with a suitcase. [0.4] She was on holiday. [0.5] She looks at your vest. [0.6] She's Brenda. [0.8] Don't run. [0.7] Run. [0.4] Over the bathtubs. [0.3] Under the carpets. [0.3] Through the curtains. [0.3] All the curtains. [0.4] The duck runs too. [0.3] He doesn't know why. [0.5] Hide in a wardrobe. [0.5] Kevin's in there. [0.4] With his yoghurt. [0.6] The door opens. [0.5] Look her straight in the eyes, and whisper: this is the last time, Brenda. [0.8] She says sorry. [0.5] She starts on Monday. [1.0]
+## day 99 the lamp comes back
+Eighth, the first woman is back. [0.4] The lamp doesn't fit. [0.5] Take it. [0.3] Climb up. [0.3] Screw it in. [0.6] Light. [0.6] And now you can see the back of the shop. [0.5] There's a sign. [0.6] It's a nine. [1.2]
+## day 100 aisle nine
+On day one hundred, at midnight, walk in. [0.5] Slowly. [0.5] There are screws. [0.4] Thousands of screws. [0.5] There's a lamp. [0.3] There are six lamps. [0.6] And there's your coat. [0.8] You could go home now. [0.7] Somebody is standing behind the shelf. [0.5] With a very long beard. [0.5] And a vest. [0.6] You only want to know what the coat costs. [0.5] So ask him: excuse me, do you work here? [0.9] He looks you straight in the eyes, and whispers: [0.4] no. [0.4] Sorry. [0.3] I don't work here. [1.0] But that's a mistake, because... (loop)
