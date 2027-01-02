@@ -664,3 +664,4 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 2 Jan ~12:00Z: parable-red-line.mp4 DONE + sent for review (69 s, 74 MB, -14 LUFS, no freeze). Render took ~4 min. Waiting: owner verdict on style, white serif vs yellow captions. Nothing scheduled. Ballet: voices teacher+radio done, narrator+butler running.
 
 - 2 Jan 12:05Z: ballet stills OK by me, sent to owner; 3 fixes given to builder (leg in front of tutu, heel on bar, arm). VoxCPM voices teacher + radio in x4test/voxnew: both 100% text match; teacher too fast (4 w/s), radio 2.8-3.5 w/s = best so far. Waiting for narrator + butler (run 53290678822), then choose + join into ballet25/audio/voice-new.wav.
+- 2 Jan 12:55Z: RESEARCH new channels done -> brain/new-channels-2027-01-02.md. Best match: Absurd Brian. Ideas ranked: shirt, toilet light, two kinds of grandpas, tour group, hotel film. Waiting for the owner to choose. Nothing made or posted yet.
