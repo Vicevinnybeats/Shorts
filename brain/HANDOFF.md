@@ -660,3 +660,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 2 Jan 11:25Z OWNER: "remember now after next week to use this new skill for videos because those type of videos arent getting so much views" -> https://skill.azurgrwth.com/ = free skill "Dark Parable Shorts" by @azurgrwth (X). See brain/new-skill-dark-parable.md. USE IT FOR NEW VIDEOS FROM MON 11 JAN (after next week), not before.
 
 - 2 Jan 2027 ~11:57Z: owner unlocked skill.azurgrwth.com himself (screenshot), ZIP fetched: brain only keeps notes, skill copy in x4test/parable (engine) . Example Short "The red line" (normalization of deviance, own invented story; George voice 1.22; skill look: thin lines at night, red = the line) rendering in x4test/parable -> build/share/parable-red-line.mp4 + -post.txt. Renders ~5 min next to other work (far lighter than 2.5D). NOT posted, needs OK.
+
+- 2 Jan ~12:00Z: parable-red-line.mp4 DONE + sent for review (69 s, 74 MB, -14 LUFS, no freeze). Render took ~4 min. Waiting: owner verdict on style, white serif vs yellow captions. Nothing scheduled. Ballet: voices teacher+radio done, narrator+butler running.
