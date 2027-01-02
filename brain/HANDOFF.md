@@ -650,3 +650,5 @@ Cat video v1 done and sent (build/share/cat-bus-42-v1.mp4). Nadia drawn as a man
 - 2 Jan 07:19Z: owner OK: SHOP FILM on YouTube SATURDAY 2 Jan (19:00 Brussels = 18:00Z), thumbnail B NOT MY JOB. Upload start refused 3x with 429 (too many requests), nothing created. Next try 08:04Z (daily limit probably resets 08:00Z); check the playlist first, never upload twice.
 
 - 2 Jan 09:05 Brussels: owner asked for the film file + text for YouTube Studio; master, thumbnail B and text sent. My own upload retry is CANCELLED so the film is not uploaded twice. Upload myself only if he says so. Check at 12:00 whether it is on YouTube.
+
+- 2 Jan 10:15 Brussels: owner said "Retry". SHOP FILM UPLOADED by me: YouTube dsZkBvhmkcA, private, publishAt 2 Jan 18:00Z (19:00 Brussels). NEVER upload again. Owner sets thumbnail B (NOT MY JOB) in Studio. The 429 was gone after 08:00Z, so the daily limit resets at 09:00 Brussels. Live check set for 19:12.
