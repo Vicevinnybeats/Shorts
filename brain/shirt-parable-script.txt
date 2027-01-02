@@ -1,0 +1,21 @@
+HOST: You are stuck in a shirt. Arms up. Completely blind.
+HOST: You should call for help. But that is embarrassing.
+HOST: [0.1] So you walk out, as if this is how you wear it.
+HOST: You bump into a mannequin. And you say sorry.
+HOST: [0.1] A woman looks at you. She thinks, that must be the new way.
+HOST: And she doesn't want to be the only one who doesn't know.
+HOST: So she pulls one over her head too.
+HOST: [0.1] Then a man sees two people. A couple sees three.
+HOST: Ten minutes later, the whole shop has its arms in the air.
+HOST: Everybody bumps into everybody. And everybody says, lovely shirt.
+HOST: [0.3] But inside every shirt, somebody thinks the same thing.
+HOST: I can't see anything. Is it only me?
+HOST: [0.4] Then a little boy asks a question.
+HOST: Mum, why is nobody using the hole for the head?
+HOST: [0.9] And one by one, the heads come out.
+HOST: [0.5] It's called pluralistic ignorance.
+HOST: Everybody secretly thinks it's wrong. And everybody thinks they're the only one.
+HOST: [0.2] It's the teacher who asks, any questions? And nobody moves.
+HOST: It's the meeting nobody understood, and everybody called very clear.
+HOST: [0.4] So next time, be the little boy. Ask.
+HOST: [0.2] And maybe, buy a bigger shirt.
