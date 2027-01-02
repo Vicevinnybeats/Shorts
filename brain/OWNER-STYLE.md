@@ -32,3 +32,9 @@ References: Absurd Brian pDKdZfTIYp8 (salesperson), Paper Motion h1gglsApNBA (fl
 5. Undignified poses done seriously; big height difference (one stands, one on the floor).
 6. TEST: sound and text off. Every step must still be funny. If not, do not render.
 ## 4. BEFORE SENDING HIM ANYTHING: put a picture of the new video next to a picture of The Wrong Car, and the script next to the two examples. If either looks different: do not send it.
+## 5. ARMS MUST BE RIGHT, in every style (owner, 2 Jan: "the arms are wrong")
+1. Elbow points DOWN and BACK when the hand is in front (desk, table, holding, talking). Never up.
+2. Arms of somebody just standing hang almost straight, no ">" shape.
+3. A sleeve follows the elbow and ends in a hand you can see. No round sleeve end without a hand (only when stuck in a shirt or in the giant shirt).
+4. Before every final: zoom on ONE person in EVERY scene and follow shoulder, elbow, hand. Sitting, talking, raised, hanging.
+5. Dark line style: always start from x4test/parable-shirt (fixed kit.js), never from x4test/parable or the skill ZIP (elbow sign there is wrong). In kit.js: front arm joint bend +1, back arm +1 but going to -1 when lifted behind the head; standing hands at [-13,70] and [13,71].

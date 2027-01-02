@@ -314,3 +314,4 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
 
 - 29 Dec ~16:00Z: owner calls the flat kit look "the old style". New Year, dog film, bag were made in it although The Wrong Car (2.5D) was the approved look. MISTAKE: I kept "old style = channel default" from 27 Dec after he had moved on to 2.5D. FIX: OWNER-STYLE.md, compare picture + script before sending.
 - 2.5D: before every final render look at shoulders, hips and hands at 2x zoom. Ballet had sleeves torn loose under the shoulder cap; small in old Shorts, big in close shots.
+- 2 Jan, owner on the shirt video (screenshot of the classroom): "The arms are wrong, just fix that." The elbows bent UP. Cause: the Dark Parable kit bends the elbow the wrong way (joint(..., -1) in person()), so every person in that style had it, the red line video too. I had looked at the sheet and missed it. FIX: see OWNER-STYLE.md section 5.
