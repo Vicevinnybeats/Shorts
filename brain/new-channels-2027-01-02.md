@@ -1,4 +1,4 @@
-# New, not famous, fast growing channels (checked 2 Jan 2027, 12:15-12:50Z)
+# New, not famous, fast growing channels (checked 2 Jan 2027, about 12:00-12:35Z)
 
 Source: public YouTube API numbers + public channel lists + descriptions + top comments + stills. The SPOKEN text could not be opened (YouTube blocks it), so script notes come from descriptions, captions on stills and comments.
 
