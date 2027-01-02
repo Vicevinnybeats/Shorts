@@ -313,3 +313,4 @@ READ THIS BEFORE EVERY RENDER. Add a line every time something goes wrong.
   in the posting checklist. Rule: posting copy = crf 18 -maxrate 7M -bufsize 14M, check size < 100 MB BEFORE the Drive upload.
 
 - 29 Dec ~16:00Z: owner calls the flat kit look "the old style". New Year, dog film, bag were made in it although The Wrong Car (2.5D) was the approved look. MISTAKE: I kept "old style = channel default" from 27 Dec after he had moved on to 2.5D. FIX: OWNER-STYLE.md, compare picture + script before sending.
+- 2.5D: before every final render look at shoulders, hips and hands at 2x zoom. Ballet had sleeves torn loose under the shoulder cap; small in old Shorts, big in close shots.
